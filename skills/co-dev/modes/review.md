@@ -8,7 +8,7 @@ It falls short when review skims hunks in isolation or uniformly, trusts green C
 
 ## Goals
 
-These goals hold here as well. Read each file in full:
+**Required.** These goals hold here as well. Read each file in full:
 
 - `../shared/synthesis.md`
 - `../shared/modularity.md`

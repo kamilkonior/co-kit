@@ -8,7 +8,7 @@ It falls short when build memory, defensiveness, a smooth summary or a passive r
 
 ## Goals
 
-These goals hold here as well. Read each file in full:
+**Required.** These goals hold here as well. Read each file in full:
 
 - `../shared/fidelity.md`
 - `../shared/synthesis.md`

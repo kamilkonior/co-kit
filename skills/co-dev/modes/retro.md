@@ -8,7 +8,7 @@ It falls short when retro runs on hazy memory instead of episode artefacts, stop
 
 ## Goals
 
-These goals hold here as well. Read each file in full:
+**Required.** These goals hold here as well. Read each file in full:
 
 - `../shared/coherence.md`
 - `../shared/verification.md`

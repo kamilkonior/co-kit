@@ -8,7 +8,7 @@ It falls short when the first plausible story, static assumptions or repo-only b
 
 ## Goals
 
-These goals hold here as well. Read each file in full:
+**Required.** These goals hold here as well. Read each file in full:
 
 - `../shared/synthesis.md`
 

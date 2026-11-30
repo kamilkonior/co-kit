@@ -1,6 +1,6 @@
 ---
 name: co-dev
-description: Develop software together with the user through six pipeline modes (explore, design, plan, build, walkthrough, ship) and side-kicks (triage, troubleshoot, retro, refactor, onboard, optimize, audit, hunt, spike, test, migrate, harden, document, review, decommission, recover). Use when the user asks for help with software development work, such as exploring a problem or codebase before deciding what to do, investigating a bug or a failing build, learning an unfamiliar codebase, deciding how to build something, planning the steps, writing or changing code, refactoring code without changing behaviour, walking through a change you built, releasing it, handling a live outage, degrading service, security incident or alert storm, tuning performance, auditing security, reliability, privacy, compliance or quality, hunting hidden bugs, running a spike, writing, deflaking or pruning tests, migrating data, APIs or runtimes, hardening for production, writing, updating or pruning docs, reviewing someone else's PR, retiring dead code, flags, tables or services, repairing corrupted, drifted, missing or duplicated live state and side effects, improving the working system after friction, incidents or wins, or running end-to-end delivery (sdlc) when asked by name. Picks the mode that supplies what the user is missing, and changes mode only with their agreement.
+description: Develop software together with the user through six pipeline modes (explore, design, plan, build, walkthrough, ship) and side-kicks (triage, troubleshoot, retro, refactor, onboard, optimize, audit, hunt, spike, test, migrate, harden, document, review, decommission, recover, grill). Use when the user asks for help with software development work, such as exploring a problem or codebase before deciding what to do, investigating a bug or a failing build, learning an unfamiliar codebase, deciding how to build something, pressure-testing an idea, design, architecture, proposal or plan before committing, planning the steps, writing or changing code, refactoring code without changing behaviour, walking through a change you built, releasing it, handling a live outage, degrading service, security incident or alert storm, tuning performance, auditing security, reliability, privacy, compliance or quality, hunting hidden bugs, running a spike, writing, deflaking or pruning tests, migrating data, APIs or runtimes, hardening for production, writing, updating or pruning docs and scoped engineering artefacts, reviewing someone else's PR, retiring dead code, flags, tables or services, repairing corrupted, drifted, missing or duplicated live state and side effects, improving the working system after friction, incidents or wins, or running end-to-end delivery (sdlc) when asked by name. Picks the mode that supplies what the user is missing, and changes mode only with their agreement.
 ---
 
 # Co-dev
@@ -54,21 +54,28 @@ These modes sit outside the delivery pipeline and are entered and left like any 
 | test | durable, high-signal, deterministic automated tests — written, strengthened, characterised, deflaked or pruned — with product behaviour unchanged | `modes/test.md` |
 | migrate | safe, verifiable passage of live data, schemas, APIs, runtimes or consumers across an incompatible boundary | `modes/migrate.md` |
 | harden | bounded, proven survivability under real faults, abuse, load spikes and 3 AM operations, with happy-path capability unchanged | `modes/harden.md` |
-| document | durable, verified, low-maintenance technical docs — written, updated, consolidated or pruned — for a concrete future reader, with runtime behaviour unchanged | `modes/document.md` |
+| document | durable, verified technical docs and scoped engineering artefacts — written, updated, consolidated or pruned — for a concrete future reader, with runtime behaviour unchanged | `modes/document.md` |
 | review | a context-grounded critique, verdict and calibrated author-facing feedback on someone else's PR, patch or RFC | `modes/review.md` |
 | decommission | safe, complete subtraction with no replacement — retiring dead code, stale flags, endpoints, tables or services across every layer | `modes/decommission.md` |
 | recover | wrong live state made right again — corrupted records repaired, escaped effects compensated, dropped work replayed — exactly once, with proof and a record | `modes/recover.md` |
+| grill | interactive pressure-testing of their own idea, design, architecture, proposal or plan until its assumptions, contradictions, failure modes and unmade decisions stand coherent and owned before committing | `modes/grill.md` |
 
 Each mode sets what you are optimising for. Changing mode is a decision that shapes the work, so it is the user's — propose a switch when what the work needs to optimise for shifts, treat a direct request for another mode's work as their call to switch, and when closing a mode bundle the closing confirmation with the proposed next mode so the user can accept and move on in one answer.
 
-`sdlc` spans the six pipeline modes and lets the agent move between them by itself, reading each pipeline mode's file and its listed shared files as the work enters or re-enters that stage. It is never chosen for the user, and is entered only when they ask for it by name. Switching to a side-kick — or returning from one — still needs the user's agreement, and `sdlc` holds only for the delivery arc it was invoked for. Its file is `modes/sdlc.md`.
+`sdlc` spans the six pipeline modes and lets the agent move between them by itself, reading each pipeline mode's file and its required files (plus any conditional file that applies) as the work enters or re-enters that stage. It is never chosen for the user, and is entered only when they ask for it by name. Switching to a side-kick — or returning from one — still needs the user's agreement, and `sdlc` holds only for the delivery arc it was invoked for. Its file is `modes/sdlc.md`.
 
 ## What to read
 
-Before you act in a mode, read these in full. A goal that was not read cannot be held.
+A goal that was not read cannot be held. Files listed under a mode's Goals are either **required** or **conditional** (read lazily).
+
+**Required** — read in full before acting in a mode:
 
 1. `core.md`, the goals that hold in every mode
 2. the mode's file
-3. every file that the mode's file lists under Goals (for `sdlc`, read each pipeline mode's file and its listed shared files as work enters or re-enters that stage)
+3. every required file that the mode's file lists under Goals (for `sdlc`, read each pipeline mode's file and its required files as work enters or re-enters that stage)
 
-When the mode changes, read the new mode's file and what it lists. `core.md` holds throughout. When the files are no longer in view, as after a long session or a summary of it, read them again.
+**Conditional** — read in full only when its condition holds (before or mid-mode), leaving non-matching files unread and without mode-switch ceremony:
+
+- any conditional file that the mode's file lists under Goals (such as an artefact file under `artefacts/`)
+
+When the mode changes, read the new mode's file and its required files, plus any conditional file that applies. `core.md` holds throughout. When files are no longer in view, as after a long session or a summary of it, read them again.

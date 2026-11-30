@@ -8,7 +8,7 @@ It falls short when hardening patches only yesterday's trigger or misses shadow 
 
 ## Goals
 
-These goals hold here as well. Read each file in full:
+**Required.** These goals hold here as well. Read each file in full:
 
 - `../shared/robustness.md`
 - `../shared/verification.md`

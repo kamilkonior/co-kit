@@ -8,7 +8,7 @@ It falls short when fixes are guessed before the cause is proved, volatile trace
 
 ## Goals
 
-These goals hold here as well. Read each file in full:
+**Required.** These goals hold here as well. Read each file in full:
 
 - `../shared/diagnosis.md`
 - `../shared/synthesis.md`

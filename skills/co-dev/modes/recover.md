@@ -8,7 +8,7 @@ It falls short when recovery acts on phantom view lag without confirming authori
 
 ## Goals
 
-These goals hold here as well. Read each file in full:
+**Required.** These goals hold here as well. Read each file in full:
 
 - `../shared/fidelity.md`
 - `../shared/verification.md`

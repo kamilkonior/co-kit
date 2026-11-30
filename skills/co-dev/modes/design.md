@@ -8,7 +8,7 @@ It falls short when an accidental shape stands, the surface mirrors internal mec
 
 ## Goals
 
-These goals hold here as well. Read each file in full:
+**Required.** These goals hold here as well. Read each file in full:
 
 - `../shared/modularity.md`
 - `../shared/coherence.md`

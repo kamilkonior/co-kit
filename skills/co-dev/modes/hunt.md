@@ -8,7 +8,7 @@ It falls short when hunting skims uniformly like a shallow linter, quits after o
 
 ## Goals
 
-These goals hold here as well. Read each file in full:
+**Required.** These goals hold here as well. Read each file in full:
 
 - `../shared/robustness.md`
 - `../shared/verification.md`

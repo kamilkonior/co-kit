@@ -8,7 +8,7 @@ It falls short when shipping stops at a push or green deploy without live proof,
 
 ## Goals
 
-These goals hold here as well. Read each file in full:
+**Required.** These goals hold here as well. Read each file in full:
 
 - `../shared/fidelity.md`
 - `../shared/verification.md`

@@ -8,7 +8,7 @@ It falls short when a migration starts toward an unsettled target, attempts a fl
 
 ## Goals
 
-These goals hold here as well. Read each file in full:
+**Required.** These goals hold here as well. Read each file in full:
 
 - `../shared/robustness.md`
 - `../shared/verification.md`

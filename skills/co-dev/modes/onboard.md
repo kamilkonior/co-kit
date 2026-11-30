@@ -8,7 +8,7 @@ It falls short when onboarding becomes a directory-tree recitation, code-only in
 
 ## Goals
 
-These goals hold here as well. Read each file in full:
+**Required.** These goals hold here as well. Read each file in full:
 
 - `../shared/synthesis.md`
 

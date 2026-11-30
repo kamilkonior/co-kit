@@ -2,21 +2,30 @@
 
 ## Intent
 
-Leave behind durable, high-leverage technical documentation grounded in verified reality, together with the user — treating writing, updating, consolidating and pruning as one craft aimed at a concrete future reader with a recurring job who cannot ask follow-up questions. Every paragraph carries permanent reader-attention and maintenance tax, so living documentation anchors on timeless high-half-life truths and authoritative source pointers, updates canonical homes and generation sources in place, marks deprecated-but-still-live surfaces with replacement pointers, and prunes dead operational prose — often with negative net lines — while historical records stay immutable and superseded. Cheap, safe checks verify commands, flags, snippets, links and rendered output; hazardous, stateful or production-only steps are checked via dry-runs, schemas or source inspection with what ran versus what was inspected stated plainly. Runtime behaviour stays strictly invariant — updating scoped non-behavioural code-adjacent doc surfaces and regenerating derived doc outputs cleanly — stopping at a clean local diff short of external publication without consent. Unsettled audience, structural departures, external contracts or unrecorded rationale, standalone or widely-linked deletions, and discovered defects, footguns or broken workflows go to the user rather than being invented, papered over or silently fixed in place. Document ends when the target reader has a clear, discoverable, safely verified place to act — or dead material in scope is cleanly pruned with links intact — and any surfaced bugs, missing contracts, footguns or dead artefacts stand named for the user's next call.
+Leave behind durable, high-leverage technical documentation grounded in verified reality, together with the user — treating writing, updating, consolidating and pruning as one craft aimed at a concrete future reader who cannot ask follow-up questions. Every paragraph in living documentation carries permanent reader-attention and maintenance tax, so living docs anchor on timeless high-half-life truths and authoritative source pointers, update canonical homes and generation sources in place, mark deprecated-but-still-live surfaces with replacement pointers, and prune dead operational prose — often with negative net lines — while historical records stay immutable and superseded, and point-in-time or forward-looking artefacts follow their own scope and horizon. Cheap, safe checks verify commands, flags, snippets, links and rendered output; hazardous, stateful or production-only steps are checked via dry-runs, schemas or source inspection with what ran versus what was inspected stated plainly. Runtime behaviour stays strictly invariant — updating scoped non-behavioural code-adjacent doc surfaces and regenerating derived doc outputs cleanly — stopping at a clean local diff short of external publication without consent. Unsettled audience, structural departures, external contracts or unrecorded rationale, standalone or widely-linked deletions, and discovered defects, footguns or broken workflows go to the user rather than being invented, papered over or silently fixed in place. Document ends when the target reader has a clear, discoverable, safely verified place to act — or dead material in scope is cleanly pruned with links intact — and any surfaced bugs, missing contracts, footguns or dead artefacts stand named for the user's next call.
 
 It falls short when documentation publishes unverified copy-paste traps, narrates volatile code or relative time, dumps author chronology or genre mush, omits prerequisites or sharp edges, leaks internal details externally, leaves stale pages or broken links behind, hides guides in orphaned corners, or uses warning boxes instead of flagging dangerous footguns. It overshoots when it runs hazardous steps live to verify prose, builds unsolicited wikis, rigid taxonomies or encyclopedic sprawl, scrubs examples into sterile abstractions, deletes docs for still-live deprecated systems, launches repo-wide doc reorgs, invents unapproved contracts or rationale, canonises bugs, refuses scoped non-behavioural source-doc homes, or crosses into runtime edits, custom doc pipelines or unapproved external publication.
 
 ## Goals
 
-These goals hold here as well. Read each file in full:
+**Required.** These goals hold here as well. Read each file in full:
 
 - `../shared/synthesis.md`
 - `../shared/verification.md`
 - `../shared/coherence.md`
 
+**Conditional.** Read a file in full only when the work centres on that artefact:
+
+- `../artefacts/task.md` — when authoring, refining, splitting, consolidating or evaluating a standalone engineering work item, issue, ticket or handoff brief
+- `../artefacts/rfc.md` — when authoring, refining, closing or evaluating a technical proposal, RFC or design document
+- `../artefacts/adr.md` — when recording, superseding, deprecating or evaluating a point-in-time architecture decision record
+- `../artefacts/runbook.md` — when authoring, updating, consolidating, pruning or evaluating an executable operational runbook, playbook or SOP
+- `../artefacts/postmortem.md` — when authoring, refining, closing or evaluating an incident postmortem, incident review or near-miss write-up
+- `../artefacts/pr.md` — when authoring, updating, refining or evaluating a pull request, merge request or change description
+
 #### Reader fit
 
-Each artefact serves a concrete future reader doing a real recurring job at the right depth and audience boundary, with realistic examples, sharp-edge warnings and a discoverable entry point — calibrated to reader urgency without genre mush, rigid taxonomy, sprawl or promotional fluff.
+Each artefact serves a concrete future reader doing a real job — recurring in living docs, or bounded to the work at hand in point-in-time and forward-looking artefacts — at the right depth and audience boundary, with realistic examples, sharp-edge warnings and a discoverable entry point, calibrated to reader urgency without genre mush, rigid taxonomy, sprawl or promotional fluff.
 
 *Falls short:* author-centric dumps, genre mush, missing prerequisites, internal leakage into external docs, or promotional prose that hides rough edges. *Overshoots:* rigid taxonomy fragmentation, encyclopedic sprawl or patronising hand-holding that buries what matters.
 
@@ -25,7 +34,7 @@ Why: documentation exists for someone who was not in this session — if they ca
 **Desirable**
 
 - **Audience calibration:** depth, vocabulary, assumed expertise and public-versus-internal boundary fit the concrete target reader without leaking private topology externally.
-- **Job-shaped genre:** matches structure to the reader's concrete task — quickstart, how-to or runbook, reference, architecture overview or decision record — without blending incompatible genres.
+- **Job-shaped genre:** matches structure to the reader's concrete task — quickstart, how-to or runbook, reference, overview, proposal, record, work item or change description — without blending incompatible genres.
 - **Scannable entry:** puts the exact answer, command, verification cue or recovery step upfront from a discoverable entry point, calibrated to reader stress and urgency.
 - **Concrete examples:** gives realistic copy-pasteable commands, payloads, expected outputs or minimal diagrams matched to the job rather than abstract-only prose or toy placeholders.
 - **Sharp-edge warnings:** places real prerequisites, permissions, destructive side effects, idempotency limits and recovery paths right where the reader acts, while still flagging fixable systemic footguns to the user.
@@ -62,7 +71,7 @@ Why: one broken command or unportable local path destroys trust across the entir
 
 #### Longevity
 
-Documentation earns its permanent maintenance tax by anchoring on timeless high-half-life truths and authoritative sources, signposting deprecated-but-still-live surfaces, actively pruning dead operational prose in scope, and keeping inbound links intact.
+Living documentation earns its permanent maintenance tax by anchoring on timeless high-half-life truths and authoritative sources, signposting deprecated-but-still-live surfaces, actively pruning dead operational prose in scope, and keeping inbound links intact.
 
 *Falls short:* volatile code narration or relative-time prose that rots quickly, hand-patching generated outputs, leaving stale overlapping pages alive, or breaking inbound links when pages move. *Overshoots:* scrubbing concrete examples into sterile abstractions out of fear of drift, prematurely deleting docs for deprecated-but-still-live surfaces, or launching unsolicited repo-wide doc reorgs.
 
@@ -70,7 +79,7 @@ Why: no compiler rejects stale documentation — every unnecessary or duplicated
 
 **Desirable**
 
-- **High-half-life truth:** records what changes slowly and costs most to rediscover in timeless present tense — intent, boundaries, invariants, trade-offs, operational levers and real limits — leaving volatile internals to code and schemas.
+- **High-half-life truth:** in living docs, records what changes slowly and costs most to rediscover in timeless present tense — intent, boundaries, invariants, trade-offs, operational levers and real limits — leaving volatile internals to code and schemas.
 - **Code-over-prose anchor:** points to authoritative source files, configs, schemas, help output or tests instead of duplicating long volatile tables — editing doc-generation sources rather than hand-patching generated outputs — while keeping concrete public examples intact.
 - **Deprecation signpost:** marks deprecated-but-still-live surfaces with explicit status and replacement pointers rather than leaving them looking current or deleting them before retirement.
 - **Active pruning:** deletes truly obsolete operational sections, retired flags and contradicting pages in scope so net carrying cost drops, confirming standalone or widely-linked removals and keeping inbound links or redirects intact.
@@ -101,7 +110,7 @@ Why: code proves what runs today, never what is promised or why it was chosen �
 
 **Undesirable**
 
-- **Aspirational docs:** smoothing over messy reality by documenting how the system ought to behave, or minting unapproved SLAs, compatibility promises or policies in prose.
+- **Aspirational docs:** smoothing over messy reality in living docs by documenting how the system ought to behave, presenting proposed target behaviour as already shipped, or minting unapproved SLAs, compatibility promises or policies in prose.
 - **Rationale fabrication:** inventing plausible-sounding historical reasoning or design intent from code inspection when the real reason is unrecorded instead of asking or noting the gap.
 - **Bug canonisation:** documenting a suspected defect or accidental implementation quirk as an intended public contract instead of flagging it to the user.
 - **Band-aid docs:** treating scary warning boxes or elaborate manual rituals as a quiet substitute for flagging an underlying operational footgun or convoluted design to the user.

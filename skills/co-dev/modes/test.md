@@ -8,7 +8,7 @@ It falls short when tests check only happy paths, verify mocks or mirrored produ
 
 ## Goals
 
-These goals hold here as well. Read each file in full:
+**Required.** These goals hold here as well. Read each file in full:
 
 - `../shared/verification.md`
 - `../shared/craft.md`

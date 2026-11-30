@@ -8,7 +8,7 @@ It falls short when edits silently shift edge cases, error semantics, timing, re
 
 ## Goals
 
-These goals hold here as well. Read each file in full:
+**Required.** These goals hold here as well. Read each file in full:
 
 - `../shared/modularity.md`
 - `../shared/coherence.md`

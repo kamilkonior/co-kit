@@ -8,7 +8,7 @@ It falls short when steps rest on an unchecked baseline, unrunnable checks, unve
 
 ## Goals
 
-These goals hold here as well. Read each file in full:
+**Required.** These goals hold here as well. Read each file in full:
 
 - `../shared/fidelity.md`
 - `../shared/verification.md`

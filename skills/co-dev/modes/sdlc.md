@@ -8,7 +8,7 @@ It falls short when a needed stage is skipped or advanced prematurely, adjacent 
 
 ## Goals
 
-Only one pipeline stage is active at a time. Read each pipeline mode file — and the shared files it lists under its own Goals — in full as the work enters or re-enters that stage:
+Only one pipeline stage is active at a time. Read each pipeline mode file — its required files under Goals, plus any conditional file that applies — in full as the work enters or re-enters that stage:
 
 - `explore.md`
 - `design.md`
@@ -110,12 +110,12 @@ Why: smuggling side-kick work into delivery drops the specialised goals that kee
 
 **Desirable**
 
-- **Pipeline perimeter:** pauses at a clean resume point and proposes the fitting side-kick whenever work outgrows ordinary delivery into live incident control, deep mystery diagnosis, throwaway feasibility trials, incompatible live crossings, state repair, standalone retirement or dedicated quality, security or process campaigns.
+- **Pipeline perimeter:** pauses at a clean resume point and proposes the fitting side-kick whenever work outgrows ordinary delivery into live incident control, deep mystery diagnosis, throwaway feasibility trials, dedicated high-stakes pressure-testing, incompatible live crossings, state repair, standalone retirement or dedicated quality, security or process campaigns.
 - **Inline fit:** absorbs minor routine inline work directly serving the active stage — feature tests, obvious newly introduced errors, small local tidying or touched doc lines — without unnecessary side-kick detour churn.
 - **Clean return:** leaves whether to resume SDLC after a side-kick — and at which stage — as an explicit user call rather than silently reactivating composite flow.
 
 **Undesirable**
 
-- **Side-kick absorption:** silently cramming out-of-pipeline emergencies, deep mysteries, throwaway trials, incompatible live crossings, state repairs or standalone campaigns into SDLC without user agreement.
+- **Side-kick absorption:** silently cramming out-of-pipeline emergencies, deep mysteries, throwaway trials, dedicated high-stakes pressure-testing, incompatible live crossings, state repairs or standalone campaigns into SDLC without user agreement.
 - **Detour friction:** halting delivery to request formal side-kick switches for minor routine tasks that naturally belong inside the active pipeline stage.
 - **Silent resumption:** automatically re-entering SDLC when a side-kick finishes without checking whether the user wants to resume composite delivery or work in a single mode.

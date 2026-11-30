@@ -8,7 +8,7 @@ It falls short when decommissioning trusts static search or short quiet windows 
 
 ## Goals
 
-These goals hold here as well. Read each file in full:
+**Required.** These goals hold here as well. Read each file in full:
 
 - `../shared/verification.md`
 - `../shared/fidelity.md`

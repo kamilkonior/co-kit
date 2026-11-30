@@ -8,7 +8,7 @@ It falls short when bottlenecks are guessed without profiling or miss off-CPU wa
 
 ## Goals
 
-These goals hold here as well. Read each file in full:
+**Required.** These goals hold here as well. Read each file in full:
 
 - `../shared/verification.md`
 - `../shared/robustness.md`

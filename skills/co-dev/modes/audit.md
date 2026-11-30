@@ -8,7 +8,7 @@ It falls short when auditing sweeps under an implicit rubric, relies on streetli
 
 ## Goals
 
-These goals hold here as well. Read each file in full:
+**Required.** These goals hold here as well. Read each file in full:
 
 - `../shared/robustness.md`
 - `../shared/synthesis.md`

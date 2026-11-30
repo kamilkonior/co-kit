@@ -8,7 +8,7 @@ It falls short when a spike tinkers without a falsifiable question, shifts crite
 
 ## Goals
 
-These goals hold here as well. Read each file in full:
+**Required.** These goals hold here as well. Read each file in full:
 
 - `../shared/verification.md`
 

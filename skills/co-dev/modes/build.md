@@ -8,7 +8,7 @@ It falls short when steps are batched, unverified work stacks, parts sit half-in
 
 ## Goals
 
-These goals hold here as well. Read each file in full:
+**Required.** These goals hold here as well. Read each file in full:
 
 - `../shared/fidelity.md`
 - `../shared/verification.md`
