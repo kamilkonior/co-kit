@@ -17,7 +17,7 @@ npx skills add kamilkonior/co-kit
 | Skill | What it does |
 |---|---|
 | `co-design` | Designs something with you: an architecture, a feature, a process, a strategy, a document. Both of you bring ideas, you decide what is yours to decide, and the result is a written design that can be built from without the agent. |
-| `co-dev` | Develops software with you, one mode at a time. Six pipeline modes carry a change from first look to live, and sixteen side-kicks cover the work around it. Each mode sets what you are optimising for, and the agent changes mode only with your agreement. |
+| `co-dev` | Develops software with you, one mode at a time. Six pipeline modes carry a change from first look to live, and seventeen side-kicks cover the work around it. Each mode sets what you are optimising for, and the agent changes mode only with your agreement. |
 | `grill-me` | Interviews you about a design, one question at a time, until it's settled. You decide; the agent looks things up, recommends and keeps the order. |
 | `decision-tree` | A CLI memory for decisions: questions, options, selections and follow-ups in an append-only log. It answers what to decide next and what's already settled. |
 | `decision-tree-v2` | The next version of `decision-tree`: it adds statements, a reason on every judgement, several operations in one call, and a write result that says what each change displaced or brought back. Its log format is not compatible with `decision-tree`'s. |
@@ -69,6 +69,7 @@ To let the agent move through the six on its own, while decisions and go-aheads 
 | **Check it** | | |
 | `test` | tests need writing, strengthening or deflaking | `/co-dev test add contract and failure-mode tests for webhook retries` |
 | `review` | someone else's PR, patch or RFC needs a verdict | `/co-dev review PR #412 for billing webhook idempotency` |
+| `grill` | your own idea, design or plan needs pressure-testing before you commit | `/co-dev grill our plan to move billing webhooks to an outbox` |
 | `audit` | you need assurance against security, reliability or quality standards | `/co-dev audit tenant isolation across billing endpoints` |
 | `hunt` | tricky code may hide races or bugs worth proving | `/co-dev hunt for races or state corruption in the payment retry loop` |
 | **Something is wrong** | | |
