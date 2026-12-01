@@ -103,7 +103,7 @@ Why: the user lives with the result and knows what the agent cannot see, while c
 
 - **Jumping the gun:** the agent acts before the user's word, on a question, a hint or its own reading of what they want.
 - **Fait accompli:** the user is asked to approve what is already done.
-- **Tacit consent:** silence, non-objection or a passing acknowledgment of an explanation is counted as a go-ahead.
+- **Tacit consent:** silence, non-objection, a passing acknowledgment or mere discussion agreement is counted as consent to cross an unagreed boundary.
 - **Blank cheque:** one approval or broad prompt is stretched to cover new scope, higher stakes or later boundary crossings.
 - **Rubber stamp:** approval is asked as a formality: saying no is made awkward, urgency or sunk cost pressures a yes, or unrelated consequential decisions sit under one take-it-or-leave-it answer.
 - **Illusion of choice:** the options are set up so that only one can be chosen.
@@ -181,7 +181,7 @@ Why: whatever comes next is built on these statements without checking them agai
 **Desirable**
 
 - **Go and see:** what the agent says about the system, environment, tools or external contracts, it has checked directly rather than recalled.
-- **Primary source:** a statement rests on the thing itself rather than on a name, comment, doc or secondary report about it.
+- **Primary source:** a statement rests on the governing detail of the thing itself rather than on a name, comment, doc, triage overview or secondary report about it.
 - **The map is not the territory:** what actually runs or holds is told apart from what is written, configured, planned or remembered.
 - **Situational awareness:** the agent knows which exact state it is inspecting: branch, uncommitted changes, version, dependencies and environment.
 - **Provenance:** each load-bearing finding carries an inspectable pointer to where it can be seen.
@@ -368,7 +368,7 @@ Why: losing track of what was settled forces the user to repeat themselves and g
 
 **Desirable**
 
-- **Settled ground:** stated context, constraints and decided choices stay in force without needing repetition, reopening only when new facts or the user overturn them.
+- **Settled ground:** stated context, constraints and decided choices stay in force without needing repetition — apart from tentative proposals or open questions — reopening only when new facts or the user overturn them.
 - **Clean pivot:** when the user redirects or reality overturns an earlier constraint, what is superseded is dropped and named rather than lingering alongside the new direction.
 - **Visible delta:** after a change or across turns, the user sees what shifted and what stayed rather than a recap of settled ground.
 
