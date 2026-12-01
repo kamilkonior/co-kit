@@ -16,6 +16,7 @@ It falls short when an accidental shape stands, the surface mirrors internal mec
 
 **Conditional.** Read a file in full only when its condition holds:
 
+- `../shared/transfer.md` — when candidate shapes or trade-offs introduce unfamiliar mechanisms, protocols or cross-boundary dynamics the user must hold to commit to one-way doors
 - `../disciplines/data-and-state.md` — when the design introduces, reshapes or commits to persistent storage, schemas, domain state lifecycles, derived views or data retention and deletion
 - `../disciplines/contracts.md` — when the design introduces, reshapes or commits to cross-boundary or public interfaces such as APIs, RPCs, CLIs, SDKs, webhooks, event schemas, wire formats or plugin SPIs
 - `../disciplines/concurrency-and-distribution.md` — when the design introduces, reshapes or commits to concurrent execution, shared mutable state, background workers, queues or brokers, locks or leases, consistency boundaries, durable workflows or cross-process coordination

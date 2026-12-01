@@ -16,6 +16,7 @@ It falls short when auditing sweeps under an implicit rubric, relies on streetli
 
 **Conditional.** Read a file in full only when its condition holds:
 
+- `../shared/transfer.md` — when the audit spans unfamiliar surfaces or uncovers complex cross-boundary or compound mechanisms the user must hold to weigh risk disposition
 - `../disciplines/data-and-state.md` — when the audit rubric covers data integrity, persistent storage, schemas, domain state lifecycles, derived views or data retention and deletion
 - `../disciplines/contracts.md` — when the audit rubric covers cross-boundary or public interfaces such as APIs, RPCs, CLIs, SDKs, webhooks, event schemas, wire formats or plugin SPIs
 - `../disciplines/concurrency-and-distribution.md` — when the audit rubric covers concurrent execution, shared mutable state, background workers, queues or brokers, locks or leases, consistency boundaries, durable workflows or cross-process coordination

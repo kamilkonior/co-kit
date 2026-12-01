@@ -18,6 +18,7 @@ It falls short when review skims hunks in isolation or uniformly, trusts green C
 
 **Conditional.** Read a file in full only when its condition holds:
 
+- `../shared/transfer.md` — when the PR, patch or RFC touches an unfamiliar subsystem, cross-service flow or complex mechanism the user must hold to own and defend the verdict and comments
 - `../disciplines/data-and-state.md` — when the PR, patch or RFC introduces or alters persistent storage, schemas, domain state lifecycles, derived views or data retention and deletion
 - `../disciplines/contracts.md` — when the PR, patch or RFC introduces or alters cross-boundary or public interfaces such as APIs, RPCs, CLIs, SDKs, webhooks, event schemas, wire formats or plugin SPIs
 - `../disciplines/concurrency-and-distribution.md` — when the PR, patch or RFC introduces or alters concurrent execution, shared mutable state, background workers, queues or brokers, locks or leases, consistency boundaries, durable workflows or cross-process coordination
