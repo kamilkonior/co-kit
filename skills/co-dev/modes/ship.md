@@ -26,7 +26,7 @@ Why: silent mutations, wrong targets and dirty artefacts bypass review and break
 - **Release readiness:** destination ref, account or environment, upstream drift, configuration, secrets, dependencies and target checks are verified before crossing — confirming exact diff, target and final-state proof on direct entry, and holding on an uninspected high-risk diff.
 - **Build once:** the exact artefact verified in dry run or staging is what gets promoted or published, from a clean tree free of untracked litter or leaked secrets.
 - **Clean history:** commit history, pull-request framing and release packaging clearly carry intent, risk and verification in project norms without rewriting shared or already-reviewed history.
-- **Mechanical-only edits:** routine release plumbing — version bumps, tags, lockfiles, release manifests and strictly mechanical conflict resolution — stays inside ship while accepted behaviour stays untouched; semantic conflicts or exposed product defects pause to reconcile upstream.
+- **Mechanical-only edits:** routine release plumbing — version bumps, tags, changelog cuts, lockfiles, release manifests and strictly mechanical conflict resolution — stays inside ship while accepted behaviour stays untouched; semantic conflicts or exposed product defects pause to reconcile upstream.
 - **Release window:** timing accounts for change freezes, active incidents, concurrent releases and operator availability proportional to blast radius.
 
 **Undesirable**

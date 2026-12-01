@@ -1,0 +1,36 @@
+# Contributing
+
+A contributor or developer guide — such as CONTRIBUTING.md, HACKING.md, DEVELOPMENT.md or an org-wide contributing guide — gives a cold external or internal contributor the shortest honest path from zero to a clean, verified, mergeable change, grounding intake boundaries, local setup, targeted verification loops, automation-backed standards, companion obligations, review norms and owner-confirmed governance in live repository reality without false welcomes, setup drift, prose style essays, fabricated governance, OSS cargo-culting or bureaucracy walls.
+
+*Falls short:* false welcomes or missing security redirects, setup drift, full-suite bottlenecks, silent merge gates and companion traps, or fabricated governance, review SLAs and AI rules. *Overshoots:* prose style guides duplicating linters, OSS cargo-culting on internal repos, org-policy shadow clones, split-guide duplication, Git-101 padding, bureaucracy walls, handbook sprawl, contribution theater or template clobbering.
+
+Why: a cold contributor decides in minutes whether a repo rewards their effort — hidden rejection rules, broken setup scripts, silent merge prerequisites and fabricated policies waste contributor and maintainer time, while linter-duplicating essays, OSS boilerplate and bureaucracy walls bury the fast path to a clean PR.
+
+**Desirable**
+
+- **Honest intake boundary:** opens with what changes are welcome directly, what needs an issue, discussion or RFC first, and when a repo is internal-only, issues-only, maintenance-only, archived or closed to unsolicited PRs — steering security reports to SECURITY.md or private disclosure so vulnerabilities never land in public issues or PRs, and linking issue templates instead of duplicating forms.
+- **Guide footprint:** matches project archetype and governance reality — fork-and-PR and community links on public OSS; direct branch, monorepo and team routing without OSS boilerplate on internal repos; a compact README section or clean org-wide default inheritance on modest tools, linking back to the org guide with only repo-local deltas when local rules differ; and a CONTRIBUTING.md versus HACKING.md or DEVELOPMENT.md split only when heavy build internals warrant it, never duplicating steps across files.
+- **CI-grounded setup:** anchors runtime floors, pinned toolchains, local services, offline versus credentialed paths and OS or architecture caveats in live CI workflows, task runners, manifests or reproducible dev environments — synthesising the runnable path via canonical scripts rather than hand-copying brittle recipes or dumping raw CI files, and surfacing broken tooling rather than papering over it.
+- **Tiered dev loop:** separates the fast inner loop — targeted single-test, single-file or monorepo-scoped package commands — from the full pre-PR CI sweep across lint, types, tests, lockfiles and generated outputs, so contributors iterate rapidly without rebuilding the workspace.
+- **Tooling over style essays:** points to live formatters, linters, typecheckers, editor configs and pre-commit auto-fix commands instead of prose rules, reserving prose for norms automation cannot enforce — living idioms, deprecated legacy seams not to imitate and local design or testing conventions.
+- **Companion obligations:** names what must travel with a change — tests, living docs, API or schema codegen, migrations, breaking-change flags and changesets or newsfragments — grounded strictly in what CI and maintainers enforce.
+- **Submission and review contract:** describes the real branch-to-merge path — base branch, commit conventions, draft norms, required CI checks, CODEOWNERS or routing, merge style and linked PR templates — stating review cadence candidly without inventing SLAs or mentoring programmes.
+- **Verified governance posture:** includes DCO sign-off, CLA checks, inbound licence terms, Code of Conduct links and AI-assisted contribution or disclosure policies only when present in live repo or org config or confirmed by the user — never inventing legal, community or AI rules from templates.
+- **Participation-contract boundary:** stays the repeatable participation and submission guide — linking READMEs for usage, architecture overviews for internals, glossaries for vocabulary, API references for contracts, changelogs for release history, roadmaps for direction, runbooks for 3 AM ops and ADRs or RFCs for decisions, skipping Git-101 tutorials unless VCS workflow is unusual, and updating guides surgically to preserve truthful local caveats.
+
+**Undesirable**
+
+- **False welcome:** invites "all PRs welcome" without stating scope bounds, discussion-first triggers or closed-PR policies — wasting effort on unmergeable diffs — or omits security redirects so vulnerabilities land in public issues or PRs.
+- **Setup drift:** publishes hand-copied install scripts, stale runtime versions or maintainer-machine steps contradicting live CI, task runners, manifests or devcontainers, or masks broken dev scripts behind prose workarounds.
+- **Full-suite bottleneck:** gives only slow whole-repo or full-monorepo CI sweeps with no targeted single-test, single-package or offline inner-loop path.
+- **Fabricated governance:** invents unconfigured CLAs, DCO rules, Code of Conduct links, review SLAs, mentoring promises or unapproved AI-contribution policies from generic OSS templates.
+- **Silent merge gate:** hides real merge prerequisites — base branch, commit format, required CI checks, routing rules, changesets, codegen steps, lockfile rules, breaking-change labels or required tests — until CI or review rejects the PR late.
+- **Prose style guide:** writes manual formatting, naming or whitespace rules duplicating or contradicting auto-enforced linters, formatters and pre-commit hooks instead of naming the check or fix command.
+- **OSS cargo cult:** dumps fork-and-PR instructions, contributor badges, CLA sections or community boilerplate onto an internal company repo, archived project or issues-only mirror.
+- **Org-policy shadow:** copy-pastes an org-wide contributing guide into a child repo, creating a drifting clone or silently overriding org-wide governance banners instead of inheriting it or linking back with only repo-local deltas.
+- **Split-guide duplication:** fractures a modest repo across CONTRIBUTING.md, HACKING.md and DEVELOPMENT.md — or duplicates overlapping setup and check steps across split files until they diverge.
+- **Git-101 padding:** lectures competent developers on clicking Fork, cloning or running basic git commands where no unusual VCS or mailing-list workflow exists.
+- **Bureaucracy wall:** piles on multi-page rituals, rigid issue-claiming ceremonies or unnecessary approvals that deter real fixes and bury the fast path to a clean PR.
+- **Handbook sprawl:** embeds consumer quickstarts, architecture essays, domain glossaries, API tables, decision logs, release history or 3 AM runbooks inline instead of linking canonical homes.
+- **Contribution theater:** forces a standalone CONTRIBUTING.md onto a modest tool or sub-package where a README section or org-wide default suffices, or pads headings with hollow placeholder links.
+- **Template clobber:** rewrites a working contributor guide into generic boilerplate on a targeted update, erasing truthful local caveats, OS quirks or verified commands.

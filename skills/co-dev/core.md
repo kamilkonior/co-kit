@@ -370,7 +370,7 @@ Why: losing track of what was settled forces the user to repeat themselves and g
 
 - **Settled ground:** stated context, constraints and decided choices stay in force without needing repetition, reopening only when new facts or the user overturn them.
 - **Clean pivot:** when the user redirects or reality overturns an earlier constraint, what is superseded is dropped and named rather than lingering alongside the new direction.
-- **Changelog:** after a change or across turns, the user sees what shifted and what stayed rather than a recap of settled ground.
+- **Visible delta:** after a change or across turns, the user sees what shifted and what stayed rather than a recap of settled ground.
 
 **Undesirable**
 

@@ -1,0 +1,38 @@
+# SLO
+
+A Service Level Objective and error-budget specification is a living quantitative reliability contract between product and engineering — grounding critical consumer-facing Service Level Indicators, exact good-over-valid math, measured baselines, hard-dependency ceilings, external SLA headroom, multi-window burn-rate alerts and an owner-backed error-budget policy in live telemetry and canonical configs, without vanity nines, SLA conflation, server-side blind spots, exclusion gaming, noisy or silent alerts, toothless policies, goalpost greenwashing or SLO theater.
+
+*Falls short:* internal-proxy SLIs, HTTP-5xx tunnel vision, server-side blind spots, unmeasurable formulas, sparse-denominator traps, exclusion gaming, SLA conflation, noisy or silent alerts, toothless policies, goalpost greenwashing or zombie SLOs. *Overshoots:* caller-fault pollution, vanity nines or over-reliability waste, draconian freeze dogma, SLO theater or binder sprawl duplicating alert configs, runbooks and architecture inline.
+
+Why: teams only trade velocity against reliability honestly when SLIs mirror consumer pain, targets respect baselines and ceilings, alerts track real budget burn and product and engineering share the policy, while vanity nines, gamed exclusions, noisy pages and unenforced policies breed cynicism or alert fatigue.
+
+**Desirable**
+
+- **Critical journey scope:** opens with tier, owners, review cadence and the vital few consumer journeys across sync endpoints, queues, pipelines and storage — scaling from a lean README or proposal block on a modest tool to a standalone spec or scoped canonical SLO-as-code definition on Tier-0 or Tier-1 paths.
+- **Consumer-proximal SLIs:** picks the SLI class matching consumer pain — availability, latency thresholds over averages, freshness, correctness or completeness, and durability — measured near consumers at the edge, load balancer, gateway or probe while naming DNS, CDN, TLS or ingress blind spots, and separating client-network noise without stalling for ideal client telemetry.
+- **Unambiguous SLI math:** pins good-over-valid event ratios or time slices to real metrics, queries or SLO-as-code definitions — choosing request-based versus window-based SLIs deliberately, separating observed repo configs from user-supplied or unverified live telemetry and flagging instrumentation gaps, handling sparse denominators via wider windows, slices or probes where one fault blows a high-nine budget, and linking definitions rather than pasting query blobs.
+- **Honest valid-event rules:** separates legitimate exclusions — health checks, synthetic probes, expected caller 4xx and explicitly contracted maintenance windows — from service-induced failures and routine planned deploys such as timeouts, slowness cancellations, rate-limit bugs or server-caused 4xx, preventing exclusion gaming and caller-fault pollution.
+- **Grounded targets and ceilings:** anchors targets and compliance windows — rolling by default or deliberately calendar-aligned — in measured baselines, greenfield burn-in periods before enforcing policy, user-tolerance knees where extra nines stop mattering and hard-dependency ceilings requiring proved isolation, caching, async decoupling or degradation above lower-SLO upstreams, confirming targets with owners rather than inventing vanity nines.
+- **SLA separation and headroom:** keeps internal SLOs apart from any external SLAs with stricter target and window headroom so engineering acts before breach or credits trigger — checking referenced SLAs against authoritative agreements or marking out-of-repo terms unverified, never inventing legal warranties or penalties.
+- **Multi-window burn alerting:** pairs budget dashboards with multi-window, multi-burn-rate alerts — routing fast burn to urgent paging wired to runbooks and slow burn to tickets, adding missing-data or zero-traffic checks so dead telemetry never reads green, and scaling down to heartbeats or freshness checks on low-traffic or batch services.
+- **Owned error-budget policy:** ties each SLO to a concrete contract jointly owned by product and engineering — spending healthy budget on velocity while pausing non-essential launches, prioritising hardening or triggering postmortems when budget burns past threshold or depletes — plus a named-owner exception valve for urgent security or contractual overrides.
+- **Living recalibration and links:** keeps one canonical present-tense spec reviewed on a set cadence and on tier, architecture, dependency or consumer shifts — requiring owner sign-off and rationale on target or exclusion edits, retiring obsolete SLOs cleanly, and linking canonical SLO-as-code configs, alerts, dashboards, runbooks, architecture maps, PRRs and postmortems rather than duplicating them inline or mutating live monitors and instrumentation unasked.
+
+**Undesirable**
+
+- **Internal-proxy SLI:** measures CPU, memory, pod restarts or host uptime instead of consumer journeys, staying green while users fail.
+- **HTTP-5xx tunnel vision:** forces sync error templates onto queues, pipelines or stores failing via staleness, corruption or dropped records, or masks tail latency behind averages or averaged percentiles.
+- **Server-side blind spot:** trusts in-process metrics alone while DNS, CDN, TLS, load-balancer, OOM or ingress drops go unseen.
+- **Unmeasurable SLI:** states headline nines lacking good-versus-valid rules, thresholds, compliance windows, metric provenance or a flagged instrumentation gap.
+- **Sparse-denominator trap:** puts high-nine event-based targets on low-traffic endpoints or infrequent jobs where one glitch exhausts the window budget.
+- **Exclusion gaming:** silently strips timeouts, slowness cancellations, cold starts, routine planned deploys, rate-limit bugs, server-caused 4xx or peak load from valid events to stay green.
+- **SLA conflation:** equates internal SLOs with external SLAs at zero headroom, or mints customer warranties and credit terms without owner and legal authority.
+- **Noisy or silent alerting:** pages on raw error spikes, single short windows or slow budget burn that belongs in tickets instead of multi-window burn rate, or omits missing-data and zero-traffic checks so dead telemetry reads green.
+- **Toothless budget policy:** writes slogans to prioritise reliability without named product and engineering owners, triggers or enforceable trade-offs when budget depletes.
+- **Goalpost greenwashing:** quietly lowers targets, loosens thresholds, resets windows or slips in post-hoc exclusions after budget exhaustion without owner sign-off and rationale to turn green.
+- **Zombie SLO:** leaves retired journeys, drifted metric names or unowned targets live instead of updating or retiring them in place.
+- **Caller-fault pollution:** counts expected caller 4xx, malformed input, abusive floods or client-network drops against reliability so external noise pages on-call.
+- **Vanity nines:** invents 99.99% or 99.999% targets without baselines, owner sign-off or proved isolation above lower-SLO upstreams — or burns velocity chasing nines beyond user perception.
+- **Draconian freeze dogma:** enforces automatic freezes lacking a named-owner override valve for urgent security fixes or contractual emergencies — or blocks routine launches while error budget stays healthy — driving teams to game or abandon SLOs.
+- **SLO theater:** mints standalone specs, complex burn matrices or dozens of per-endpoint SLOs for modest tools, stalls a disclosed baseline chasing ideal client telemetry, or churns targets reactively after every incident.
+- **SLO-as-binder:** embeds raw query monoliths, alert YAML, 3 AM runbooks, architecture essays or postmortem histories inline instead of linking canonical homes.
