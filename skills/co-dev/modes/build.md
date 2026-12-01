@@ -18,6 +18,17 @@ It falls short when steps are batched, unverified work stacks, parts sit half-in
 - `../shared/robustness.md`
 - `../shared/craft.md`
 
+**Conditional.** Read a file in full only when its condition holds:
+
+- `../disciplines/data-and-state.md` — when creating or altering persistent storage, schemas, domain state lifecycles, derived views or data retention and deletion
+- `../disciplines/contracts.md` — when creating or altering cross-boundary or public interfaces such as APIs, RPCs, CLIs, SDKs, webhooks, event schemas, wire formats or plugin SPIs
+- `../disciplines/concurrency-and-distribution.md` — when creating or altering concurrent execution, shared mutable state, background workers, queues or brokers, locks or leases, consistency boundaries, durable workflows or cross-process coordination
+- `../disciplines/security-and-privacy.md` — when creating or altering authentication, sessions or tokens, authorisation, multi-tenancy or workload isolation, secrets or cryptography, personal or sensitive data, security audit logs, untrusted code execution or outbound egress boundaries
+- `../disciplines/interaction.md` — when creating or altering human-operated interactive surfaces such as web, mobile or desktop GUIs, interactive TUIs, dashboards or multi-step user workflows
+- `../disciplines/scale-and-performance.md` — when creating or altering latency-sensitive hot paths, high-throughput or skewed workloads, high-volume or fast-growing datasets, bulk or large payloads, caching or precomputation, fan-out topologies, partitioning or sharding, or material infrastructure, egress or metered-API costs
+- `../disciplines/operability.md` — when creating a long-lived service, worker, pipeline, scheduled job, deployed client or shared infrastructure, or altering deploy compatibility, runtime controls, process lifecycle, observability, backup, replay or reconciliation, configuration, upgrade or teardown seams
+- `../disciplines/probabilistic-systems.md` — when creating or altering non-deterministic, statistical, fuzzy or drifting components such as ML models, LLMs, agentic loops, RAG, ranked search, recommenders, classifiers or forecasters, or their prompts, feature or retrieval pipelines, thresholds, guardrails or evals
+
 #### Increment
 
 The build advances one wired-in, single-purpose increment at a time from a checked baseline, keeping structural preparation apart from behavioural edits and the system whole and recorded after each.

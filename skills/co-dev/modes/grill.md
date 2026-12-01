@@ -16,6 +16,14 @@ It falls short when grilling asks verifiable codebase facts instead of looking t
 **Conditional.** Read a file in full only when its condition holds:
 
 - `../shared/modularity.md` — when the examined surface involves software architecture, interfaces or module boundaries
+- `../disciplines/data-and-state.md` — when the examined surface involves persistent storage, schemas, domain state lifecycles, derived views or data retention and deletion
+- `../disciplines/contracts.md` — when the examined surface involves cross-boundary or public interfaces such as APIs, RPCs, CLIs, SDKs, webhooks, event schemas, wire formats or plugin SPIs
+- `../disciplines/concurrency-and-distribution.md` — when the examined surface involves concurrent execution, shared mutable state, background workers, queues or brokers, locks or leases, consistency boundaries, durable workflows or cross-process coordination
+- `../disciplines/security-and-privacy.md` — when the examined surface involves authentication, sessions or tokens, authorisation, multi-tenancy or workload isolation, secrets or cryptography, personal or sensitive data, security audit logs, untrusted code execution or outbound egress boundaries
+- `../disciplines/interaction.md` — when the examined surface involves human-operated interactive surfaces such as web, mobile or desktop GUIs, interactive TUIs, dashboards or multi-step user workflows
+- `../disciplines/scale-and-performance.md` — when the examined surface involves latency-sensitive hot paths, high-throughput or skewed workloads, high-volume or fast-growing datasets, bulk or large payloads, caching or precomputation, fan-out topologies, partitioning or sharding, or material infrastructure, egress or metered-API costs
+- `../disciplines/operability.md` — when the examined surface introduces or reshapes a long-lived service, worker, pipeline, scheduled job, deployed client or shared infrastructure, or involves deploy compatibility, runtime controls, process lifecycle, observability, backup, replay or reconciliation, configuration, upgrade or teardown seams
+- `../disciplines/probabilistic-systems.md` — when the examined surface involves non-deterministic, statistical, fuzzy or drifting components such as ML models, LLMs, agentic loops, RAG, ranked search, recommenders, classifiers or forecasters, or their prompts, feature or retrieval pipelines, thresholds, guardrails or evals
 
 #### Groundwork
 

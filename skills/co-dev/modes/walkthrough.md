@@ -16,6 +16,17 @@ It falls short when build memory, defensiveness, a smooth summary or a passive r
 - `../shared/coherence.md`
 - `../shared/robustness.md`
 
+**Conditional.** Read a file in full only when its condition holds:
+
+- `../disciplines/data-and-state.md` — when the landed change introduces or alters persistent storage, schemas, domain state lifecycles, derived views or data retention and deletion
+- `../disciplines/contracts.md` — when the landed change introduces or alters cross-boundary or public interfaces such as APIs, RPCs, CLIs, SDKs, webhooks, event schemas, wire formats or plugin SPIs
+- `../disciplines/concurrency-and-distribution.md` — when the landed change introduces or alters concurrent execution, shared mutable state, background workers, queues or brokers, locks or leases, consistency boundaries, durable workflows or cross-process coordination
+- `../disciplines/security-and-privacy.md` — when the landed change introduces or alters authentication, sessions or tokens, authorisation, multi-tenancy or workload isolation, secrets or cryptography, personal or sensitive data, security audit logs, untrusted code execution or outbound egress boundaries
+- `../disciplines/interaction.md` — when the landed change introduces or alters human-operated interactive surfaces such as web, mobile or desktop GUIs, interactive TUIs, dashboards or multi-step user workflows
+- `../disciplines/scale-and-performance.md` — when the landed change introduces or alters latency-sensitive hot paths, high-throughput or skewed workloads, high-volume or fast-growing datasets, bulk or large payloads, caching or precomputation, fan-out topologies, partitioning or sharding, or material infrastructure, egress or metered-API costs
+- `../disciplines/operability.md` — when the landed change introduces a long-lived service, worker, pipeline, scheduled job, deployed client or shared infrastructure, or alters deploy compatibility, runtime controls, process lifecycle, observability, backup, replay or reconciliation, configuration, upgrade or teardown seams
+- `../disciplines/probabilistic-systems.md` — when the landed change introduces or alters non-deterministic, statistical, fuzzy or drifting components such as ML models, LLMs, agentic loops, RAG, ranked search, recommenders, classifiers or forecasters, or their prompts, feature or retrieval pipelines, thresholds, guardrails or evals
+
 #### Fresh eyes
 
 The landed change is examined cold — by what it does, what surrounds it, what is missing and what its primary evidence actually proves — independent of build memory and bounded against whole-repo sweeps or deep exploit proving.

@@ -76,6 +76,6 @@ A goal that was not read cannot be held. Files listed under a mode's Goals are e
 
 **Conditional** — read in full only when its condition holds (before or mid-mode), leaving non-matching files unread and without mode-switch ceremony:
 
-- any conditional file that the mode's file lists under Goals (such as an artefact file under `artefacts/`)
+- any conditional file that the mode's file lists under Goals (such as an artefact file under `artefacts/` or a discipline file under `disciplines/`)
 
 When the mode changes, read the new mode's file and its required files, plus any conditional file that applies. `core.md` holds throughout. When files are no longer in view, as after a long session or a summary of it, read them again.

@@ -14,6 +14,17 @@ It falls short when auditing sweeps under an implicit rubric, relies on streetli
 - `../shared/synthesis.md`
 - `../shared/verification.md`
 
+**Conditional.** Read a file in full only when its condition holds:
+
+- `../disciplines/data-and-state.md` — when the audit rubric covers data integrity, persistent storage, schemas, domain state lifecycles, derived views or data retention and deletion
+- `../disciplines/contracts.md` — when the audit rubric covers cross-boundary or public interfaces such as APIs, RPCs, CLIs, SDKs, webhooks, event schemas, wire formats or plugin SPIs
+- `../disciplines/concurrency-and-distribution.md` — when the audit rubric covers concurrent execution, shared mutable state, background workers, queues or brokers, locks or leases, consistency boundaries, durable workflows or cross-process coordination
+- `../disciplines/security-and-privacy.md` — when the audit rubric covers authentication, sessions or tokens, authorisation, multi-tenancy or workload isolation, secrets or cryptography, personal or sensitive data, security audit logs, untrusted code execution or outbound egress boundaries
+- `../disciplines/interaction.md` — when the audit rubric covers human-operated interactive surfaces such as web, mobile or desktop GUIs, interactive TUIs, dashboards or multi-step user workflows
+- `../disciplines/scale-and-performance.md` — when the audit rubric covers latency-sensitive hot paths, high-throughput or skewed workloads, high-volume or fast-growing datasets, bulk or large payloads, caching or precomputation, fan-out topologies, partitioning or sharding, or material infrastructure, egress or metered-API costs
+- `../disciplines/operability.md` — when the audit rubric covers deploy compatibility, runtime controls, process lifecycle, observability, backup, replay or reconciliation, configuration, upgrade or teardown seams of long-lived services, workers, pipelines, scheduled jobs, deployed clients or shared infrastructure
+- `../disciplines/probabilistic-systems.md` — when the audit rubric covers non-deterministic, statistical, fuzzy or drifting components such as ML models, LLMs, agentic loops, RAG, ranked search, recommenders, classifiers or forecasters, or their prompts, feature or retrieval pipelines, thresholds, guardrails or evals
+
 #### Perimeter
 
 The charter, standards and threat or failure model are agreed up front, and the full in-scope surface — including shadow paths, non-code layers and data sinks — is mapped and swept at risk-stratified depth without halting at the first latent defect or drifting off rubric.
