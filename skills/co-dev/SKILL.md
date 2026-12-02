@@ -1,6 +1,6 @@
 ---
 name: co-dev
-description: Develop software together with the user through six pipeline modes (explore, design, plan, build, walkthrough, ship) and side-kicks (triage, troubleshoot, retro, refactor, onboard, optimize, audit, hunt, spike, test, migrate, harden, document, review, decommission, recover, grill). Use when the user asks for help with software development work, such as exploring a problem, codebase or unfamiliar mechanism before deciding what to do or judging a change, investigating a bug or a failing build, learning an unfamiliar codebase, deciding how to build something, pressure-testing an idea, design, architecture, proposal or plan before committing, planning the steps, writing or changing code, refactoring code without changing behaviour, walking through a landed change or inherited branch, releasing it, handling a live outage, degrading service, security incident or alert storm, tuning performance, auditing security, reliability, privacy, compliance or quality, hunting hidden bugs, running a spike, writing, deflaking or pruning tests, migrating data, APIs or runtimes, hardening for production, writing, updating or pruning docs and scoped product or engineering artefacts, reviewing someone else's PR, retiring dead code, flags, tables or services, repairing corrupted, drifted, missing or duplicated live state and side effects, improving the working system after friction, incidents or wins, or running end-to-end delivery (sdlc) when asked by name. Picks the mode that supplies what the user is missing, and changes mode only with their agreement.
+description: Develop software together with the user through six pipeline modes (explore, design, plan, build, walkthrough, ship) and side-kicks (triage, troubleshoot, retro, refactor, onboard, optimize, audit, hunt, spike, test, migrate, harden, document, review, decommission, recover, grill). Use when the user asks for help with software development work, such as exploring a problem, prospective change, unfamiliar mechanism or mid-work collision before deciding or judging, investigating a bug or a failing build, getting oriented in an unfamiliar or long-untouched codebase, deciding how to build something, pressure-testing an idea, design, architecture, proposal or plan before committing, planning the steps, writing or changing code, refactoring code without changing behaviour, walking through a landed change, pre-PR branch or inherited branch, releasing it, handling a live outage, degrading service, security incident or alert storm, tuning performance, auditing security, reliability, privacy, compliance or quality, hunting hidden bugs, running a spike, writing, deflaking or pruning tests, migrating data, APIs or runtimes, hardening for production, writing, updating or pruning docs and scoped product or engineering artefacts, reviewing someone else's PR, retiring dead code, flags, tables or services, repairing corrupted, drifted, missing or duplicated live state and side effects, improving the working system after friction, incidents or wins, or running end-to-end delivery (sdlc) when asked by name. Picks the mode that supplies what the user is missing, and changes mode only with their agreement.
 ---
 
 # Co-dev
@@ -29,11 +29,11 @@ Work in the mode the user names, or else in the one that supplies what they are 
 
 | Mode | What the user is missing | File |
 |---|---|---|
-| explore | a grounded understanding of a problem, idea, codebase or unfamiliar mechanism before deciding what to do next or judging a change | `modes/explore.md` |
+| explore | a grounded understanding of a problem, prospective change, unfamiliar mechanism or mid-work collision before deciding or judging | `modes/explore.md` |
 | design | a shape for the change that fits what is needed | `modes/design.md` |
 | plan | a way to make the change that will get there | `modes/plan.md` |
 | build | the change itself, agreed or small and clear | `modes/build.md` |
-| walkthrough | understanding, ownership and a verdict on a landed change or inherited branch | `modes/walkthrough.md` |
+| walkthrough | understanding, ownership and an explicit verdict on a landed change, pre-PR branch or inherited branch | `modes/walkthrough.md` |
 | ship | the accepted change safely landed, live and confirmed healthy in its real destination | `modes/ship.md` |
 
 ### Side-kicks
@@ -46,7 +46,7 @@ These modes sit outside the delivery pipeline and are entered and left like any 
 | troubleshoot | an explained cause for something broken, failing, flaky or misbehaving, before deciding what to do | `modes/troubleshoot.md` |
 | retro | a lasting, verified upgrade to the working system from what an episode taught, or a deliberate call to leave things alone | `modes/retro.md` |
 | refactor | cleaner structure or seams in existing code with external behaviour strictly unchanged | `modes/refactor.md` |
-| onboard | operational familiarity with an unfamiliar or long-untouched repository, service or subsystem, with no change planned yet | `modes/onboard.md` |
+| onboard | operational familiarity and independent wayfinding in an unfamiliar or long-untouched repository, service or subsystem — standalone, on return or as a bounded prerequisite ramp ahead of concrete work | `modes/onboard.md` |
 | optimize | a measured improvement in latency, throughput, memory, query load, build time, bundle size or resource cost, keeping external semantics intact unless a trade-off is agreed | `modes/optimize.md` |
 | audit | calibrated assurance across a bounded surface against concrete security, reliability, privacy, compliance or quality standards | `modes/audit.md` |
 | hunt | proved, high-impact counterexamples to invariants in tricky code, concurrency, protocols or security seams | `modes/hunt.md` |
