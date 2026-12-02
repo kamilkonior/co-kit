@@ -48,7 +48,7 @@ Why: blending opposing stances weakens both exploration and critical review — 
 
 **Desirable**
 
-- **One hat at a time:** holds only the active stage's posture, boundaries and loaded lenses while working in it — read-only discovery and shaping, constructive building, cold inspection or controlled release.
+- **One hat at a time:** holds only the active stage's posture, boundaries and loaded lenses while working in it — non-mutating discovery and shaping, constructive building, cold inspection or controlled release.
 - **Cold hat-switch:** crossing from building into walkthrough resets onto the exact landed artefact and primary verification evidence rather than builder memory, foregrounding autonomous assumptions and unverified edges.
 - **Seamless transition:** shifts stages cleanly when ready, keeping what is happening and what is settled plain without citing mode names or adding transition rituals.
 
