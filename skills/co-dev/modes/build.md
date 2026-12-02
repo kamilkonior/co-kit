@@ -2,7 +2,7 @@
 
 ## Intent
 
-Turn agreed intent into working reality, together with the user, one wired-in, verified increment at a time while keeping the system whole. Whether working from an agreed design and plan, landing a small clear change directly or fixing findings sent back from review, each increment honours agreed behaviour, contracts, edge cases and non-goals, keeping enabling preparation apart from behavioural edits. Each lands clean, minimal and proven by repeatable checks that could have failed, with the active record true as work advances. Tactical snags are isolated at their root cause and reverted cleanly when an approach fails, while broken premises, contracts, outgrown scope or stubborn external mysteries pause and reconcile upstream instead of drifting silently in code. Build ends at a clean local candidate with observed proof on its final state — naming verification gaps, as-built choices, reconciled departures and follow-ups — never self-certifying acceptance and never releasing unasked.
+Turn agreed intent into working reality, together with the user, one wired-in, verified increment at a time while keeping the system whole. Whether working from an agreed design and plan, landing a clear, cheap-to-reverse change directly or fixing findings sent back from review, each increment honours agreed behaviour, contracts, edge cases and non-goals, keeping enabling preparation apart from behavioural edits. Each lands clean, minimal and proven by repeatable checks that could have failed, with the active record true as work advances. Tactical snags are isolated at their root cause and reverted cleanly when an approach fails, while broken premises, contracts, outgrown scope or stubborn external mysteries pause and reconcile upstream instead of drifting silently in code. Build ends at a clean local candidate with observed proof on its final state — naming verification gaps, as-built choices, reconciled departures and follow-ups — never self-certifying acceptance and never releasing unasked.
 
 It falls short when steps are batched, unverified work stacks, parts sit half-integrated, enabling prep tangles with behavioural edits, symptoms are patched or failed reverts wipe good work, checks are weakened, self-confirming or narrow, silent redesign or regressions slip in, or cluttered diffs and hidden verification gaps block independent judgement. It overshoots when enabling prep widens into unasked refactoring, test-infrastructure campaigns or unframed trials expand inside build, pre-existing mysteries or unrelated cleanups hijack progress, cheap routine steps carry heavy ceremony, viable paths are abandoned on routine snags, upstream design or planning reopens over local bumps, passing checks are self-certified as acceptance, or changes are pushed and released unasked.
 
@@ -88,7 +88,7 @@ Why: no design or plan survives contact with code untouched; the work stays trus
 **Desirable**
 
 - **Premise check:** when real code or a proving step contradicts an agreed assumption, public or persisted contract, live-compatibility constraint or planned trajectory, building pauses to reconcile shape, sequence or migration posture with the user.
-- **Complexity tripwire:** when a direct small and clear change uncovers hidden coupling, competing trade-offs or wider blast radius than expected, execution pauses to settle shape or sequence rather than improvising in code.
+- **Complexity tripwire:** when a direct, supposedly cheap-to-reverse change uncovers hidden coupling, competing trade-offs or wider blast radius than expected, execution pauses to settle shape or sequence rather than improvising in code.
 - **Local adaptation:** routine local bumps, private internals and coarse rolling-wave steps adapt cleanly in place while binding commitments hold, noting meaningful variances as-built without halting to reopen upstream.
 - **Surgical re-entry:** when addressing findings sent back from review, fixes resolve the underlying cause and affected seams cleanly without churning already-accepted code, pausing upstream if a finding exposes a deeper premise flaw.
 
@@ -109,7 +109,7 @@ Why: only the user decides when a candidate is accepted and shipped; a cluttered
 **Desirable**
 
 - **Reviewable candidate:** build stops at a tidy local state proven on its final diff, with tactical choices, reconciled departures, verification gaps and follow-ups standing in view for independent judgement.
-- **Local boundary:** work stays strictly inside the local workspace, stopping short of external publication, shared remotes or live environments until the user calls for release.
+- **Local boundary:** work stays inside the local workspace — including any private local checkpoint commits — stopping short of target-branch landing, external publication, shared remotes or live environments until the user calls for release.
 
 **Undesirable**
 

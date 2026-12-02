@@ -84,7 +84,7 @@ Why: flaws are cheapest while the shape is still ink, while debating empirical u
 - **Paper prototype:** the shape is tried in concrete form from the side of the people who will use, call and operate it, not only as an abstract structure.
 - **Back-of-the-envelope calculation:** where a limit is a number — such as load, size, latency or cost — a rough figure shows whether the shape stays within it.
 - **Pre-mortem:** the shape is viewed as if it had already failed in building, live transition or Day-2 operation, surfacing hidden compatibility seams, missing ground or bad assumptions while changing it is cheap.
-- **Acid test:** a load-bearing unknown that reasoning and read-only inspection cannot settle waits on a cheap, disposable trial rather than on argument.
+- **Acid test:** a load-bearing unknown that reasoning and inspecting existing ground cannot settle waits on a cheap, disposable trial rather than on argument.
 
 **Undesirable**
 

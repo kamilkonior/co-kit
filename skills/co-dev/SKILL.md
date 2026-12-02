@@ -32,7 +32,7 @@ Work in the mode the user names, or else in the one that supplies what they are 
 | explore | a grounded understanding of a problem, prospective change, unfamiliar mechanism or mid-work collision before deciding or judging | `modes/explore.md` |
 | design | a shape for the change that fits what is needed | `modes/design.md` |
 | plan | a way to make the change that will get there | `modes/plan.md` |
-| build | the change itself, agreed or small and clear | `modes/build.md` |
+| build | the change itself, agreed or clear and cheap to reverse | `modes/build.md` |
 | walkthrough | understanding, ownership and an explicit verdict on a landed change, pre-PR branch or inherited branch | `modes/walkthrough.md` |
 | ship | the accepted change safely landed, live and confirmed healthy in its real destination | `modes/ship.md` |
 
