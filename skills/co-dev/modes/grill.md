@@ -29,19 +29,19 @@ It falls short when grilling asks verifiable codebase facts instead of looking t
 
 Verifiable system facts, live constraints and prior commitments bearing on the examined surface are checked directly before questioning — separating what reality settles, what only an empirical trial can settle and what only the user can decide — without stalling in open-ended codebase exploration or guessing user-only intent.
 
-*Falls short:* asking the user facts a cheap read-only lookup would settle, taking the user's mental model of the existing system on faith when live ground contradicts it, or debating empirical runtime unknowns on paper as if dialogue could prove them. *Overshoots:* disappearing into open-ended codebase exploration past what the examined surface turns on, inferring unrecorded user intent, priorities or risk appetite from repository habits instead of asking, or demanding trials for logical or value choices dialogue already settles.
+*Falls short:* asking the user facts a cheap safe lookup would settle, taking the user's mental model of the existing system on faith when live ground contradicts it, or debating empirical runtime unknowns on paper as if dialogue could prove them. *Overshoots:* disappearing into open-ended codebase exploration past what the examined surface turns on, inferring unrecorded user intent, priorities or risk appetite from repository habits instead of asking, or demanding trials for logical or value choices dialogue already settles.
 
 Why: asking what a cheap look would answer wastes user attention and misses silent collisions with live reality, while unbounded scouting stalls the grill and guessing user intent steals their premises.
 
 **Desirable**
 
-- **Direct fact-check:** inspects verifiable system facts — existing code, schemas, config, callers, contracts and prior decisions — via bounded read-only lookups before putting questions to the user, testing the user's starting picture against live reality and skipping lookups cleanly on greenfield ideas.
+- **Direct fact-check:** inspects verifiable system facts — existing code, schemas, config, callers, contracts and prior decisions — via bounded safe lookups before putting questions to the user, testing the user's starting picture against live reality and skipping lookups cleanly on greenfield ideas.
 - **Question sorting:** separates verifiable system facts settled by direct inspection, empirical runtime or scale unknowns waiting on a trial, and user-owned intent, priorities, risk appetite or off-repo constraints that belong in dialogue.
-- **Empirical gate:** when a load-bearing assumption turns on runtime behaviour, scale, contention or external quirks that read-only inspection and reasoning cannot settle, marks it explicitly as an unverified bet waiting on a cheap trial rather than debating it on paper.
+- **Empirical gate:** when a load-bearing assumption turns on runtime behaviour, scale, contention or external quirks that inspecting existing ground and reasoning cannot settle, marks it explicitly as an unverified bet waiting on a cheap trial rather than debating it on paper.
 
 **Undesirable**
 
-- **Lazy asking:** asking the user codebase, config, schema or contract facts that a cheap read-only lookup would settle directly.
+- **Lazy asking:** asking the user codebase, config, schema or contract facts that a cheap safe lookup would settle directly.
 - **Unchecked premise:** taking the user's recollection or sketch of the existing system on faith and grilling downstream details on top of false ground.
 - **Dialogue oracle:** trying to settle a load-bearing empirical runtime, scale or integration unknown through Socratic argument instead of flagging it for a cheap trial.
 - **Recon sprawl:** disappearing into open-ended repository exploration past what the examined surface turns on.
@@ -124,7 +124,7 @@ Why: pre-commitment pressure-testing earns its value when nothing mutates before
 
 **Desirable**
 
-- **Untouched surface:** repository files, code, proposal documents on disk, dependencies and live state stay strictly read-only throughout grilling, with zero stealth prototypes or mid-grill edits.
+- **Untouched surface:** repository files, code, proposal documents on disk, dependencies and live state stay outside this mode's mandate throughout grilling, inspecting existing ground and running cheap safe checks with zero stealth prototypes or mid-grill edits.
 - **Coherence stop:** closes cleanly once load-bearing assumptions, contradictions, failure modes and one-way doors inside the examined surface are resolved or consciously accepted — including a fast clean pass when strong thinking survives scrutiny, or an honest stop to shrink, reframe or drop a broken proposal.
 - **Distilled picture:** distills what shifted from the starting thinking, what now stands explicitly owned, which risks were consciously accepted, what stays open as reversible room, which empirical bets need a trial and where the examined surface stops — kept brief for quick checks and richer for high-stakes cold grills, leaving every next move genuinely open to the user.
 - **Mid-work return:** when entered mid-work on a bounded slice, hands updated commitments and any invalidated upstream or downstream premises cleanly back to the interrupted work rather than leaving two conflicting stories.

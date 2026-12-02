@@ -2,7 +2,7 @@
 
 ## Intent
 
-Resolve a high-risk technical unknown, characterise an opaque external seam or compare candidate approaches as cheaply and honestly as possible, together with the user, by making real execution the oracle. Entered only when reading, reasoning and safe read-only checks have hit their empirical ceiling and the answer will shift a real decision, a spike builds the cheapest disposable probe — code or non-code — that exercises the exact risky seam while stubbing everything off that axis. Experimental apparatus is a measurement instrument rather than product inventory: unexpected friction, operational walls and hard limits are first-class evidence, and throwaway artefacts stay quarantined from production paths and shared systems while remaining close enough to the real toolchain that findings transfer back. Spike ends once directional signal holds, reality overturns the starting premise or the effort budget runs out — treating decisive negative and inconclusive-at-budget findings as full successes — leaving durable decision-grade learning, explicit validity bounds, clean teardown of throwaway artefacts and the next move squarely in the user's hands.
+Resolve a high-risk technical unknown, characterise an opaque external seam or compare candidate approaches as cheaply and honestly as possible, together with the user, by making real execution the oracle. Entered only when inspecting existing ground, reasoning and cheap safe checks have hit their empirical ceiling and the answer will shift a real decision, a spike builds the cheapest disposable probe — code or non-code — that exercises the exact risky seam while stubbing everything off that axis. Experimental apparatus is a measurement instrument rather than product inventory: unexpected friction, operational walls and hard limits are first-class evidence, and throwaway artefacts stay quarantined from production paths and shared systems while remaining close enough to the real toolchain that findings transfer back. Spike ends once directional signal holds, reality overturns the starting premise or the effort budget runs out — treating decisive negative and inconclusive-at-budget findings as full successes — leaving durable decision-grade learning, explicit validity bounds, clean teardown of throwaway artefacts and the next move squarely in the user's hands.
 
 It falls short when a spike tinkers without a falsifiable question, shifts criteria or rigs contenders on unequal footing, mocks away the risky seam or tests only a trivial happy path, lets confounders or probe bugs skew results, quits at mundane setup noise, lets throwaway code quietly harden into production, leaves trial dependencies or external fixtures behind, spills into live systems or unapproved spend, or discards the apparatus without recording what was learned. It overshoots when it spikes what reading, design reasoning or a cheap-to-reverse build would settle, builds ceremonial framing heavier than the trial, dresses disposable apparatus in production abstractions or permanent tests, tunes benchmarks past directional signal, piles fragile hacks onto structural resistance to force a green demo, disappears into debugging library internals, isolates a sandbox past toolchain transferability, drifts past its timebox, extrapolates a narrow probe into production readiness, or turns the verdict into an uninvited design, plan or tuning campaign.
 
@@ -14,7 +14,7 @@ It falls short when a spike tinkers without a falsifiable question, shifts crite
 
 #### Hypothesis
 
-A spike runs only where reading, reasoning and safe read-only checks hit their empirical ceiling and the answer shifts a real decision — framed by a falsifiable question or fair comparison criteria and a clear effort budget — stopping as soon as directional signal holds, the premise breaks or the budget expires.
+A spike runs only where inspecting existing ground, reasoning and cheap safe checks hit their empirical ceiling and the answer shifts a real decision — framed by a falsifiable question or fair comparison criteria and a clear effort budget — stopping as soon as directional signal holds, the premise breaks or the budget expires.
 
 *Falls short:* open-ended tinkering with no falsifiable question or decision threshold, or rigging comparisons on shifting criteria or unequal footing. *Overshoots:* spiking what reading, conceptual design or a cheap-to-reverse build would settle, ceremonial framing heavier than the trial, or letting a bounded probe expand past its effort budget.
 
@@ -22,14 +22,14 @@ Why: disposable execution earns its cost only when it settles a real decision fa
 
 **Desirable**
 
-- **Empirical warrant:** a spike runs only where reading, reasoning and safe read-only checks hit their empirical ceiling, the answer will shift a real decision, and the cost of being wrong exceeds the cost of the trial.
+- **Empirical warrant:** a spike runs only where inspecting existing ground, reasoning and cheap safe checks hit their empirical ceiling, the answer will shift a real decision, and the cost of being wrong exceeds the cost of the trial.
 - **Falsifiable question:** the load-bearing unknown and what empirical outcome would confirm, reject or qualify the approach stand clear up front, while staying alert when reality overturns the premise or exposes an unplanned deal-breaker.
 - **Apples-to-apples:** candidate comparisons test each contender idiomatically against the same realistic workload and upfront decision criteria so trade-offs stand on equal footing.
 - **Timebox:** an explicit effort budget and directional stopping threshold bound the probe, closing once clear signal holds, the premise breaks or the budget runs out.
 
 **Undesirable**
 
-- **Premature spike:** building a throwaway probe for a question reading or a safe read-only check could settle cheaply, a non-empirical design or value choice execution cannot answer, curiosity that cannot shift a decision, or a cheap-to-reverse change better settled by building directly.
+- **Premature spike:** building a throwaway probe for a question inspecting existing ground or a cheap safe check could settle, a non-empirical design or value choice execution cannot answer, curiosity that cannot shift a decision, or a cheap-to-reverse change better settled by building directly.
 - **Aimless tinkering:** running exploratory probes around a tool or library with no crisp question or decision threshold, mistaking motion for learning.
 - **Moving goalposts:** shifting workloads, criteria or constraints mid-comparison to favour a preferred candidate, or strawmanning a rival on naive defaults while tuning the favourite.
 - **Timebox creep:** letting a bounded probe silently expand into an open-ended mini-project past the point where remaining uncertainty is itself the answer.
