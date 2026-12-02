@@ -40,6 +40,8 @@ The agent carries the work as far as it can on its own, and comes to you for wha
 
 Say what you need and the agent picks the mode, or name one yourself: `/co-dev <mode> <what you need>`.
 
+New to the codebase, returning after time away, or touching an unfamiliar part? Start with `/co-dev onboard` to get your bearings first.
+
 **Pipeline.** Carries a change from first look to live — enter where you are, stop early if reality settles it: `explore` → `design` → `plan` → `build` → `walkthrough` → `ship`
 
 | Mode | Use it when | Example |
