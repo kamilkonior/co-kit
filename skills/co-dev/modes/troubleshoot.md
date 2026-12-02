@@ -72,8 +72,8 @@ Why: targeted local experiments settle causal forks far faster than staring at c
 
 **Desirable**
 
-- **Targeted instrumentation:** where passive evidence is ambiguous, probes the cheapest discriminating seam first via read-only or strictly reversible local observation or causal perturbation.
-- **Diagnostic ask:** when evidence lives in a remote or user-only environment, requests specific, cheap, read-only observations batched cleanly with the exact hypotheses each check separates.
+- **Targeted instrumentation:** where passive evidence is ambiguous, probes the cheapest discriminating seam first via non-invasive or strictly reversible local observation or causal perturbation.
+- **Diagnostic ask:** when evidence lives in a remote or user-only environment, requests specific, cheap, safe observations batched cleanly with the exact hypotheses each check separates.
 - **Unmodified baseline:** keeps product code, config, tests and live state untouched; temporary local probes or causal toggles revert byte-for-byte on exit unless the user chooses to keep a reproducer.
 - **Probe sanity:** verifies a local reproducer, mock or probe exercises the real failing seam cleanly against a passing benign control, and repeats intermittent triggers enough times to rule out lucky passes.
 - **Reproducer custody:** preserves the exact minimal trigger — commit, environment, inputs, seed, command or log pointers — before tearing down temporary probes so downstream fixing or testing can replay cold.

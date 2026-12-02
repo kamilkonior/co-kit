@@ -22,7 +22,7 @@ Why: under a storm of noisy signals, reacting to volume or arrival order wastes 
 - **Signal deduplication:** collapses cascading downstream alarms and duplicate reports onto their primary failing seams so the real set of distinct threads is clear.
 - **Impact and trajectory:** gauges real user, data and security harm — and whether it is worsening, compounding, plateaued or recovering, checking for zero-traffic or dead-telemetry blind spots — from primary live signals rather than alert wording, ranking irreversible data or security damage ahead of reversible availability loss.
 - **Timeboxed sizing:** spends minutes gathering just enough direct evidence — including recent changes, upstream status and viable lever context — to classify, prioritise and pick a safe next move without stalling on exhaustive counts.
-- **Light-touch sensing:** prefers cheap, strictly read-only telemetry and existing metrics over heavy live queries or hot-path debug logging that can push a degraded service over the cliff.
+- **Light-touch sensing:** prefers cheap, non-invasive telemetry and existing metrics over heavy live queries or hot-path debug logging that can push a degraded service over the cliff.
 
 **Undesirable**
 
