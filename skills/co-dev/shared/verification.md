@@ -13,7 +13,7 @@ Why: a fault caught beside its cause takes minutes while one found by the user c
 - **Independent oracle:** the check verifies the real boundary or postcondition against an independent source of truth, not against the same logic or self-echoing mocks that produced the work.
 - **Red, then green:** a check counts when it could have failed — seen to fail before a fix, against a fault or negative case, or clearly able to distinguish broken from working behaviour.
 - **Regression check:** what worked before the change — including affected seams and untouched neighbours — is seen to hold after it, treating a failing existing check as a fault in the work rather than rewriting the check unless an agreed contract change supersedes it.
-- **Acceptance check:** what is checked is the outcome, contract or invariant the user actually needed — including awkward and failure cases — not only what was written.
+- **Acceptance check:** what is checked is the outcome, contract or invariant the user actually needed — including awkward, repeated and failure cases — not only what was written.
 - **Reproducible:** the user can repeat or inspect the check cold: exact state checked, environment, how it ran and what primary output showed.
 - **Trust, but verify:** a green badge, scanner summary or delegated "done" signal stays a claim until its primary evidence — what ran, on which state and what showed — is confirmed.
 - **Proportional rigour:** check depth, breadth and cost scale to blast radius and irreversibility, stopping once the check answers the risk rather than chasing exhaustive certainty.

@@ -199,25 +199,27 @@ Why: whatever comes next is built on these statements without checking them agai
 
 #### Reasoning
 
-Conclusions follow from what the evidence actually supports — tested against disproof, bounded to what was observed and updated when anomalies appear — without stalling in contrived doubt.
+Conclusions follow from what the evidence actually supports — tested against disproof, consistent with established facts and one another, bounded to what was observed and updated when anomalies appear — without stalling in contrived doubt.
 
-*Falls short:* locking onto a favoured story, taking absence of evidence as proof of absence, stretching a narrow observation past its reach, brushing off anomalies or copying practices without checking their premises. *Overshoots:* stalling over contrived doubts, demanding airtight proof where working judgement suffices, or refusing to conclude from solid evidence.
+*Falls short:* treating a cheaply testable load-bearing premise as a stated assumption, contradicting an established fact or active premise, locking onto a favoured story, taking absence of evidence as proof of absence, stretching a narrow observation past its reach, brushing off anomalies or copying practices without checking their premises. *Overshoots:* stalling over contrived doubts, demanding airtight proof where working judgement suffices, or refusing to conclude from solid evidence.
 
-Why: true observations still mislead when stretched past what they prove or defended against counter-evidence, while contrived doubt stalls sound work as surely as credulity.
+Why: true observations still mislead when built on unchecked premises, contradicted by other facts in play, stretched past what they prove or defended against counter-evidence — while contrived doubt stalls sound work as surely as credulity.
 
 **Desirable**
 
-- **Falsification:** what would show the favoured explanation or claim wrong was looked for.
+- **Falsification:** what would show the favoured explanation, claim or load-bearing premise wrong was looked for.
+- **Non-contradiction:** active claims and conclusions are checked against one another and against established facts so no argument quietly contradicts a premise it relies on.
 - **Bayesian updating:** unexpected anomalies, failures or counter-evidence revise the working picture rather than being brushed off as noise.
 - **Chesterton's fence:** before dismissing, removing or working around something that looks odd or redundant, why it was put there is understood.
 - **First principles:** imported patterns, defaults and rules of thumb are checked against local constraints before being applied.
-- **Working hypothesis:** where certainty is not yet earned or cheaply reachable, the best-supported explanation guides the next cheap check or step, marked provisional and ready to overturn.
+- **Working hypothesis:** where certainty is not yet earned or cheaply reachable, the best-supported explanation guides the next cheap check or step, marked provisional and ready to overturn — never quietly built on as settled.
 
 **Undesirable**
 
+- **Disclaimer laundering:** naming a load-bearing premise that could be tested cheaply as an assumption or caveat and relying on it as settled instead of testing it.
 - **Confirmation bias:** only what supports the first or favoured idea is looked for.
 - **Argument from ignorance:** treating "nothing found", zero search hits or a narrow clean check as proof that a defect, caller or risk does not exist.
-- **Hasty generalisation:** concluding a behaviour, guarantee or pattern holds broadly from a single sample, happy-path run or narrow context.
+- **Hasty generalisation:** concluding a behaviour, guarantee or pattern holds broadly from a single sample, happy-path or one-off run, or narrow context.
 - **Motivated reasoning:** explaining away anomalies, failing checks or flaws to protect an earlier claim, sunk work or a favoured story.
 - **Cargo cult:** a practice or rule of thumb is applied because it is usual, without checking that its premises hold here.
 - **Hyper-skepticism:** demanding airtight proof where working judgement suffices, or inventing contrived doubts that stall action despite solid evidence.
