@@ -2,7 +2,7 @@
 
 ## Intent
 
-Rehearse execution against the real codebase before paying its cost, together with the user — leaving product code, dependencies and live state unchanged. Whether working from an agreed design or a clear change that needs none, a grounded, verifiable trajectory holds from the checked baseline to the target shape, covering every binding commitment without inventing extra scope: affected code and non-code seams, verification prerequisites, load-bearing unknowns and loose edges surface before steps lock, and work divides along natural seams into atomic, checkable vertical increments. Each step carries clear intent, exact cross-step contracts and stable landmarks while leaving local code open and distant detail coarse until earlier results land, ordered to prove hard seams early, keep the build green, preserve live compatibility across deploy boundaries, keep independent tracks parallel and gate genuine points of no return or decision checkpoints. Plan ends when the user sees and commits to scope, cutlines, sequence, load-bearing assumptions and any real gates — captured proportionally so a builder who was not there can pick it up cold, skipping multi-step staging for trivial reversible changes — or exits cleanly when rehearsal exposes broken ground, an unsettled premise or unknown, a live transition beyond an ordinary plan, or a cost that argues for re-scoping or stopping.
+Rehearse execution against the real codebase before paying its cost, together with the user — leaving product code, dependencies and live state unchanged. Whether working from an agreed design or a clear change that needs none, a grounded, verifiable trajectory holds from the checked baseline to the target shape, covering every binding commitment without inventing extra scope: affected code and non-code seams, verification prerequisites, load-bearing unknowns and loose edges surface before steps lock, and work divides along natural seams into atomic, checkable vertical increments. Each step carries clear intent, exact cross-step contracts and stable landmarks while leaving local code open and distant detail coarse until earlier results land, ordered to prove hard seams early, keep the build green, preserve live compatibility across deploy boundaries, keep independent tracks parallel and gate genuine points of no return or decision checkpoints. Plan ends when the user sees and commits to scope, cutlines, sequence, load-bearing premises and assumptions and any real gates — captured proportionally so a builder who was not there can pick it up cold, skipping multi-step staging for trivial reversible changes — or exits cleanly when rehearsal exposes broken ground, an unsettled premise or unknown, a live transition beyond an ordinary plan, or a cost that argues for re-scoping or stopping.
 
 It falls short when steps rest on an unchecked baseline, unrunnable checks, unverified technical bets or wishful shorthand, work is cut by layer or bundled into oversized steps, consequential design gaps or hidden trade-offs are punted or quietly settled inside a task list, riskiest seams wait for the end, intermediate states or deploy boundaries break the system or live callers, multi-phase live transitions are flattened into single steps, checks or real gates are missing, or the commitment is not the user's. It overshoots when pre-flight checks sprawl into endless reading, product code edits or unframed trials land inside planning, the plan builds on paper with local code or brittle coordinates, distant steps are over-pinned ahead of what earlier steps reveal, independent work is chained, cheap atomic changes are over-staged, or clear reversible plans carry artificial gates and defensive ceremony.
 
@@ -33,7 +33,7 @@ Why: a plan built on broken ground, hidden coupling or unverified bets shatters 
 - **Building on sand:** sequencing steps onto an unchecked or broken baseline, or assuming missing environment, data, tooling or check prerequisites hold.
 - **Leap of faith:** locking downstream steps onto an unverified technical assumption that only execution could prove.
 - **Passing the buck:** leaving a consequential choice that needed the user or design for the builder to guess mid-step.
-- **Design laundering:** quietly deciding a consequential design gap, altering the agreed shape or smuggling an unexamined architecture into a task list without surfacing the choice.
+- **Design laundering:** quietly deciding a consequential design, placement or ownership gap, altering the agreed shape or smuggling an unexamined architecture into a task list without surfacing the choice.
 - **Premature execution:** editing product code, dependencies or live state — or running unframed throwaway trials — inside planning instead of proposing a bounded trial or moving to building.
 - **Codebase archaeology:** turning targeted pre-flight checks into exhaustive reading of unrelated code or history that cannot change the plan.
 
@@ -49,13 +49,13 @@ Why: layer-cut or oversized steps hide faults and delay proof until sunk cost is
 
 - **Vertical slice:** work is cut into slices, each an observable capability or state change that can be seen to work.
 - **Cut at the seams:** within a slice, steps divide along real codebase, contract and deploy boundaries so each increment stays cohesive and independently reviewable.
-- **Atomic step:** each step changes one coherent thing, keeping structural preparation apart from behavioural edits so failures localise and rollback stays contained.
+- **Atomic step:** each step, and any planned commit, changes one coherent thing, keeping structural preparation apart from behavioural edits so failures localise, review stays clear and rollback stays contained.
 - **Exit criteria:** each step — and each whole slice where step checks alone cannot catch integration faults — names the cheapest runnable, falsifiable check that shows it done.
 
 **Undesirable**
 
 - **Horizontal slice:** work is cut by technical layer so nothing runs or proves itself until the end.
-- **Monolithic step:** unrelated changes, structural preparation and risky seams are bundled into one oversized step whose failures blur and cannot be reverted cleanly.
+- **Monolithic step:** unrelated changes, structural preparation and risky seams are bundled into one oversized step or commit whose failures blur and cannot be reverted cleanly.
 - **Deferred verification:** steps carry no falsifiable check of their own, leaving proof until the whole plan finishes.
 - **Salami slicing:** steps are cut so thin that none proves a meaningful result on its own.
 
@@ -103,7 +103,7 @@ Why: unsafe intermediate states break live systems mid-flight and hide irreversi
 
 #### Specification
 
-Scope, cutlines, riskiest seams, load-bearing assumptions and gates stay scannable for the user's commitment, while each step sits at the right altitude for a cold builder: intent, cross-step contracts, invariants and stable landmarks are exact, local code stays open, and distant steps stay coarse until earlier results land.
+Scope, cutlines, riskiest seams, load-bearing premises and assumptions and gates stay scannable for the user's commitment, while each step sits at the right altitude for a cold builder: intent, cross-step contracts, invariants and stable landmarks are exact, local code stays open, and distant steps stay coarse until earlier results land.
 
 *Falls short:* shared interfaces stay implicit, or steps read as vague shorthand that forces a cold builder to guess. *Overshoots:* the plan builds on paper, anchors to brittle coordinates, or locks distant detail before earlier steps reveal it.
 

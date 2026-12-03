@@ -108,11 +108,11 @@ Why: only the user decides when a candidate is accepted and shipped; a cluttered
 
 **Desirable**
 
-- **Reviewable candidate:** build stops at a tidy local state proven on its final diff, with tactical choices, reconciled departures, verification gaps and follow-ups standing in view for independent judgement.
+- **Reviewable candidate:** build stops at a tidy local state proven on its final diff, with tactical choices, as-built variances, reconciled departures, verification gaps and follow-ups standing in view for independent judgement.
 - **Local boundary:** work stays inside the local workspace — including any private local checkpoint commits — stopping short of target-branch landing, external publication, shared remotes or live environments until the user calls for release.
 
 **Undesirable**
 
-- **Opaque handoff:** presenting a cluttered working tree or a bare "checks pass" claim that hides verification bounds, tactical calls or final-state evidence from independent judgement.
+- **Opaque handoff:** presenting a cluttered working tree or a bare "checks pass" claim that hides verification bounds, skipped or merged planned steps, tactical calls or final-state evidence from independent judgement.
 - **Self-certification:** presenting the builder's green checks or session account as settled acceptance rather than a candidate for the user to judge.
 - **Premature release:** pushing to shared remotes, opening or merging pull requests, publishing artefacts or mutating live environments from inside build without the user's call.
