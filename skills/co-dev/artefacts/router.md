@@ -12,6 +12,7 @@ Read the single matching artefact file in full before authoring, updating or eva
 - `postmortem.md` — authoring, refining, closing or evaluating an incident postmortem, incident review or near-miss write-up
 - `pr.md` — authoring, updating, refining or evaluating a pull request, merge request or change description
 - `message.md` — drafting, tightening or evaluating a short asynchronous engineering message for a colleague, reviewer, team channel or stakeholder such as a review-thread reply, review request, status or incident update, escalation ping or handoff note
+- `skill-feedback.md` — authoring, tightening or evaluating an anonymised, session-grounded field report giving an upstream skill maintainer actionable feedback on how `co-dev` or another agent skill performed in a real working session
 - `changelog.md` — authoring, updating, curating, cutting or evaluating a changelog, release notes or changeset entries
 - `readme.md` — authoring, updating, tightening or evaluating a repository, library, CLI, service or monorepo README
 - `architecture.md` — authoring, updating, consolidating, reconciling or evaluating a living architecture overview, ARCHITECTURE.md or system architecture map
