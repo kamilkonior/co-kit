@@ -38,7 +38,11 @@ The agent carries the work as far as it can on its own, and comes to you for wha
 
 ### Develop software
 
-Say what you need and the agent picks the mode, or name one yourself: `/co-dev <mode> <what you need>`.
+Say what you need and the agent picks the mode, or name the mode and/or artefact yourself:
+
+- `/co-dev <mode> <what you need>`
+- `/co-dev <mode> <artefact> <what you need>` (e.g. `/co-dev document pr`)
+- `/co-dev <artefact> <what you need>` (e.g. `/co-dev message` — full list in [artefacts/router.md](skills/co-dev/artefacts/router.md))
 
 New to the codebase, returning after time away, or touching an unfamiliar part? Start with `/co-dev onboard` to get your bearings first.
 
