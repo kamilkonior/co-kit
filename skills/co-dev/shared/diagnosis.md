@@ -10,7 +10,7 @@ Why: answering a symptom or a guess leaves the real fault alive to return in ano
 
 - **First failure:** investigation traces past cascading downstream errors, timeouts and wrapper messages to the earliest failing signal in the timeline.
 - **Minimal reproduction:** where reproducible, the failure is triggered reliably in the cheapest case that still isolates it, without polishing past what reveals the cause.
-- **Root cause analysis:** a failure is traced to the underlying defect or broken invariant, not stopped at the crash site or error message.
+- **Root cause analysis:** a failure is traced to the underlying defect or broken invariant, not stopped at the crash site, error message or proximate cause.
 - **Bisect:** the search space — commits, pipeline stages, test order, config or inputs — is cut in half at each step rather than searched linearly.
 - **Differential diagnosis:** the failing case is contrasted against the closest working case (host, version, input or environment) to isolate what actually differs.
 - **Crucial experiment:** a check is chosen to distinguish between competing explanations rather than only confirm the favoured one.

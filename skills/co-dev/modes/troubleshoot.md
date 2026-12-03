@@ -103,7 +103,7 @@ Why: a plausible guess or trigger-level stop invites band-aid fixes that leave t
 
 **Undesirable**
 
-- **Shallow stop:** halting at the immediate spark while the underlying broken invariant remains unexposed.
+- **Shallow stop:** halting at the immediate spark or proximate cause while the underlying broken invariant remains unexposed.
 - **Single-cause fallacy:** treating a conjunctive failure chain — latent defect, trigger and missing guard — as having one sole culprit, or overlooking how interacting conditions had to align.
 - **Proof paralysis:** spinning indefinitely on exhausted cold-case traces chasing certainty past what available evidence can separate instead of closing with a bounded hypothesis set and targeted diagnostic trap.
 
@@ -120,8 +120,8 @@ Why: diagnosis exists to give the user a trustworthy basis to decide what to do 
 - **Ruled-out trail:** records which suspects and layers were tested and falsified alongside the proved cause and unexamined edges so neither the user nor downstream work re-investigates dead ends.
 - **Premise alert:** surfaces immediately when root-cause evidence invalidates an upstream requirement, design assumption or contract.
 - **Damage flag:** surfaces when evidence shows the fault likely corrupted, drifted, duplicated or dropped historical live state or escaped external effects — passing along onset clues and perishable recovery windows without turning diagnosis into a recovery sweep.
-- **Sibling flag:** briefly notes immediate sibling paths sharing the same broken assumption so the eventual fix can cover the fault class without turning diagnosis into an audit or proactive hunt.
-- **Remediation options:** closes with concrete, trade-off-bearing next moves — containment, root fix or redesign, regression testing, state repair, diagnostic trap or closing as-is — calibrated to confidence and stakes, leaving the choice to the user.
+- **Sibling flag:** briefly notes immediate sibling paths or failure modes sharing the same broken invariant so the eventual fix can cover the fault class without turning diagnosis into an audit or proactive hunt.
+- **Remediation options:** closes with concrete, trade-off-bearing next moves — containment, root fix or redesign, regression testing, state repair, diagnostic trap or closing as-is — stating what each closes or leaves open against the mechanism and recurrence, calibrated to confidence and stakes, leaving the choice to the user.
 
 **Undesirable**
 
