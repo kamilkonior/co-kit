@@ -8,7 +8,7 @@ Why: what does not fit is paid for by everyone who works on it afterwards, while
 
 **Desirable**
 
-- **Change propagation:** a change is carried through every surface it affects — callers, contracts, checks, configuration and living docs.
+- **Change propagation:** a change is carried through every surface it affects — callers, contracts, checks, configuration, living docs and active artefacts.
 - **Superseding:** where the work conflicts with an earlier decision, contract or rule, that prior commitment is put up for change or explicitly transitioned rather than worked around.
 - **Least astonishment:** what is new reads and behaves as the system's living conventions lead one to expect, rather than introducing a foreign dialect or imitating deprecated legacy seams.
 - **Conceptual integrity:** the work's own parts and the surrounding system reflect one consistent set of ideas, doing similar things similarly and genuinely different things differently.

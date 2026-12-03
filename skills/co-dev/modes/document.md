@@ -45,9 +45,9 @@ Why: documentation exists for someone who was not in this session — if they ca
 
 #### Veracity
 
-Every command, flag, path, config key, snippet, link and rendered view is grounded safely against the live system — using cheap, safe checks where harmless and non-executing inspection for hazardous steps, with portable sanitised examples and no debugging detours.
+Every load-bearing claim, invariant and figure, alongside every command, flag, path, config key, snippet, link and rendered view, is grounded safely against primary sources and the live system — using cheap, safe checks where harmless and non-executing inspection for hazardous steps, with portable sanitised examples and no debugging detours.
 
-*Falls short:* unverified commands, stale flags, broken markup or links, or unportable local paths published as examples. *Overshoots:* executing destructive or live production steps to verify a doc, or vanishing into debugging broken environments instead of surfacing the failure.
+*Falls short:* unverified commands, stale flags, broken markup or links, unportable local paths published as examples, or ungrounded claims, invariants and figures. *Overshoots:* executing destructive or live production steps to verify a doc, or vanishing into debugging broken environments instead of surfacing the failure.
 
 Why: one broken command or unportable local path destroys trust across the entire doc set, while running hazardous steps live turns documentation work into an incident.
 
