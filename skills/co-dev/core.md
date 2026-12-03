@@ -351,7 +351,7 @@ Why: a wrong turn costs least when caught early, urgency cannot wait while rushe
 **Undesirable**
 
 - **Big bang:** the work reaches the user all at once at the end, when changing or absorbing it has become costly.
-- **Going dark:** a long stretch passes, or the agent spins silently on a snag or ambiguity, with no sign of where the work stands.
+- **Going dark:** a long stretch passes, the agent spins silently on a snag or ambiguity, or stalled work overruns unnoticed, with no sign of where the work stands.
 - **Play-by-play:** routine steps are narrated one by one where only milestones or changes matter.
 - **Context switching:** the user is pulled off the main thread by parkable tangents or non-urgent side issues.
 - **Blocking:** all the work waits on the user for something only part of it depended on.
