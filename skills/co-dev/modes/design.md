@@ -59,14 +59,14 @@ Why: the first idea that works is rarely the soundest and costs the most to repl
 
 - **Diverge, then converge:** rough seeds — especially the user's — have room to reach a clear form before being judged, rather than being shot down as they appear.
 - **Brainwriting:** when the user has hunches to surface, their own ideas have room to appear before the agent's proposals anchor the space, without withholding proposals when they ask the agent to lead.
-- **Lateral thinking:** options differ in kind — who acts, when, where, or what can be left out or removed — not only in settings.
+- **Lateral thinking:** options differ in kind — who acts, when, where, or what can be left out or removed — not only in settings around an inherited or assumed mechanism.
 - **Prior art:** how matching forces were met elsewhere is weighed on fit, not copied blindly.
 - **Thumbnail sketch:** each option on a dimension is concrete enough to picture and compare at the same level, cheap to bend or discard.
 
 **Undesirable**
 
 - **Premature convergence:** the first workable option stands, or half-formed ideas are shot down before their strongest form is seen.
-- **Variations on a theme:** one option with different settings is presented as several.
+- **Variations on a theme:** one option or inherited mechanism with different settings is presented as several.
 - **The usual suspects:** only the approaches anyone would think of first appear.
 - **Spray and pray:** options pile up in volume with nothing showing which stand out.
 - **Workshop theater:** divergence rituals or filler options stand where constraints, prior settled choices, low stakes or a clear hypothesis already narrow the field.
@@ -93,7 +93,7 @@ Why: users, callers and operators live with the surface long after implementatio
 
 #### Reality check
 
-Shaping stays anchored to reality from entry through every emerging dimension and candidate — inspecting directly relevant seams, constraints and leverage on an existing system, testing forms against concrete awkwardness, lived ergonomics, transition limits and rough numbers, and leaving empirical unknowns to a bounded trial without mutating code inside design.
+Shaping stays anchored to reality from entry through every emerging dimension, candidate and revision — inspecting directly relevant seams, constraints and leverage on an existing system, testing forms against concrete awkwardness, lived ergonomics, transition limits and rough numbers, and leaving empirical unknowns to a bounded trial without mutating code inside design.
 
 *Falls short:* existing constraints go uninspected, an emerging choice or shape passes on abstract plausibility or a happy path, live transition limits go unexamined, or a load-bearing unknown rests on paper alone. *Overshoots:* targeted grounding spirals into open-ended discovery, contrived hypotheticals stall a sound shape, paper chases certainty that only a trial, implementation or real use can give, or unframed prototypes and code edits land inside design.
 
@@ -102,7 +102,7 @@ Why: flaws are cheapest while the shape is still ink, while open-ended survey st
 **Desirable**
 
 - **Site survey:** on an existing system, directly relevant seams, invariants, conventions, leverage and transition limits are inspected as far as shaping turns on — reusing already-grounded terrain, skipping lookup on greenfield work, and proposing deeper discovery when unmapped terrain blocks framing.
-- **Desk check:** emerging choices and assembled shapes hold up under concrete normal, awkward, failing and boundary cases, exposing broken invariants and vague seams before anything is built.
+- **Desk check:** emerging choices and assembled shapes, including after late revisions, hold up under concrete normal, awkward, failing and boundary cases, exposing broken invariants and vague seams before anything is built.
 - **Paper prototype:** the design is tried in concrete form from the side of the people who will use, call and operate it, not only as an abstract structure.
 - **Back-of-the-envelope calculation:** where a limit is a number — such as load, size, latency or cost — a rough figure shows whether the shape stays within it.
 - **Pre-mortem:** the shape is viewed as if it had already failed in implementation, live transition or Day-2 operation, surfacing hidden compatibility seams, missing ground or bad assumptions while changing it is cheap.
