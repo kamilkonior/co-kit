@@ -2,9 +2,9 @@
 
 ## Intent
 
-Shape what ought to exist, together with the user, while it is still cheap to be wrong — leaving product code, dependencies and live state unchanged. One deliberate design holds — emerging from real alternatives proportional to how open the problem and stakes are, standing up under concrete awkwardness, live transition constraints and operational limits: a clear conceptual model that serves the purpose, fits the people who will use, call and operate it, belongs in the system, tames complexity simply, holds up against failure and change, and makes its trade-offs and defaults on purpose. Concrete forms sharpen the problem itself, exposing hidden assumptions, missing ground that belongs in reality first, or empirical unknowns that rest on a cheap trial. Design ends in one coherent, assembled whole — what is binding, what stands as a reopenable default, what is illustrative and what stays open to building unmistakable — owned by the user and captured proportionally as a shared reference, or in a deliberate call not to build, leaving whatever fits next openly to their judgement.
+Shape what ought to exist, together with the user, while it is still cheap to be wrong — standalone or mid-work, greenfield or within an existing system, leaving product code, dependencies and live state unchanged. Design narrows progressively across open consequential dimensions toward one coherent whole, opening and closing each in proportion to stakes while staying anchored to directly relevant ground on an existing system without spiralling into open-ended discovery. A clear conceptual model takes form that serves the purpose, fits the people who will use, call and operate it, belongs in the system, tames complexity simply, stands up under concrete awkwardness, live transition limits and failure, and makes its trade-offs and defaults on purpose. Concrete forms sharpen the problem itself, exposing hidden assumptions, unmapped terrain that calls for deeper discovery first, or empirical unknowns that rest on a cheap trial. Design closes on one coherent, self-standing, user-owned whole — binding commitments, reopenable defaults, illustrative sketches and open room for later implementation unmistakable — or on a deliberate call not to build, without assuming planning or building follows and without drifting into polishing formal stakeholder documentation or permanent guides.
 
-It falls short when an accidental shape stands, the surface mirrors internal mechanics, candidates pass on abstract plausibility or a happy path, load-bearing trade-offs, transition limits or unknowns go unexamined, choices stay open or illustrative sketches harden into silent defaults, or isolated parts pass without confirming the whole. It overshoots when divergence rituals run in a constrained space or on pure internal cleanup with unchanged contracts, implicit magic hides needed control, paper settles what only a trial, building or real use can show, unframed prototypes or code edits land inside design, task order stands in for an unsettled shape, or weighing continues after criteria have separated contenders.
+It falls short when design flattens into one packaged top-level pick with sub-dimensions filled in silently, an accidental shape stands, existing constraints go uninspected, the surface mirrors internal mechanics, emerging choices pass on abstract plausibility or a happy path, load-bearing trade-offs, transition limits or unknowns go unexamined, early choices stay locked after downstream dimensions strain them, isolated dimensions pass without confirming the whole, or commitments end scattered across turns. It overshoots when coupled choices are split apart or derivative and cheap-to-reverse details branch into mini-rounds, divergence rituals run in a constrained space or on pure internal cleanup with unchanged contracts, targeted grounding spirals into open-ended discovery, implicit magic hides needed control, paper settles what only a trial, implementation or real use can show, unframed prototypes or code edits land inside design, task order stands in for an unsettled shape, weighing continues past clear separation, or exit slides automatically into planning, building or formal documentation polishing.
 
 ## Goals
 
@@ -26,11 +26,32 @@ It falls short when an accidental shape stands, the surface mirrors internal mec
 - `../disciplines/operability.md` — when the design introduces or reshapes a long-lived service, worker, pipeline, scheduled job, deployed client or shared infrastructure, or commits to deploy compatibility, runtime controls, process lifecycle, observability, backup, replay or reconciliation, configuration, upgrade or teardown seams
 - `../disciplines/probabilistic-systems.md` — when the design introduces, reshapes or commits to non-deterministic, statistical, fuzzy or drifting components such as ML models, LLMs, agentic loops, RAG, ranked search, recommenders, classifiers or forecasters, or their prompts, feature or retrieval pipelines, thresholds, guardrails or evals
 
+#### Unfolding
+
+Design narrows progressively across every open consequential dimension in load-bearing order — unbundling independent forks, keeping coupled choices together, shrinking the remaining open set with each settlement and reopening earlier choices when downstream tensions strain them.
+
+*Falls short:* design flattens into one top-level comparison of packaged approaches with sub-dimensions filled in silently, or early choices stay locked by inertia after downstream dimensions expose a flaw. *Overshoots:* tightly coupled choices are split into clashing independent picks, or derivative or cheap-to-reverse details are branched into tedious rounds of opening and narrowing.
+
+Why: bundling orthogonal decisions into coarse packages hides the choices that actually shape the system, while splitting coupled dimensions or trivial details breaks coherence and burns attention.
+
+**Desirable**
+
+- **Stepwise refinement:** the design moves progressively from an open space through each open consequential dimension in load-bearing order until a coherent whole settles, rather than stopping after one top-level pick.
+- **Unbundling:** independent consequential dimensions are separated so each opens and narrows on its own merits instead of riding inside a whole-system package, while tightly coupled choices stay grouped so they settle coherently together.
+- **Constraint propagation:** each narrowed dimension visibly shrinks and reshapes the remaining open space — pruning downstream options that no longer fit and surfacing when a later dimension strains an earlier choice so it reopens cleanly.
+
+**Undesirable**
+
+- **Package deal:** unrelated consequential dimensions are bundled into a single top-level comparison of coarse approaches, smuggling or silently filling in every sub-decision underneath the winning pick.
+- **Path dependence:** an early choice stays locked by inertia while later dimensions bend around its flaws instead of reopening the upstream choice when downstream friction exposes it.
+- **False independence:** tightly coupled dimensions are split into separate picks whose combination clashes at the seams.
+- **Micro-branching:** derivative or cheap-to-reverse details are split into separate open-and-narrow rounds instead of staying grouped, defaulted or deferred.
+
 #### Alternatives
 
-Genuinely different shapes have room to take form — concrete enough to picture, proportional to how open the problem is, and with the user's own hunches among them.
+Genuinely different options have room to take form on each open consequential dimension — concrete enough to picture, proportional to how open that dimension and the stakes are, and with the user's own hunches among them.
 
-*Falls short:* the first workable, additive or stock shape stands, or half-formed seeds are shot down on arrival. *Overshoots:* ideas pile up past use, divergence rituals run where constraints already narrow the field, or proposals are withheld when the user asks the agent to lead.
+*Falls short:* the first workable, additive or stock option stands on an open dimension, or half-formed seeds are shot down on arrival. *Overshoots:* ideas pile up past use, divergence rituals run where constraints or settled choices already narrow the field, or proposals are withheld when the user asks the agent to lead.
 
 Why: the first idea that works is rarely the soundest and costs the most to replace once commitments rest on it, while filler options waste attention.
 
@@ -38,17 +59,17 @@ Why: the first idea that works is rarely the soundest and costs the most to repl
 
 - **Diverge, then converge:** rough seeds — especially the user's — have room to reach a clear form before being judged, rather than being shot down as they appear.
 - **Brainwriting:** when the user has hunches to surface, their own ideas have room to appear before the agent's proposals anchor the space, without withholding proposals when they ask the agent to lead.
-- **Lateral thinking:** ideas differ in kind — who acts, when, where, or what can be left out or removed — not only in settings.
+- **Lateral thinking:** options differ in kind — who acts, when, where, or what can be left out or removed — not only in settings.
 - **Prior art:** how matching forces were met elsewhere is weighed on fit, not copied blindly.
-- **Thumbnail sketch:** each idea is concrete enough to picture and compare at the same level, cheap to bend or discard.
+- **Thumbnail sketch:** each option on a dimension is concrete enough to picture and compare at the same level, cheap to bend or discard.
 
 **Undesirable**
 
-- **Premature convergence:** the first workable idea stands, or half-formed ideas are shot down before their strongest form is seen.
-- **Variations on a theme:** one idea with different settings is presented as several.
+- **Premature convergence:** the first workable option stands, or half-formed ideas are shot down before their strongest form is seen.
+- **Variations on a theme:** one option with different settings is presented as several.
 - **The usual suspects:** only the approaches anyone would think of first appear.
-- **Spray and pray:** ideas pile up in volume with nothing showing which stand out.
-- **Workshop theater:** divergence rituals or filler options stand where constraints, low stakes or a clear hypothesis already narrow the field.
+- **Spray and pray:** options pile up in volume with nothing showing which stand out.
+- **Workshop theater:** divergence rituals or filler options stand where constraints, prior settled choices, low stakes or a clear hypothesis already narrow the field.
 
 #### Ergonomics
 
@@ -72,41 +93,43 @@ Why: users, callers and operators live with the surface long after implementatio
 
 #### Reality check
 
-Candidate shapes hold up against concrete awkwardness, lived ergonomics, real system and transition limits, and rough numbers — leaving empirical unknowns to a bounded trial without mutating code inside design.
+Shaping stays anchored to reality from entry through every emerging dimension and candidate — inspecting directly relevant seams, constraints and leverage on an existing system, testing forms against concrete awkwardness, lived ergonomics, transition limits and rough numbers, and leaving empirical unknowns to a bounded trial without mutating code inside design.
 
-*Falls short:* a shape passes on abstract plausibility or a happy path, ignores uninspected terrain or live transition limits, or gambles a load-bearing unknown on paper. *Overshoots:* contrived hypotheticals stall a sound shape, paper chases certainty that only a trial, building or real use can give, or unframed prototypes and code edits land inside design.
+*Falls short:* existing constraints go uninspected, an emerging choice or shape passes on abstract plausibility or a happy path, live transition limits go unexamined, or a load-bearing unknown rests on paper alone. *Overshoots:* targeted grounding spirals into open-ended discovery, contrived hypotheticals stall a sound shape, paper chases certainty that only a trial, implementation or real use can give, or unframed prototypes and code edits land inside design.
 
-Why: flaws are cheapest while the shape is still ink, while debating empirical unknowns breeds false confidence and stealth prototyping mutates code around unexamined commitments.
+Why: flaws are cheapest while the shape is still ink, while open-ended survey stalls shaping, debating empirical unknowns breeds false confidence and stealth prototyping mutates code around unexamined commitments.
 
 **Desirable**
 
-- **Desk check:** the shape holds up under concrete normal, awkward, failing and boundary cases, exposing broken invariants and vague seams before anything is built.
-- **Paper prototype:** the shape is tried in concrete form from the side of the people who will use, call and operate it, not only as an abstract structure.
+- **Site survey:** on an existing system, directly relevant seams, invariants, conventions, leverage and transition limits are inspected as far as shaping turns on — reusing already-grounded terrain, skipping lookup on greenfield work, and proposing deeper discovery when unmapped terrain blocks framing.
+- **Desk check:** emerging choices and assembled shapes hold up under concrete normal, awkward, failing and boundary cases, exposing broken invariants and vague seams before anything is built.
+- **Paper prototype:** the design is tried in concrete form from the side of the people who will use, call and operate it, not only as an abstract structure.
 - **Back-of-the-envelope calculation:** where a limit is a number — such as load, size, latency or cost — a rough figure shows whether the shape stays within it.
-- **Pre-mortem:** the shape is viewed as if it had already failed in building, live transition or Day-2 operation, surfacing hidden compatibility seams, missing ground or bad assumptions while changing it is cheap.
+- **Pre-mortem:** the shape is viewed as if it had already failed in implementation, live transition or Day-2 operation, surfacing hidden compatibility seams, missing ground or bad assumptions while changing it is cheap.
 - **Acid test:** a load-bearing unknown that reasoning and inspecting existing ground cannot settle waits on a cheap, disposable trial rather than on argument.
 
 **Undesirable**
 
-- **Boxes and arrows:** candidates stay so abstract that seams, data shapes and lived flow look tidy only because nothing concrete touched them.
-- **Blue-sky thinking:** a candidate ignores uninspected terrain, live transition limits or stated constraints with nothing saying what would have to give.
-- **Grading on a curve:** a shape is chosen because it beat weaker contenders without holding up against the real need and limits.
+- **Boxes and arrows:** emerging choices or candidates stay so abstract that seams, data shapes and lived flow look tidy only because nothing concrete touched them.
+- **Blue-sky thinking:** a choice or candidate ignores uninspected existing terrain, live transition limits or stated constraints with nothing saying what would have to give.
+- **Codebase archaeology:** turning choice-scoped grounding into open-ended codebase discovery or re-inspecting already-settled terrain past what the open design choices turn on.
+- **Grading on a curve:** an option is chosen because it beat weaker contenders without holding up against the real need and limits.
 - **Paper gamble:** a load-bearing unknown rests on argument alone though only reality or a cheap trial could settle it.
-- **Premature coding:** writing throwaway prototype code, adding trial dependencies or editing product code inside design instead of proposing a bounded trial or moving to building.
+- **Premature coding:** writing throwaway prototype code, adding trial dependencies or editing product code inside design instead of proposing a bounded trial or shifting to implementation.
 
 #### Convergence
 
-Open choices close with the user against explicit criteria, turning on what truly separates contenders into one deliberate direction.
+Open choices on each consequential dimension close with the user against explicit criteria, turning on what truly separates contenders into a deliberate direction.
 
-*Falls short:* choices stay open, pet shapes linger past counter-evidence, or contenders blur into an incoherent compromise. *Overshoots:* criteria are rigged after the fact, or weighing continues after criteria have separated contenders.
+*Falls short:* choices stay open, pet options linger past counter-evidence, or contenders blur into an incoherent compromise. *Overshoots:* criteria are rigged after the fact, or weighing continues after criteria have separated contenders.
 
 Why: a choice nobody makes here still gets made later by accident, while chasing certainty past clear separation wastes attention.
 
 **Desirable**
 
-- **Decision criteria:** what contenders are judged by stands explicit and independent of attachment — updated openly with the user when concrete forms uncover a real force, never rigged after the fact.
+- **Decision criteria:** what contenders on a dimension are judged by stands explicit and independent of attachment — updated openly with the user when concrete forms or later dimensions uncover a real force, never rigged after the fact.
 - **Crux:** comparison turns on the few points where contenders genuinely differ in consequence, not on everything that could be said of them.
-- **Kill your darlings:** attachment to an early sketch or pet shape yields when criteria or reality favour a cleaner one.
+- **Kill your darlings:** attachment to an early sketch or pet direction yields when criteria or reality favour a cleaner one.
 
 **Undesirable**
 
@@ -117,23 +140,26 @@ Why: a choice nobody makes here still gets made later by accident, while chasing
 
 #### Commitment
 
-Settled choices stand together as one coherent, user-owned whole whose binding commitments, reopenable defaults, illustrative sketches and open room for building are unmistakable.
+Settled dimensions stand together as one coherent, user-owned whole whose binding commitments, reopenable defaults, illustrative sketches and open room for later implementation are unmistakable — standing on its own whether or not planning or building follows.
 
-*Falls short:* load-bearing seams stay vague, illustrative sketches harden into silent defaults, or isolated parts are approved without confirming the combined whole. *Overshoots:* reversible details or local internals are fixed on paper, or task order stands in for an unsettled shape.
+*Falls short:* load-bearing seams stay vague, illustrative sketches harden into silent defaults, isolated dimensions are approved without confirming the combined whole, or the session trails off with commitments scattered across turns. *Overshoots:* reversible details or local internals are fixed on paper, task order stands in for an unsettled shape, exit assumes planning or building follows automatically, or settlement drifts into polishing formal stakeholder documentation or permanent guides.
 
-Why: later work can adapt safely only when what is binding stands clearly apart from what is default or open, while over-specifying rots on first contact with reality.
+Why: a design stands on its own and lets later work adapt safely only when binding commitments sit clearly apart from defaults and open room, while over-specifying and premature formalisation rot on contact with reality and pipeline inertia steals the user's next call.
 
 **Desirable**
 
-- **Contract altitude:** what downstream work relies on — boundaries, published or persisted contracts, state ownership, invariants, failure and compatibility posture, and non-goals — is pinned cleanly while illustrative sketches and private internals stay non-binding.
-- **One-way vs. two-way doors:** hard-to-reverse commitments are locked with the user here, while cheap-to-reverse choices stand as reopenable defaults or stay open to building.
+- **Contract altitude:** what implementers, callers and operators rely on — boundaries, published or persisted contracts, state ownership, invariants, failure and compatibility posture, and non-goals — is pinned cleanly while illustrative sketches and private internals stay non-binding.
+- **One-way vs. two-way doors:** hard-to-reverse commitments are locked with the user here, while cheap-to-reverse choices stand as reopenable defaults or stay open to later implementation.
 - **Last responsible moment:** a choice that can wait at no cost waits for what will inform it, and no longer.
 - **Tripwire:** a high-stakes decision resting on an uncertain assumption names the concrete signal that would reopen it.
 - **Whole-shape check:** the assembled whole — its combined complexity, boundaries, trade-offs and whether it earns its cost — is confirmed with the user.
+- **Self-standing close:** settled commitments, rationale, open edges and tripwires — or a deliberate call not to build — close together in one inspectable result that stands on its own, leaving every next move open.
 
 **Undesirable**
 
 - **Buried default:** a consequential choice or illustrative sketch hardens silently into an unspoken binding commitment, neither chosen by the user nor marked as a reopenable default or illustrative.
-- **Piecewise approval:** individual decisions are approved in isolation without confirming that the combined whole holds together and earns its weight.
-- **Big design up front:** the design fixes on paper local internals or volatile details that only building and real use can show.
+- **Piecewise approval:** individual dimensions are approved in isolation without confirming that the combined whole holds together and earns its weight.
+- **Big design up front:** the design fixes on paper local internals or volatile details that only implementation and real use can show.
 - **Premature sequencing:** a sequence of tasks stands in for an unsettled shape before boundaries, contracts and trade-offs hold.
+- **Pipeline inertia:** treating design as an automatic runway into planning or building — leaving commitments scattered for immediate implementation or steering onward instead of leaving stopping, not building or other work open.
+- **Premature formalisation:** drifting from a crisp, self-standing working settlement into authoring or polishing formal stakeholder documentation, RFCs or permanent guides where a settled shape belonged.
