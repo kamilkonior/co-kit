@@ -14,29 +14,9 @@ It falls short when documentation publishes unverified copy-paste traps, narrate
 - `../shared/verification.md`
 - `../shared/coherence.md`
 
-**Conditional.** Read a file in full only when the work centres on that artefact:
+**Conditional.** Read a file in full only when its condition holds:
 
-- `../artefacts/task.md` — when authoring, refining, splitting, consolidating or evaluating a standalone engineering work item, issue, ticket or handoff brief
-- `../artefacts/prd.md` — when authoring, refining, closing or evaluating a Product Requirements Document (PRD), product brief or one-pager
-- `../artefacts/rfc.md` — when authoring, refining, closing or evaluating a technical proposal, RFC or design document
-- `../artefacts/threat-model.md` — when authoring, updating, refining, reconciling or evaluating a living or change-delta threat model
-- `../artefacts/fmea.md` — when authoring, updating, refining, reconciling or evaluating a living or change-delta Failure Mode and Effects Analysis (FMEA)
-- `../artefacts/adr.md` — when recording, superseding, deprecating or evaluating a point-in-time architecture decision record
-- `../artefacts/runbook.md` — when authoring, updating, consolidating, pruning or evaluating an executable operational runbook, playbook or SOP
-- `../artefacts/postmortem.md` — when authoring, refining, closing or evaluating an incident postmortem, incident review or near-miss write-up
-- `../artefacts/pr.md` — when authoring, updating, refining or evaluating a pull request, merge request or change description
-- `../artefacts/changelog.md` — when authoring, updating, curating, cutting or evaluating a changelog, release notes or changeset entries
-- `../artefacts/readme.md` — when authoring, updating, tightening or evaluating a repository, library, CLI, service or monorepo README
-- `../artefacts/architecture.md` — when authoring, updating, consolidating, reconciling or evaluating a living architecture overview, ARCHITECTURE.md or system architecture map
-- `../artefacts/glossary.md` — when authoring, updating, reconciling, pruning or evaluating a living domain glossary, GLOSSARY.md or ubiquitous-language reference
-- `../artefacts/api-reference.md` — when authoring, updating, reconciling, consolidating or evaluating an API or public interface reference for HTTP, REST, gRPC, GraphQL, CLI, SDK, library or webhook contracts
-- `../artefacts/security.md` — when authoring, updating, coordinating or evaluating a vulnerability disclosure policy such as SECURITY.md or security.txt, or an external security advisory such as GHSA, CVE or a security bulletin
-- `../artefacts/contributing.md` — when authoring, updating, tightening or evaluating a contributor or developer guide such as CONTRIBUTING.md, HACKING.md, DEVELOPMENT.md or an org-wide contributing guide
-- `../artefacts/prr.md` — when authoring, updating, closing or evaluating a Production Readiness Review (PRR), pre-launch readiness gate, tier-upgrade review or operational-handoff readiness record
-- `../artefacts/slo.md` — when authoring, updating, calibrating, reconciling or evaluating a Service Level Objective (SLO), SLI or error-budget specification
-- `../artefacts/upgrading.md` — when authoring, updating, refining, consolidating or evaluating a consumer-facing upgrade or migration guide such as UPGRADING.md or a major-version breaking-change guide
-- `../artefacts/troubleshooting.md` — when authoring, updating, refining, consolidating, pruning or evaluating a user- or integrator-facing troubleshooting guide or error catalogue such as TROUBLESHOOTING.md or an error-code reference
-- `../artefacts/roadmap.md` — when authoring, updating, reconciling, pruning or evaluating a product or project roadmap such as ROADMAP.md, a public open-source roadmap or a stakeholder directional horizon
+- `../artefacts/router.md` — when the work centres on a specific shaped product or engineering artefact; follow it to read the single matching artefact file in full
 
 #### Reader fit
 
