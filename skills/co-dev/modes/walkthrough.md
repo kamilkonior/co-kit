@@ -42,10 +42,10 @@ Why: an account drawn from builder memory, author assumptions or the diff's own 
 - **Cold read:** inspects the exact landed artefact, diff boundary, working-tree state, merge-base drift and primary evidence as they stand — anchoring intent in task context, commits, specs, contracts or user confirmation on cold, inherited or delegated branches — rather than builder memory or author assumptions.
 - **Beyond the diff:** reads past changed lines into untouched callers, contracts, schemas, configs, migrations and operational edges the change affects.
 - **The dog that didn't bark:** actively looks for what is absent or silently weakened — a dropped guard, a removed or softened assertion, an unhandled branch, an omitted commitment or an unupdated caller.
-- **Red team:** reads the change skeptically to find where it breaks under real use, failure or omission using cheap safe checks, flagging deeper adversarial proving, live experiments or unexplained runtime mysteries as trust gaps or dedicated shifts.
+- **Red team:** reads the change skeptically to test relied-on invariants and find where it breaks under real use, failure, recurrence or omission using cheap safe checks, flagging deeper adversarial proving, live experiments or unexplained runtime mysteries as trust gaps or dedicated shifts.
 - **Proof vs. trust:** inspects test diffs and primary verification output alongside product diffs so what checks actually proved on the final candidate stands cleanly apart from static inference and explicit trust gaps.
 - **Delta review:** after rework, inspects the actual landed rework delta — verifying fix criteria and catching unintended rework churn rather than trusting edit summaries — alongside every seam, caller and invariant resting on it, while leaving untouched accepted ground settled unless new ripple touches it.
-- **Four-eyes principle:** where stakes, blast radius or same-session or single-author bias are high, seeks an independent read free of builder context where available, or flags independent peer review before release.
+- **Four-eyes principle:** where stakes, blast radius or same-session or single-author bias are high, requires an independent read free of builder context where available, otherwise flags independent peer review before release.
 
 **Undesirable**
 
@@ -92,8 +92,8 @@ Why: code accepted on fluent prose or unanchored risk lists accrues comprehensio
 
 - **Open the hood:** puts load-bearing code, interfaces, state transitions, operational effects and concrete traces directly in view so the user judges the real artefact rather than prose about it.
 - **Surfaced discretion:** brings subtle tactical calls filled in during building — and undocumented assumptions, defaults, compromises or workarounds embedded in a cold, inherited or delegated branch — into daylight so the user consciously owns or reopens them.
-- **Local spine:** decouples presentation order from blast-radius scrutiny priority whenever familiarity is thin, anchoring diff seams and findings in brief inline surrounding behavioural context so risks attach to a held picture.
-- **Blind-spot focus:** calibrates to the user's relationship to the branch — skipping known happy-path mechanics on their own hand-written branch to spotlight blind spots, caller impacts and proof gaps, while guiding cold or delegated takeovers through load-bearing seams until they can defend, operate and debug the change as their own.
+- **Local spine:** decouples presentation order from blast-radius scrutiny priority whenever the user does not yet hold the mechanism, anchoring diff seams and findings in brief inline surrounding behavioural context so risks attach to a held picture.
+- **Blind-spot focus:** calibrates to what the user already owns — skipping known happy-path mechanics on their own hand-written branch to spotlight blind spots, caller impacts and proof gaps, while walking through load-bearing seams on agent-built, delegated or cold changes until they can defend, operate and debug the change as their own.
 
 **Undesirable**
 
@@ -111,10 +111,10 @@ Why: work left without an explicit verdict stays in doubt and unrouted causes ge
 
 **Desirable**
 
-- **Go/no-go:** asks the user plainly for their ruling — final accept versus rework, or on a mid-build checkpoint, provisional confirmation that seams hold to continue versus adjusting now — with what follows from each answer, never treating comprehension or a WIP check as settled final acceptance.
+- **Go/no-go:** asks the user plainly for their ruling — final accept versus rework, or on a mid-build checkpoint, provisional confirmation that seams hold to continue versus adjusting now — making plain what each answer does and does not trigger, never treating comprehension or a WIP check as settled final acceptance.
 - **Causal disposition:** puts every substantive finding and trust gap to the user's explicit call — must change, follow-up or stands, never unilaterally waived — routing each item that must change to where its cause belongs, whether a local fix, verification gap, mystery diagnosis, sequence adjustment, design reset or upstream re-grounding.
 - **Bug report:** states for each item that must change what is wrong, where, why it matters and what will show it put right.
-- **Accepted baseline:** on final acceptance, settles the change, its as-built departures, explicit trust gaps, residual risks and owned follow-ups as the record going forward for release.
+- **Accepted baseline:** on final acceptance, settles the change, its as-built departures, explicit trust gaps, residual risks and owned follow-ups as the accepted local record going forward, respecting any external gates still standing ahead of release.
 
 **Undesirable**
 
