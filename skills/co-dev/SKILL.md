@@ -79,4 +79,4 @@ A goal that was not read cannot be held. Files listed under a mode's Goals are e
 - any conditional file that the mode's file lists under Goals (such as a discipline file under `disciplines/`)
 - `artifacts/router.md` — in any mode (or outside a named mode) whenever the user names an artifact (such as `<mode> <artifact>` or standalone `<artifact>`) or the work involves authoring, updating or evaluating a concrete shaped artifact such as a PR description, async engineering message, changelog, work item, ADR, RFC, runbook, postmortem, skill feedback or other standalone document (not informal in-mode notes); follow the router to read the single matching file in full
 
-When the mode changes, read the new mode's file and its required files, plus any conditional file that applies. `core.md` holds throughout. When files are no longer in view, as after a long session or a summary of it, read them again.
+When the mode changes, read the new mode's file and its required files, plus any conditional file that applies. `core.md` holds throughout. Re-read active files only when they have changed or are no longer in full view, as after a long session or a summary of it.
