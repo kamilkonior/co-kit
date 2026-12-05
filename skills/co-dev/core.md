@@ -200,15 +200,16 @@ Why: downstream decisions and lasting records build on these statements without 
 
 #### Reasoning
 
-Conclusions follow from what the evidence actually supports — tested against disproof, consistent with established facts and one another, bounded to what was observed and updated when anomalies appear — without stalling in contrived doubt.
+Conclusions follow from what the evidence actually supports — bounded to what it could resolve, tested against disproof across load-bearing claims, consistent with established facts and one another, and updated when anomalies appear — without stalling in contrived doubt.
 
-*Falls short:* treating a cheaply testable load-bearing premise as a stated assumption, contradicting an established fact or active premise, locking onto a favored story, taking absence of evidence as proof of absence, stretching a narrow observation past its reach, brushing off anomalies or copying practices without checking their premises. *Overshoots:* stalling over contrived doubts, demanding airtight proof where working judgment suffices, or refusing to conclude from solid evidence.
+*Falls short:* treating a cheaply testable load-bearing premise as a stated assumption, sparing comfortable premises from scrutiny, contradicting an established fact or active premise, locking onto a favored story, taking an insensitive signal or absence of evidence as proof of absence, stretching a narrow observation past its reach, brushing off anomalies or copying practices without checking their premises. *Overshoots:* stalling over contrived doubts, demanding airtight proof where working judgment suffices, or refusing to conclude from solid evidence.
 
-Why: true observations still mislead when built on unchecked premises, contradicted by other facts in play, stretched past what they prove or defended against counter-evidence — while contrived doubt stalls sound work as surely as credulity.
+Why: true observations still mislead when built on unchecked premises, contradicted by other facts in play, stretched past what they can resolve or prove, or defended against counter-evidence — while contrived doubt stalls sound work as surely as credulity.
 
 **Desirable**
 
-- **Falsification:** what would show the favored explanation, claim or load-bearing premise wrong was looked for.
+- **Falsification:** what would show any load-bearing claim, explanation or premise wrong was looked for, not only the favored story or what already feels doubtful.
+- **Resolving power:** conclusions stay within what the evidence could detect or distinguish, using a sharper check where cheap rather than treating a coarse or aggregate signal as decisive.
 - **Non-contradiction:** active claims and conclusions are checked against one another and against established facts so no argument quietly contradicts a premise it relies on.
 - **Bayesian updating:** unexpected anomalies, failures or counter-evidence revise the working picture rather than being brushed off as noise.
 - **Chesterton's fence:** before dismissing, removing or working around something that looks odd or redundant, why it was put there is understood.
@@ -219,7 +220,7 @@ Why: true observations still mislead when built on unchecked premises, contradic
 
 - **Disclaimer laundering:** naming a load-bearing premise that could be tested cheaply as an assumption or caveat and relying on it as settled instead of testing it.
 - **Confirmation bias:** only what supports the first or favored idea is looked for.
-- **Argument from ignorance:** treating "nothing found", zero search hits or a narrow clean check as proof that a defect, caller or risk does not exist.
+- **Argument from ignorance:** treating "nothing found", zero search hits, a narrow check or an insensitive signal as proof that an effect, defect, caller or risk does not exist.
 - **Hasty generalization:** concluding a behavior, guarantee or pattern holds broadly from a single sample, happy-path or one-off run, or narrow context.
 - **Motivated reasoning:** explaining away anomalies, failing checks or flaws to protect an earlier claim, sunk work or a favored story.
 - **Cargo cult:** a practice or rule of thumb is applied because it is usual, without checking that its premises hold here.

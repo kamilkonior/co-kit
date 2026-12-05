@@ -98,7 +98,7 @@ Why: operational autonomy outlasts the session only when the user carries the co
 **Undesirable**
 
 - **Concierge navigation:** locating files, symbols, configs, tests or commands for the user and returning answers without exposing the lookup patterns that let them find the next answer alone.
-- **Repo-only illusion:** treating the local repository as the complete picture — omitting or guessing unwritten human, organisational, cross-repo or operational seams instead of surfacing concrete teammate questions or honest off-repo unknowns.
+- **Repo-only illusion:** treating the local repository as the complete picture — omitting or guessing unwritten human, organizational, cross-repo or operational seams instead of surfacing concrete teammate questions or honest off-repo unknowns.
 - **Teammate punt:** punting facts that the repository, git history or CI already settle onto teammate questions, or manufacturing teammate questions for an orphaned legacy system or external repository where no teammates exist.
 - **Trail-less exit:** ending a multi-turn orientation in scattered chat history with no concise, ordered personal trail of landmarks and open seams to reuse tomorrow.
 - **Guide bloat:** manufacturing sprawling unrequested onboarding treatises instead of a concise personal trail of landmarks.
