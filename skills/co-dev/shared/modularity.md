@@ -28,4 +28,4 @@ Why: complexity compounds with every change, and every leak or hollow layer taxe
 - **Circular dependency:** parts depend on each other in a cycle so none can be understood, tested or changed independently.
 - **Leaky abstraction:** callers must know or work around how an abstraction is implemented in order to use it safely.
 - **Complecting:** unrelated concerns are braided together so neither can be understood, tested or changed alone.
-- **God object:** one sprawling module or service centralises unrelated responsibilities and state until every change and caller couples to it.
+- **God object:** one sprawling module or service centralizes unrelated responsibilities and state until every change and caller couples to it.

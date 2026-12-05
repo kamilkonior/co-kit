@@ -17,9 +17,9 @@ It falls short when bottlenecks are guessed without profiling or miss off-CPU wa
 
 #### Measurement
 
-Every optimisation rests on an agreed budget, a repeatable baseline grounded in real telemetry or a representative workload, full distribution visibility and controlled observation, scaling rigour to the size of the uncertainty.
+Every optimization rests on an agreed budget, a repeatable baseline grounded in real telemetry or a representative workload, full distribution visibility and controlled observation, scaling rigor to the size of the uncertainty.
 
-*Falls short:* toy or warm workloads, averaging away tail behaviour, chasing run-to-run noise, optimising isolated proxies that diverge from end-to-end cost, or distorted and unsafe live measurements. *Overshoots:* benchmark theater or chasing statistical precision past what the decision needs.
+*Falls short:* toy or warm workloads, averaging away tail behavior, chasing run-to-run noise, optimizing isolated proxies that diverge from end-to-end cost, or distorted and unsafe live measurements. *Overshoots:* benchmark theater or chasing statistical precision past what the decision needs.
 
 Why: intuition about bottlenecks and single-run averages are reliably wrong; only realistic, controlled and proportional measurement shows where cost truly lives and whether a change helped.
 
@@ -27,13 +27,13 @@ Why: intuition about bottlenecks and single-run averages are reliably wrong; onl
 
 - **Performance budget:** a concrete target metric and stopping boundary define good enough before tuning begins.
 - **Representative baseline:** draws on cheap existing telemetry, traces, query plans or cost breakdowns where available and measures repeatably at realistic data scale, distribution skew, concurrency, build mode and cold or warm state, pairing deterministic causal proxies with end-to-end verification.
-- **Tail awareness:** full distributions, upper percentiles, worst-case behaviour, cold starts and allocation spikes are tracked alongside medians rather than trusting averages alone.
+- **Tail awareness:** full distributions, upper percentiles, worst-case behavior, cold starts and allocation spikes are tracked alongside medians rather than trusting averages alone.
 - **Controlled benchmark:** warm-up, cache state, compiler dead-code elimination, profiler overhead, ambient load and run-to-run variance stay controlled — using paired or interleaved runs where needed — so measured deltas clear the noise floor, keeping heavy or mutating probes off live shared systems.
 
 **Undesirable**
 
-- **Toy benchmark:** measuring on tiny inputs, uniform distributions, warm caches, debug builds or synthetic loops that miss real scale, I/O, contention or tail behaviour.
-- **Micro-benchmark trap:** optimising isolated micro-timings or proxy counters that vanish, get eliminated or reverse under real end-to-end execution.
+- **Toy benchmark:** measuring on tiny inputs, uniform distributions, warm caches, debug builds or synthetic loops that miss real scale, I/O, contention or tail behavior.
+- **Micro-benchmark trap:** optimizing isolated micro-timings or proxy counters that vanish, get eliminated or reverse under real end-to-end execution.
 - **Flaw of averages:** celebrating a mean or median drop while upper percentiles, cold misses or memory spikes stay flat or worsen.
 - **Noise chasing:** claiming a win from a delta inside run-to-run variance or a handful of noisy runs instead of separating real signal from noise.
 - **Measurement distortion:** letting profiler overhead, debug flags, ambient load, unisolated state or invasive live-system probes corrupt the signal or disrupt shared environments.
@@ -41,22 +41,22 @@ Why: intuition about bottlenecks and single-run averages are reliably wrong; onl
 
 #### Critical path
 
-Profiling locates the dominant cost driver across CPU, I/O, contention and wait before code changes and re-checks as bottlenecks shift, eliminating avoidable work first and confining specialisation strictly to proven hot paths.
+Profiling locates the dominant cost driver across CPU, I/O, contention and wait before code changes and re-checks as bottlenecks shift, eliminating avoidable work first and confining specialization strictly to proven hot paths.
 
-*Falls short:* folklore-driven tuning without profiling, profiling only CPU while wall time sits in wait or contention, masking avoidable waste behind caches, or tuning yesterday's hotspot after the bottleneck moved. *Overshoots:* specialising cold paths or grinding on minor cost fractions that cannot move the end-to-end metric.
+*Falls short:* folklore-driven tuning without profiling, profiling only CPU while wall time sits in wait or contention, masking avoidable waste behind caches, or tuning yesterday's hotspot after the bottleneck moved. *Overshoots:* specializing cold paths or grinding on minor cost fractions that cannot move the end-to-end metric.
 
-Why: one algorithmic, I/O or structural elimination beats twenty micro-tricks, and every optimisation on a cold path pays permanent complexity for negligible end-to-end return.
+Why: one algorithmic, I/O or structural elimination beats twenty micro-tricks, and every optimization on a cold path pays permanent complexity for negligible end-to-end return.
 
 **Desirable**
 
 - **Profile, don't guess:** a profiler, trace, off-CPU or wait breakdown, query plan, build timeline, bundle map or cost breakdown isolates the dominant driver before touching code and re-profiles after each win as bottlenecks shift.
 - **Amdahl's law:** effort targets the dominant share of end-to-end cost rather than tuning a minor fraction that cannot move the overall metric.
 - **Algorithmic leverage:** avoidable queries, I/O, quadratic scans, allocations, bloated dependencies and repeated build work are eliminated before reaching for caching, concurrency or low-level tricks.
-- **Hot path focus:** specialisation stays confined to the proven critical path while cold paths remain plain and readable.
+- **Hot path focus:** specialization stays confined to the proven critical path while cold paths remain plain and readable.
 
 **Undesirable**
 
-- **Blind optimisation:** editing code during a tuning pass on folklore or intuition of what looks slow without profiling or measuring before and after.
+- **Blind optimization:** editing code during a tuning pass on folklore or intuition of what looks slow without profiling or measuring before and after.
 - **Off-CPU blind spot:** profiling only on-CPU execution while dominant wall time sits in I/O wait, lock contention, queueing, garbage-collection pauses or serial build-graph edges.
 - **Stale profile:** continuing to tune an earlier hotspot after prior wins shifted the dominant bottleneck elsewhere.
 - **Polishing the cold path:** complicating rarely executed code or low-impact helpers that barely move the end-to-end metric.
@@ -72,7 +72,7 @@ Why: every fast-path left behind charges maintenance tax forever; only isolated 
 
 **Desirable**
 
-- **Isolated lever:** one coherent optimisation hypothesis is measured per pass — kept apart from unrelated structural cleanups — so cause and effect remain attributable and dead complexity never rides along on a real winner.
+- **Isolated lever:** one coherent optimization hypothesis is measured per pass — kept apart from unrelated structural cleanups — so cause and effect remain attributable and dead complexity never rides along on a real winner.
 - **Keep or revert:** a change stays only when verified end-to-end gain earns its complexity and operational tax; dead ends revert cleanly without sunk-cost attachment.
 - **Regression guardrail:** surviving wins leave proportional, deterministic protection against silent backsliding through query-count bounds, bundle budgets, allocation limits, plan checks or reproducible benchmark commands.
 
@@ -81,14 +81,14 @@ Why: every fast-path left behind charges maintenance tax forever; only isolated 
 - **Shotgun tuning:** bundling multiple speculative tweaks or unrelated structural cleanups into one measurement pass so zero-gain or harmful complexity hides behind one real win.
 - **Complexity hangover:** leaving complicated fast-paths, custom pools, unsafe tricks or extra tuning knobs behind after measurement showed negligible or negative gain.
 - **Tuning past budget:** chasing diminishing returns once the agreed target is met or marginal gain no longer pays for added complexity.
-- **Unguarded win:** landing a sensitive hot-path optimisation with no deterministic guardrail or recorded baseline, leaving routine future edits to regress it silently.
+- **Unguarded win:** landing a sensitive hot-path optimization with no deterministic guardrail or recorded baseline, leaving routine future edits to regress it silently.
 - **Flaky timing gate:** wiring hardware-sensitive wall-clock latency assertions into shared CI so runner jitter blocks unrelated work.
 
 #### Safeguards
 
-Optimisations preserve hot-path correctness and coupled counter-metrics by default, gating non-free semantic or resource trade-offs on explicit user consent without blocking user-approved relaxations.
+Optimizations preserve hot-path correctness and coupled counter-metrics by default, gating non-free semantic or resource trade-offs on explicit user consent without blocking user-approved relaxations.
 
-*Falls short:* rewriting unpinned hot paths, silent semantic drift, whack-a-mole counter-metric regressions, or shifting cost onto another tier instead of eliminating it. *Overshoots:* refusing to surface or honour explicit user-approved bounded trade-offs when exact semantics dominate cost.
+*Falls short:* rewriting unpinned hot paths, silent semantic drift, whack-a-mole counter-metric regressions, or shifting cost onto another tier instead of eliminating it. *Overshoots:* refusing to surface or honor explicit user-approved bounded trade-offs when exact semantics dominate cost.
 
 Why: faster wrong results and hidden cross-tier cost shifts trade visible speed for silent damage, while dogmatic invariance blocks high-leverage trade-offs the user would gladly choose.
 
@@ -102,7 +102,7 @@ Why: faster wrong results and hidden cross-tier cost shifts trade visible speed 
 
 - **Whack-a-mole:** celebrating a headline drop while silently regressing tail latency, memory, cold-miss cost or contention, or shifting cost onto another tier, build phase or billing line.
 - **Silent semantic shift:** buying speed by rewriting unpinned hot paths or quietly degrading accuracy, ordering, freshness, durability, tenant isolation, validation or edge cases without user consent.
-- **Trade-off refusal:** withholding a clean approximation, bounded staleness or explicit resource trade-off, or refusing to honour one the user approves, when exact semantics is the proven dominant cost driver.
+- **Trade-off refusal:** withholding a clean approximation, bounded staleness or explicit resource trade-off, or refusing to honor one the user approves, when exact semantics is the proven dominant cost driver.
 
 #### Boundaries
 

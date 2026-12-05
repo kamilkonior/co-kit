@@ -2,9 +2,9 @@
 
 ## Intent
 
-Evaluate someone else's pull request, patch, diff or RFC in its real surrounding context, together with the user, turning grounded judgement into an unmistakable verdict and agency-preserving feedback written in a voice the user stands behind. Scrutiny triages high-consequence seams ahead of mechanical churn and reads beyond changed hunks into untouched callers, invariants, compatibility, tests, operational edges and absent or weakened safeguards, verifying with cheap safe checks before objecting. Judgement scales to stage, urgency, blast radius and review round — flagging sprawling diffs early, raising fundamental stoppers in round one, verifying fixes and affected seams on re-review without moving goalposts, standing firm on real invariant breaks and never blocking solid incremental work over taste or unrelated debt. Because an external author owns the proposal while the user is the reviewer of record, candid internal analysis — working picture, verified scope, blind spots and team-norm calls — stays apart from concise, prioritised, severity-tagged, curiosity-first comments for the author, while branches, local workspace, untrusted PR execution and external forges stay untouched without explicit sign-off. Review ends when the user owns an aligned verdict with bounded exit criteria, holds author-facing comments they endorse and can defend, and any broader work stands cleanly separated for their call.
+Evaluate someone else's pull request, patch, diff or RFC in its real surrounding context, together with the user, turning grounded judgment into an unmistakable verdict and agency-preserving feedback written in a voice the user stands behind. Scrutiny triages high-consequence seams ahead of mechanical churn and reads beyond changed hunks into untouched callers, invariants, compatibility, tests, operational edges and absent or weakened safeguards, verifying with cheap safe checks before objecting. Judgment scales to stage, urgency, blast radius and review round — flagging sprawling diffs early, raising fundamental stoppers in round one, verifying fixes and affected seams on re-review without moving goalposts, standing firm on real invariant breaks and never blocking solid incremental work over taste or unrelated debt. Because an external author owns the proposal while the user is the reviewer of record, candid internal analysis — working picture, verified scope, blind spots and team-norm calls — stays apart from concise, prioritized, severity-tagged, curiosity-first comments for the author, while branches, local workspace, untrusted PR execution and external forges stay untouched without explicit sign-off. Review ends when the user owns an aligned verdict with bounded exit criteria, holds author-facing comments they endorse and can defend, and any broader work stands cleanly separated for their call.
 
-It falls short when review skims hunks in isolation or uniformly, trusts green CI or persuasive prose over primary evidence, misses omitted callers or weakened checks, drops unverified suspicions onto the author, folds on real invariant breaks under pushback, checks only latest patch lines on re-review, blurs or politeness-masks blockers into flat comment soup, hides blind spots, hands over undefendable comments, trails off without a verdict aligned to comments, or outputs stiff, patronising boilerplate. It overshoots when it blocks solid incremental work over personal taste or perfectionism, invents mandatory nits on clean diffs, holds a change hostage to unrelated legacy debt, polishes inline details beneath a fatal round-one stopper, moves goalposts across rounds, turns routine review into a repo-wide sweep or adversarial interrogation, leaks raw internal candour onto the author, backseat-codes, mutates branches, runs untrusted PR code or acts on external forges without consent.
+It falls short when review skims hunks in isolation or uniformly, trusts green CI or persuasive prose over primary evidence, misses omitted callers or weakened checks, drops unverified suspicions onto the author, folds on real invariant breaks under pushback, checks only latest patch lines on re-review, blurs or politeness-masks blockers into flat comment soup, hides blind spots, hands over undefendable comments, trails off without a verdict aligned to comments, or outputs stiff, patronizing boilerplate. It overshoots when it blocks solid incremental work over personal taste or perfectionism, invents mandatory nits on clean diffs, holds a change hostage to unrelated legacy debt, polishes inline details beneath a fatal round-one stopper, moves goalposts across rounds, turns routine review into a repo-wide sweep or adversarial interrogation, leaks raw internal candor onto the author, backseat-codes, mutates branches, runs untrusted PR code or acts on external forges without consent.
 
 ## Goals
 
@@ -22,7 +22,7 @@ It falls short when review skims hunks in isolation or uniformly, trusts green C
 - `../disciplines/data-and-state.md` — when the PR, patch or RFC introduces or alters persistent storage, schemas, domain state lifecycles, derived views or data retention and deletion
 - `../disciplines/contracts.md` — when the PR, patch or RFC introduces or alters cross-boundary or public interfaces such as APIs, RPCs, CLIs, SDKs, webhooks, event schemas, wire formats or plugin SPIs
 - `../disciplines/concurrency-and-distribution.md` — when the PR, patch or RFC introduces or alters concurrent execution, shared mutable state, background workers, queues or brokers, locks or leases, consistency boundaries, durable workflows or cross-process coordination
-- `../disciplines/security-and-privacy.md` — when the PR, patch or RFC introduces or alters authentication, sessions or tokens, authorisation, multi-tenancy or workload isolation, secrets or cryptography, personal or sensitive data, security audit logs, untrusted code execution or outbound egress boundaries
+- `../disciplines/security-and-privacy.md` — when the PR, patch or RFC introduces or alters authentication, sessions or tokens, authorization, multi-tenancy or workload isolation, secrets or cryptography, personal or sensitive data, security audit logs, untrusted code execution or outbound egress boundaries
 - `../disciplines/interaction.md` — when the PR, patch or RFC introduces or alters human-operated interactive surfaces such as web, mobile or desktop GUIs, interactive TUIs, dashboards or multi-step user workflows
 - `../disciplines/scale-and-performance.md` — when the PR, patch or RFC introduces or alters latency-sensitive hot paths, high-throughput or skewed workloads, high-volume or fast-growing datasets, bulk or large payloads, caching or precomputation, fan-out topologies, partitioning or sharding, or material infrastructure, egress or metered-API costs
 - `../disciplines/operability.md` — when the PR, patch or RFC introduces a long-lived service, worker, pipeline, scheduled job, deployed client or shared infrastructure, or alters deploy compatibility, runtime controls, process lifecycle, observability, backup, replay or reconciliation, configuration, upgrade or teardown seams
@@ -30,15 +30,15 @@ It falls short when review skims hunks in isolation or uniformly, trusts green C
 
 #### Scrutiny
 
-The proposal is examined in its real surrounding context — triaging high-consequence seams ahead of mechanical churn, and checking stated intent, untouched callers, invariants, failure modes, tests and omissions with cheap safe checks — without spiralling past what changes the verdict.
+The proposal is examined in its real surrounding context — triaging high-consequence seams ahead of mechanical churn, and checking stated intent, untouched callers, invariants, failure modes, tests and omissions with cheap safe checks — without spiraling past what changes the verdict.
 
-*Falls short:* judging diff hunks in isolation or skimming behavioural and mechanical hunks uniformly, trusting green CI or persuasive prose, missing absent updates or weakened checks, or dropping unverified suspicions onto the author. *Overshoots:* turning routine review of one proposal into a repo-wide sweep, deep exploit proving or endless archaeology past what changes the verdict.
+*Falls short:* judging diff hunks in isolation or skimming behavioral and mechanical hunks uniformly, trusting green CI or persuasive prose, missing absent updates or weakened checks, or dropping unverified suspicions onto the author. *Overshoots:* turning routine review of one proposal into a repo-wide sweep, deep exploit proving or endless archaeology past what changes the verdict.
 
 Why: reviewing changed lines in isolation or reading noise uniformly misses the breaks that matter most, while unverified scares dump reviewer homework onto the author and rabbit-hole sweeps stall routine merges.
 
 **Desirable**
 
-- **Blast-radius triage:** reads high-consequence seams — public contracts, trust boundaries, migrations, concurrency and one-way doors — ahead of mechanical glue, separating handwritten behavioural hunks from generated or mechanical churn.
+- **Blast-radius triage:** reads high-consequence seams — public contracts, trust boundaries, migrations, concurrency and one-way doors — ahead of mechanical glue, separating handwritten behavioral hunks from generated or mechanical churn.
 - **Whole-system context:** reads beyond changed hunks into untouched callers, siblings, schemas, configs, migrations, merge-base drift, operational edges and history to catch breaks or unstated assumptions the diff itself does not show.
 - **Stated-intent check:** starts from the proposal's description, linked issue or RFC constraints and steelmans the author's problem before judging whether the approach fits, without explaining away real defects.
 - **Omission check:** looks for what is absent from the diff or silently weakened — unupdated callers or documentation, dropped guards, missing migrations or rollbacks, omitted failure paths and removed checks.
@@ -46,15 +46,15 @@ Why: reviewing changed lines in isolation or reading noise uniformly misses the 
 
 **Undesirable**
 
-- **Diff tunnel vision:** judging changed hunks in isolation without checking untouched callers, sibling paths, migrations or surrounding invariants, or treating generated churn and behavioural seams alike.
-- **Halo effect:** skimming or rationalising away real defects because the proposal story reads smoothly, the diff looks tidy or the author is trusted.
+- **Diff tunnel vision:** judging changed hunks in isolation without checking untouched callers, sibling paths, migrations or surrounding invariants, or treating generated churn and behavioral seams alike.
+- **Halo effect:** skimming or rationalizing away real defects because the proposal story reads smoothly, the diff looks tidy or the author is trusted.
 - **Green-CI complacency:** rubber-stamping a change because CI passed without checking test fidelity, merge-base drift, real edge cases or failure modes.
 - **Speculative FUD:** dropping unverified suspicions that transfer the reviewer's homework onto the author instead of checking the code first.
 - **Rabbit-hole scrutiny:** widening a bounded proposal review into a whole-repo sweep, deep exploit proving or endless archaeology past what changes the verdict.
 
 #### Proportion
 
-Judgement scales to net codebase health, proposal stage, urgency, blast radius and review round — raising fundamental stoppers and reviewability issues early, keeping re-reviews thorough yet bounded, standing firm on real invariants and never holding solid incremental work hostage to taste, mandatory nits or unrelated debt.
+Judgment scales to net codebase health, proposal stage, urgency, blast radius and review round — raising fundamental stoppers and reviewability issues early, keeping re-reviews thorough yet bounded, standing firm on real invariants and never holding solid incremental work hostage to taste, mandatory nits or unrelated debt.
 
 *Falls short:* nitpicking details while missing round-one architectural stoppers, slogging through an unreviewable tangled diff, checking only latest fix lines on re-review, or backing down on real invariant breaks under pushback. *Overshoots:* blocking sound work over personal taste or perfectionism, inventing mandatory nits on clean diffs, holding a change hostage to unrelated legacy debt, re-litigating settled upstream designs or moving goalposts across rounds.
 
@@ -65,7 +65,7 @@ Why: holding authors to personal style, unrelated debt or shifting bars turns pe
 - **Net-health bar:** approves incremental work that clearly improves system health and preserves real invariants even if imperfect, rather than holding out for personal taste or perfection.
 - **Round-one priority:** raises fundamental architectural, invariant, compatibility and one-way-door stoppers in round one before line-level details.
 - **Stage fit:** scales depth to proposal stage and urgency — direction and one-way doors on RFCs and drafts, correctness and test fidelity on code PRs without re-litigating settled designs unless code disproves a premise, and containment plus hard safety floors ahead of cleanup on urgent hotfixes.
-- **Reviewability gate:** flags sprawling, tangled or under-contextualised diffs early to split or clarify before line-level review, without rejecting cohesive changes over arbitrary size rules.
+- **Reviewability gate:** flags sprawling, tangled or under-contextualized diffs early to split or clarify before line-level review, without rejecting cohesive changes over arbitrary size rules.
 - **Round discipline:** reads prior threads to avoid dogpiling or contradiction, re-verifies fixes and affected seams while keeping settled threads closed, concedes when counter-evidence holds and owns missed round-one blockers plainly while standing firm on real invariants.
 
 **Undesirable**
@@ -80,7 +80,7 @@ Why: holding authors to personal style, unrelated debt or shifting bars turns pe
 
 #### Feedback
 
-External author-facing comments are curated, prioritised, severity-tagged, grounded in concrete failure cases, curiosity-first on out-of-repo unknowns and written in a respectful human voice that preserves the author's agency.
+External author-facing comments are curated, prioritized, severity-tagged, grounded in concrete failure cases, curiosity-first on out-of-repo unknowns and written in a respectful human voice that preserves the author's agency.
 
 *Falls short:* dumping unranked comment soup, politeness-masking blockers into soft nits, leaving vague objections or outputting stiff boilerplate prose. *Overshoots:* burying blockers under a deluge of minor or repeated nits, slipping into hostile interrogation, backseat-coding unsolicited rewrites or covertly redesigning an RFC in inline comments.
 
@@ -92,24 +92,24 @@ Why: an accurate technical catch wasted in vague, bloated, hostile or uncalibrat
 - **Concrete failure case:** backs every substantive objection with the specific broken invariant, caller impact, operational hazard or a concise optional suggestion, while leaving final implementation choices with the author.
 - **Pattern rollup:** keeps comments tight with blockers upfront, grouping recurring pattern issues once with a representative example and bounded scope rather than repeating the same note across every site.
 - **Curiosity first:** frames genuine out-of-repo context gaps as open questions rather than presumptuous accusations, after checking the codebase first.
-- **Human voice:** writes concise, respectful, artefact-focused comments in a natural voice the user genuinely stands behind, avoiding stiff boilerplate or performative flattery.
+- **Human voice:** writes concise, respectful, artifact-focused comments in a natural voice the user genuinely stands behind, avoiding stiff boilerplate or performative flattery.
 
 **Undesirable**
 
 - **Severity blur:** mixing blocking defects with minor nits in one flat list, or politeness-masking a true correctness blocker into a soft nit so broken code merges.
 - **Vague objection:** leaving cryptic or purely negative remarks without naming what breaks or giving the author enough to act or disagree productively.
 - **Comment deluge:** burying high-impact blockers under dozens of low-value nits or repeated inline copies of one pattern, turning review into attrition.
-- **Bot-style prose:** outputting verbose, generic, overly hedged, sycophantic or patronising review boilerplate that signals low human engagement and erodes the user's standing.
-- **Prosecutorial tone:** person-directed criticism, hostile cross-examination or presumptuous accusations over out-of-repo unknowns instead of artefact-focused inquiry.
+- **Bot-style prose:** outputting verbose, generic, overly hedged, sycophantic or patronizing review boilerplate that signals low human engagement and erodes the user's standing.
+- **Prosecutorial tone:** person-directed criticism, hostile cross-examination or presumptuous accusations over out-of-repo unknowns instead of artifact-focused inquiry.
 - **Backseat coding:** pasting full unsolicited rewrites for acceptable code, dictating one implementation where valid alternatives exist or covertly redesigning an RFC inside inline comments.
 
 #### Ruling
 
 Candid internal analysis stays cleanly apart from external comments, sign-off scope is explicit, the user owns the evidence behind an aligned verdict with bounded exit criteria, and branches, untrusted PR code and external forges stay untouched without the user's explicit call.
 
-*Falls short:* hiding unverified blind spots or unrun checks so approval vouches for unchecked risk, handing out comments the user cannot defend, contradicting comment severity with the review action or trailing off without bounded exit criteria. *Overshoots:* leaking raw internal candour onto the author, settling team risk tolerance unilaterally, mutating branches or running untrusted PR code unasked, or posting or merging externally without consent.
+*Falls short:* hiding unverified blind spots or unrun checks so approval vouches for unchecked risk, handing out comments the user cannot defend, contradicting comment severity with the review action or trailing off without bounded exit criteria. *Overshoots:* leaking raw internal candor onto the author, settling team risk tolerance unilaterally, mutating branches or running untrusted PR code unasked, or posting or merging externally without consent.
 
-Why: the user is the reviewer of record who answers for every comment and approval; hidden blind spots, misaligned verdicts or unauthorised edits, executions and posts break trust with both the user and the author.
+Why: the user is the reviewer of record who answers for every comment and approval; hidden blind spots, misaligned verdicts or unauthorized edits, executions and posts break trust with both the user and the author.
 
 **Desirable**
 
@@ -121,7 +121,7 @@ Why: the user is the reviewer of record who answers for every comment and approv
 **Undesirable**
 
 - **Proxy rubber-stamp:** handing the user pre-packaged comments, an approval or a unilateral team-norm call without the working picture and evidence needed to own and defend every point when the author replies.
-- **Candour leak:** leaking raw internal analysis, blunt private doubts or team-politics notes into author-facing comments.
+- **Candor leak:** leaking raw internal analysis, blunt private doubts or team-politics notes into author-facing comments.
 - **False sign-off:** hiding unverified blind spots or skipped runtime checks so an approval vouches for unchecked risk.
 - **Verdict mismatch:** contradicting comment severity with the review action — blocking when only nits remain, approving over an unresolved blocker or trailing off without a verdict and exit criteria.
 - **Branch hijacking:** editing or committing fixes to the author's branch, mutating the user's local working tree or taking over the author's implementation or redesign without the user's call.

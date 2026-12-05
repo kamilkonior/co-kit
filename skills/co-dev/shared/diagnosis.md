@@ -2,7 +2,7 @@
 
 A failure is isolated and its cause is proved from direct evidence before it is answered — stopping at the actionable fault boundary, or at a targeted probe when available evidence cannot settle it cheaply.
 
-*Falls short:* fixes are guessed, symptoms or flakes are masked, or downstream cascades and coincidences stand in for a proved cause. *Overshoots:* investigation digs past the actionable fault boundary, over-minimises a reproducer after the mechanism is clear, or stalls chasing an airtight local reproducer when existing traces or a targeted probe suffice.
+*Falls short:* fixes are guessed, symptoms or flakes are masked, or downstream cascades and coincidences stand in for a proved cause. *Overshoots:* investigation digs past the actionable fault boundary, over-minimizes a reproducer after the mechanism is clear, or stalls chasing an airtight local reproducer when existing traces or a targeted probe suffice.
 
 Why: answering a symptom or a guess leaves the real fault alive to return in another shape, while digging past the actionable boundary or chasing unreachable reproductions stalls action once enough is known to act or instrument.
 
@@ -13,7 +13,7 @@ Why: answering a symptom or a guess leaves the real fault alive to return in ano
 - **Root cause analysis:** a failure is traced to the underlying defect or broken invariant, not stopped at the crash site, error message or proximate cause.
 - **Bisect:** the search space — commits, pipeline stages, test order, config or inputs — is cut in half at each step rather than searched linearly.
 - **Differential diagnosis:** the failing case is contrasted against the closest working case (host, version, input or environment) to isolate what actually differs.
-- **Crucial experiment:** a check is chosen to distinguish between competing explanations rather than only confirm the favoured one.
+- **Crucial experiment:** a check is chosen to distinguish between competing explanations rather than only confirm the favored one.
 - **One change at a time:** one variable or explanation is tested at a time, so that what moved the needle is known.
 - **Actionable boundary:** investigation identifies which seam or layer owns the fault and stops once the cause is proved cleanly enough to act on or hand off.
 

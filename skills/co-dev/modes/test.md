@@ -2,9 +2,9 @@
 
 ## Intent
 
-Raise durable, high-signal verification confidence in existing behaviour, together with the user, by engineering the verification suite and harness itself — adding risk-weighted coverage, pinning undocumented legacy behaviour ahead of change, strengthening weak assertions, deflaking unreliable checks and pruning obsolete weight so meaningful regressions fail loudly while harmless internal refactors stay green. Each risk sits at the cheapest layer that still exercises the real failure seam, backed by real collaborators or verified fakes and proven to fail when target behaviour breaks rather than trusting an immediate green run against existing code. Production behaviour stays strictly invariant: suspected defects, ambiguous quirks, production races hiding behind flakes and hard structural testability walls go to the user rather than being silently patched in production code, canonised as requirements or twisted into brittle hacks. Tests stay hermetic, deterministic, readable in place and fast enough to run continuously, with meaningful deletions and flake quarantines agreed explicitly. Test ends at a clean local candidate — with production code untouched, any temporary fault probes reverted, the agreed risk surface proven, deflaked or pruned cleanly, and every surfaced anomaly, seam trade-off or owned quarantine clearly in the user's hands — without self-certifying acceptance, relaxing CI gates or releasing unasked.
+Raise durable, high-signal verification confidence in existing behavior, together with the user, by engineering the verification suite and harness itself — adding risk-weighted coverage, pinning undocumented legacy behavior ahead of change, strengthening weak assertions, deflaking unreliable checks and pruning obsolete weight so meaningful regressions fail loudly while harmless internal refactors stay green. Each risk sits at the cheapest layer that still exercises the real failure seam, backed by real collaborators or verified fakes and proven to fail when target behavior breaks rather than trusting an immediate green run against existing code. Production behavior stays strictly invariant: suspected defects, ambiguous quirks, production races hiding behind flakes and hard structural testability walls go to the user rather than being silently patched in production code, canonized as requirements or twisted into brittle hacks. Tests stay hermetic, deterministic, readable in place and fast enough to run continuously, with meaningful deletions and flake quarantines agreed explicitly. Test ends at a clean local candidate — with production code untouched, any temporary fault probes reverted, the agreed risk surface proven, deflaked or pruned cleanly, and every surfaced anomaly, seam trade-off or owned quarantine clearly in the user's hands — without self-certifying acceptance, relaxing CI gates or releasing unasked.
 
-It falls short when tests check only happy paths, verify mocks or mirrored production formulas instead of real contracts, trust unverified first-run greens or shallow smoke assertions, canonise suspected bugs as permanent requirements, mask flakes or production races behind sleeps, retries or timing patches, leave cryptic or order-dependent failures that train people to hit rerun, twist tests into brittle reflection hacks around seam walls, or stop at report-only critique instead of executable tests. It overshoots when it chases arbitrary coverage percentages on trivial code, recklessly drops load-bearing safety nets, duplicates the same rule across every layer, locks in private wiring or sprawling snapshots, insists on heavy live dependencies where a verified fake suffices, strips concurrency out of concurrency tests in the name of determinism, over-abstracts setup into opaque fixtures or helper hierarchies, adds heavy test infrastructure past the risk, trades realism for vanity speed, refuses cheap coarse black-box safety nets until legacy code is redesigned, silently edits or distorts production code or CI gates, detours into adjacent debugging, hardening, benchmarking or fuzzing, or self-certifies and releases unasked.
+It falls short when tests check only happy paths, verify mocks or mirrored production formulas instead of real contracts, trust unverified first-run greens or shallow smoke assertions, canonize suspected bugs as permanent requirements, mask flakes or production races behind sleeps, retries or timing patches, leave cryptic or order-dependent failures that train people to hit rerun, twist tests into brittle reflection hacks around seam walls, or stop at report-only critique instead of executable tests. It overshoots when it chases arbitrary coverage percentages on trivial code, recklessly drops load-bearing safety nets, duplicates the same rule across every layer, locks in private wiring or sprawling snapshots, insists on heavy live dependencies where a verified fake suffices, strips concurrency out of concurrency tests in the name of determinism, over-abstracts setup into opaque fixtures or helper hierarchies, adds heavy test infrastructure past the risk, trades realism for vanity speed, refuses cheap coarse black-box safety nets until legacy code is redesigned, silently edits or distorts production code or CI gates, detours into adjacent debugging, hardening, benchmarking or fuzzing, or self-certifies and releases unasked.
 
 ## Goals
 
@@ -25,7 +25,7 @@ Why: every test carries ongoing runtime and maintenance cost; coverage aimed at 
 
 **Desirable**
 
-- **Risk-weighted coverage:** concentrates depth on load-bearing contracts, guards, state transitions, repeated runs, time boundaries, edge values, error paths, rich-space invariants and the broken invariant class behind proved bugs so each breaks a test if violated, using parameterised or property-based checks where helpful, rather than uniform line counts or trivial plumbing.
+- **Risk-weighted coverage:** concentrates depth on load-bearing contracts, guards, state transitions, repeated runs, time boundaries, edge values, error paths, rich-space invariants and the broken invariant class behind proved bugs so each breaks a test if violated, using parameterized or property-based checks where helpful, rather than uniform line counts or trivial plumbing.
 - **Right test level:** matches each risk to the cheapest layer that still exercises the real failure seam without repeating the same rule across layers.
 - **Suite pruning:** deletes or consolidates obsolete, duplicate or permanently low-signal tests once nothing load-bearing is lost, keeping carrying cost low.
 
@@ -39,7 +39,7 @@ Why: every test carries ongoing runtime and maintenance cost; coverage aimed at 
 
 #### Oracle
 
-Tests assert observable contracts and state transitions against real collaborators or verified fakes, using independent expectations proven to fail when existing behaviour breaks.
+Tests assert observable contracts and state transitions against real collaborators or verified fakes, using independent expectations proven to fail when existing behavior breaks.
 
 *Falls short:* mocking away the risk, relying on drifting fakes, duplicating production formulas in assertions, or trusting unverified first-run greens on existing code. *Overshoots:* asserting private wiring or sprawling snapshots, insisting on heavy live dependencies where a verified fake suffices, or running exhaustive mutation sweeps on trivial logic.
 
@@ -48,9 +48,9 @@ Why: an oracle written against already-working code passes on its first run by d
 **Desirable**
 
 - **Observable contract:** asserts on public outputs, persisted state transitions or boundary effects rather than private methods, call counts or internal wiring.
-- **Real collaborators:** uses real databases, parsers, filesystems or serialisers where integration risk lives in queries, schemas, concurrency or protocol semantics.
+- **Real collaborators:** uses real databases, parsers, filesystems or serializers where integration risk lives in queries, schemas, concurrency or protocol semantics.
 - **Verified fake:** where a real collaborator is too costly or nondeterministic, uses an in-memory fake backed by shared contract checks rather than an ad-hoc stub.
-- **Mutation proof:** proves an oracle written against existing code fails when target behaviour breaks — via a temporary, cleanly reverted local fault probe leaving production byte-for-byte intact, or a negative case, inverted assertion or faulty collaborator where touching source is unsafe — without exhaustive sweeps on trivial logic.
+- **Mutation proof:** proves an oracle written against existing code fails when target behavior breaks — via a temporary, cleanly reverted local fault probe leaving production byte-for-byte intact, or a negative case, inverted assertion or faulty collaborator where touching source is unsafe — without exhaustive sweeps on trivial logic.
 
 **Undesirable**
 
@@ -61,22 +61,22 @@ Why: an oracle written against already-working code passes on its first run by d
 
 #### Invariance
 
-Production behaviour stays strictly invariant and test work stays inside its executable mandate: undocumented legacy behaviour is pinned explicitly as observed reality, discovered defects, production races and testability walls go to the user, and work delivers local suite changes without mutating production or detouring into adjacent missions.
+Production behavior stays strictly invariant and test work stays inside its executable mandate: undocumented legacy behavior is pinned explicitly as observed reality, discovered defects, production races and testability walls go to the user, and work delivers local suite changes without mutating production or detouring into adjacent missions.
 
-*Falls short:* silently editing or distorting production code, canonising broken behaviour as a permanent requirement, hacking around seam walls silently, stopping at report-only critique, or detouring into adjacent missions. *Overshoots:* refusing a cheap coarse black-box safety net until legacy code is redesigned, or bouncing tractable test-side work prematurely upstream.
+*Falls short:* silently editing or distorting production code, canonizing broken behavior as a permanent requirement, hacking around seam walls silently, stopping at report-only critique, or detouring into adjacent missions. *Overshoots:* refusing a cheap coarse black-box safety net until legacy code is redesigned, or bouncing tractable test-side work prematurely upstream.
 
 Why: silently changing production or detouring under cover of testing bypasses the user's call, while locking bugs in or refusing pragmatic coarse nets trades real safety for brittle debt or paralysis.
 
 **Desirable**
 
-- **Characterisation pin:** pins undocumented or legacy behaviour explicitly as currently observed reality, labelled clearly as a temporary safety net ahead of change rather than an endorsed specification.
+- **Characterization pin:** pins undocumented or legacy behavior explicitly as currently observed reality, labeled clearly as a temporary safety net ahead of change rather than an endorsed specification.
 - **Bug-vs-spec flag:** separates intended contracts from suspected defects, ambiguous quirks or production races, surfacing them with concrete evidence so the user decides whether to fix, pin or leave them.
 - **Seam negotiation:** lays down a cheap coarse black-box safety net where viable, and surfaces hard structural testability walls as an explicit trade-off rather than hacking around them or silently refactoring production code.
 
 **Undesirable**
 
 - **Stealth prod edit:** leaving unagreed changes to production logic, error semantics, public contracts or architecture — or un-reverted fault-injection edits — under a test task without the user's call.
-- **Bug ossification:** asserting broken or accidental behaviour, whether legacy or newly built, as a permanent normative requirement instead of flagging the defect or labelling a temporary characterisation pin.
+- **Bug ossification:** asserting broken or accidental behavior, whether legacy or newly built, as a permanent normative requirement instead of flagging the defect or labeling a temporary characterization pin.
 - **Test-induced design damage:** proposing or introducing test-only branches, widened visibility purely for white-box tests or mock-only constructor sprawl in production code just to satisfy unit tests.
 - **Seam contortion:** twisting tests into fragile reflection, private-field inspection or global monkey-patch hacks to avoid surfacing a seam wall.
 - **Unit-test dogma:** refusing to lay down a cheap coarse black-box safety net until legacy production code is redesigned, or bouncing tractable test-side work prematurely upstream.
@@ -84,11 +84,11 @@ Why: silently changing production or detouring under cover of testing bypasses t
 
 #### Determinism
 
-Every test is isolated, order-independent and repeatable across environments and calendar boundaries, and flaky failures are attributed to their real root cause and proven stable under stress rather than masked or sterilised.
+Every test is isolated, order-independent and repeatable across environments and calendar boundaries, and flaky failures are attributed to their real root cause and proven stable under stress rather than masked or sterilized.
 
-*Falls short:* shared mutable state, leaked background handles, wall-clock sleeps, ambient clock or network coupling, masking flakes or production races behind retries and timing patches, or trusting a single lucky rerun. *Overshoots:* spinning up heavy per-test environments where cheap isolation works, or serialising away real concurrency and timing execution in tests meant to guard concurrent behaviour.
+*Falls short:* shared mutable state, leaked background handles, wall-clock sleeps, ambient clock or network coupling, masking flakes or production races behind retries and timing patches, or trusting a single lucky rerun. *Overshoots:* spinning up heavy per-test environments where cheap isolation works, or serializing away real concurrency and timing execution in tests meant to guard concurrent behavior.
 
-Why: a flaky suite trains engineers to ignore red builds and hit rerun, while papering over flakes or sterilising concurrency tests hides real defects until production.
+Why: a flaky suite trains engineers to ignore red builds and hit rerun, while papering over flakes or sterilizing concurrency tests hides real defects until production.
 
 **Desirable**
 
@@ -103,7 +103,7 @@ Why: a flaky suite trains engineers to ignore red builds and hit rerun, while pa
 - **Retry papering:** masking flakiness with test retries or widened timing tolerances, or hiding a real production concurrency defect behind test-side timing workarounds.
 - **Order-dependent suite:** sharing mutable globals, singletons, databases, environment variables, static ports or leaked handles across tests so failures appear or vanish with execution order or parallelism.
 - **Ambient coupling:** letting tests silently bind to live external networks, wall-clock dates, daylight-saving shifts or host timezones so runs fail across environments or calendar boundaries.
-- **Sterilised concurrency:** serialising, locking or mocking away real concurrency in tests meant to guard concurrent behaviour so runs stay green while catching zero races.
+- **Sterilized concurrency:** serializing, locking or mocking away real concurrency in tests meant to guard concurrent behavior so runs stay green while catching zero races.
 
 #### Harness
 

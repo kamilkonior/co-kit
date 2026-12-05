@@ -17,10 +17,10 @@ npx skills add kamilkonior/co-kit
 | Skill | What it does |
 |---|---|
 | `co-design` | Designs something with you: an architecture, a feature, a process, a strategy, a document. Both of you bring ideas, you decide what is yours to decide, and the result is a written design that can be built from without the agent. |
-| `co-dev` | Develops software with you, one mode at a time. Six pipeline modes carry a change from first look to live, and seventeen side-kicks cover the work around it. Each mode sets what you are optimising for, and the agent changes mode only with your agreement. |
+| `co-dev` | Develops software with you, one mode at a time. Six pipeline modes carry a change from first look to live, and seventeen side-kicks cover the work around it. Each mode sets what you are optimizing for, and the agent changes mode only with your agreement. |
 | `grill-me` | Interviews you about a design, one question at a time, until it's settled. You decide; the agent looks things up, recommends and keeps the order. |
 | `decision-tree` | A CLI memory for decisions: questions, options, selections and follow-ups in an append-only log. It answers what to decide next and what's already settled. |
-| `decision-tree-v2` | The next version of `decision-tree`: it adds statements, a reason on every judgement, several operations in one call, and a write result that says what each change displaced or brought back. Its log format is not compatible with `decision-tree`'s. |
+| `decision-tree-v2` | The next version of `decision-tree`: it adds statements, a reason on every judgment, several operations in one call, and a write result that says what each change displaced or brought back. Its log format is not compatible with `decision-tree`'s. |
 
 `grill-me` runs on `decision-tree`, so install those two together; that pair requires Node 20+. `decision-tree-v2` works on its own and also requires Node 20+. `co-design` and `co-dev` each work on their own.
 
@@ -38,11 +38,11 @@ The agent carries the work as far as it can on its own, and comes to you for wha
 
 ### Develop software
 
-Say what you need and the agent picks the mode, or name the mode and/or artefact yourself:
+Say what you need and the agent picks the mode, or name the mode and/or artifact yourself:
 
 - `/co-dev <mode> <what you need>`
-- `/co-dev <mode> <artefact> <what you need>` (e.g. `/co-dev document pr`)
-- `/co-dev <artefact> <what you need>` (e.g. `/co-dev message` — full list in [artefacts/router.md](skills/co-dev/artefacts/router.md))
+- `/co-dev <mode> <artifact> <what you need>` (e.g. `/co-dev document pr`)
+- `/co-dev <artifact> <what you need>` (e.g. `/co-dev message` — full list in [artifacts/router.md](skills/co-dev/artifacts/router.md))
 
 New to the codebase, returning after time away, or touching an unfamiliar part? Start with `/co-dev onboard` to get your bearings first.
 
@@ -67,7 +67,7 @@ To let the agent move through the six on its own, while decisions and go-aheads 
 | `onboard` | you are new or returning to a repo, service or subsystem and need operational footing and wayfinding | `/co-dev onboard onto the billing service` |
 | `spike` | a risky unknown needs a quick, throwaway experiment | `/co-dev spike whether NATS JetStream handles our replay volume and auth` |
 | **Change what exists** | | |
-| `refactor` | the structure needs cleaning and behaviour must not change | `/co-dev refactor split event storage from transport` |
+| `refactor` | the structure needs cleaning and behavior must not change | `/co-dev refactor split event storage from transport` |
 | `optimize` | something is too slow or costly and you want a measured gain | `/co-dev optimize event replay latency under 100ms p99` |
 | `migrate` | live data, schemas or APIs must cross a breaking change | `/co-dev migrate billing IDs from int32 to UUIDv7 with zero downtime` |
 | `harden` | it must survive faults, abuse and load spikes | `/co-dev harden the payment webhook consumer before launch` |
@@ -83,7 +83,7 @@ To let the agent move through the six on its own, while decisions and go-aheads 
 | `triage` | a live outage, security incident or alert storm needs containing now | `/co-dev triage checkout 500s paging after release` |
 | `recover` | live state went wrong (corrupted records, escaped effects or dropped work) and needs putting right | `/co-dev recover the 1,400 duplicated invoices created during yesterday's retry bug` |
 | **Capture what was learned** | | |
-| `document` | docs or scoped artefacts (PRDs, ADRs, runbooks) need writing, updating or pruning for a future reader | `/co-dev document the event replay runbook and recovery steps` |
+| `document` | docs or scoped artifacts (PRDs, ADRs, runbooks) need writing, updating or pruning for a future reader | `/co-dev document the event replay runbook and recovery steps` |
 | `retro` | your working system (checks, rules, tools or skills) should improve after friction, an incident or a win | `/co-dev retro why that migration check was missed` |
 
 ### Pressure-test a plan

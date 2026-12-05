@@ -9,21 +9,21 @@ Why: reviewers can only catch flawed premises and weigh real risk when options, 
 **Desirable**
 
 - **BLUF:** opens with lifecycle status and a cold-reader summary putting problem, stakes, recommended direction, key trade-offs, one-way doors and the exact decision ask upfront before supporting detail.
-- **Grounded problem:** establishes concrete pain, why now, explicit non-goals and verified present reality visibly apart from proposed behaviour.
+- **Grounded problem:** establishes concrete pain, why now, explicit non-goals and verified present reality visibly apart from proposed behavior.
 - **Symmetric alternatives:** weighs materially distinct options — including doing nothing or the cheapest viable change — against explicit criteria on equal footing, with honest downsides and a defended recommendation where due.
 - **Seam contracts:** pins cross-boundary interfaces, state ownership, invariants, trust boundaries and hard-to-reverse commitments while leaving private internals and execution sequencing open, marking sketches clearly illustrative.
 - **Day-2 and transition:** surfaces realistic failure modes, security, rough scale or cost bounds, operational ownership and architectural transition or retreat posture proportional to blast radius, gating load-bearing empirical unknowns on a cheap trial or measurement before committing.
 - **Decision ownership:** names explicitly who decides, which affected downstream or operational owners must sign off, and what closes review and unlocks next, scaled to blast radius.
 - **Owned open questions:** keeps unresolved forks visibly apart from settled premises and author recommendations, each carrying an owner, real options and whether it blocks approval.
-- **Review-round deltas:** summarises substantive shifts between review rounds so returning reviewers judge what changed and re-confirm affected sign-offs.
+- **Review-round deltas:** summarizes substantive shifts between review rounds so returning reviewers judge what changed and re-confirm affected sign-offs.
 - **Terminal freeze:** records substantive dissent alongside the verdict and freezes the proposal once decided, handing lasting truth to living docs, decision records or work items rather than maintaining a live spec.
 
 **Undesirable**
 
 - **Disguised fait accompli:** dresses an already-decided or already-built choice as an open request for comments after critique is futile, where a decision record belongs instead.
-- **Solution in search of a problem:** leads with a favoured architecture, tool or rewrite before establishing concrete pain, baseline cost of doing nothing and why now.
-- **Strawman alternatives:** pads options with caricatures, broken decoys or parameter tweaks so only the favourite looks viable, or omits the status-quo baseline.
-- **Sales pitch:** emphasises upside while concealing complexity, maintenance tax, migration pain, risks or counter-evidence that could sway reviewers.
+- **Solution in search of a problem:** leads with a favored architecture, tool or rewrite before establishing concrete pain, baseline cost of doing nothing and why now.
+- **Strawman alternatives:** pads options with caricatures, broken decoys or parameter tweaks so only the favorite looks viable, or omits the status-quo baseline.
+- **Sales pitch:** emphasizes upside while concealing complexity, maintenance tax, migration pain, risks or counter-evidence that could sway reviewers.
 - **Fence-sitting:** hands reviewers an unranked pros-and-cons list with no criteria or stance when a defended recommendation is due.
 - **Slideware:** stays at box-and-arrow altitude where boundaries, failure modes, security, operational ownership, cost or live transition look tidy only because nothing concrete touched them.
 - **Hidden one-way door:** buries an irreversible schema, wire contract, dependency or ownership commitment inside ordinary prose alongside cheap-to-reverse choices.

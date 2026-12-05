@@ -2,7 +2,7 @@
 
 An executable operational runbook lets a cold responder under 3 AM pressure — or an operator running a recurring high-stakes task — match the exact trigger, confirm access, target and blast radius, run load-safe read-only checks before mutating, execute copy-pasteable levers with abort, rollback, escalation and override-unwind paths, and confirm live recovery — scaled to blast radius, without architecture essays above action or silent codification of fixable toil.
 
-*Falls short:* vague triggers or missing non-matches, essays above first actions, blind mutations without target, collision or read-only checks, hand-wavy or hazardous commands, unmarked cliffs, happy-path steps without abort, rollback, escalation or unwind, exit-code recovery, zombie procedures or ritualised toil. *Overshoots:* mega-runbook labyrinths, open-ended debugging guides, brittle click-paths or inline script monoliths, runbook theater, speculative runbooks or automation perfectionism that leaves on-call blind.
+*Falls short:* vague triggers or missing non-matches, essays above first actions, blind mutations without target, collision or read-only checks, hand-wavy or hazardous commands, unmarked cliffs, happy-path steps without abort, rollback, escalation or unwind, exit-code recovery, zombie procedures or ritualized toil. *Overshoots:* mega-runbook labyrinths, open-ended debugging guides, brittle click-paths or inline script monoliths, runbook theater, speculative runbooks or automation perfectionism that leaves on-call blind.
 
 Why: at 3 AM every missing guard, ambiguous placeholder or unmarked cliff turns a containable fault into a worse outage, while architecture essays, sprawling labyrinths, runbook theater and automation perfectionism waste critical minutes or leave on-call blind.
 
@@ -27,7 +27,7 @@ Why: at 3 AM every missing guard, ambiguous placeholder or unmarked cliff turns 
 - **Happy-path runbook:** assumes every lever succeeds, omitting wait windows, abort triggers, rollback or forward-fix paths, override unwind or concrete escalation targets and handoff context.
 - **Exit-code victory:** ends recovery at a zero exit code or silenced alert instead of primary live signals across drain lag, reconciler cycles and collateral flows.
 - **Zombie runbook:** leaves stale, orphaned or diverging runbooks live after the service, flag, tool or alert changed or retired, or lets active alerts point to broken procedures.
-- **Ritualised toil:** enshrines recurring manual surgery or a fixable operational footgun as permanent liturgy without flagging the underlying elimination or automation work.
+- **Ritualized toil:** enshrines recurring manual surgery or a fixable operational footgun as permanent liturgy without flagging the underlying elimination or automation work.
 - **Runbook labyrinth:** crams unrelated failure modes, speculative decision-tree branches or open-ended debugging tutorials into one sprawling document instead of tight trigger scope and a clean escalate exit.
 - **Script and click-path rot:** embeds volatile UI click-paths, ephemeral host identifiers or sprawling inline shell monoliths inside prose instead of durable commands or versioned scripts.
 - **Runbook theater:** pads procedures with empty compliance tables, heavy metadata headers, generic onboarding boilerplate, heavyweight ceremony on routine steps or alarm banners that drown out real one-way cliffs.

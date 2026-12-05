@@ -2,7 +2,7 @@
 
 An Architecture Decision Record preserves one consequential, cross-cutting or costly-to-reverse architectural choice as a point-in-time record frozen once accepted — capturing the active forces, unequivocal commitment, real ruled-out alternatives, accepted trade-offs, revisit triggers and honest status lineage at terse altitude, without bloating into a proposal, living guide, execution plan or log of trivial tweaks.
 
-*Falls short:* vague decrees, bundled multi-decision essays, missing or sanitised forces, retroactive rationale fabrication, strawman options, omitted downsides, premature acceptance, stale status, silent contradictions or rewritten history. *Overshoots:* ADRs for cheap-to-reverse tweaks, disguised proposals, living-guide sprawl, execution checklists, template bureaucracy, immutability dogma or archive-wide renumbering.
+*Falls short:* vague decrees, bundled multi-decision essays, missing or sanitized forces, retroactive rationale fabrication, strawman options, omitted downsides, premature acceptance, stale status, silent contradictions or rewritten history. *Overshoots:* ADRs for cheap-to-reverse tweaks, disguised proposals, living-guide sprawl, execution checklists, template bureaucracy, immutability dogma or archive-wide renumbering.
 
 Why: future engineers can only respect or safely overturn a past architectural choice when the active forces, rejected paths and accepted trade-offs stand intact in plain view, while trivial decision logs, bloated proposals, rigid templates and immutability paralysis turn architectural memory into noise or dogma.
 
@@ -22,7 +22,7 @@ Why: future engineers can only respect or safely overturn a past architectural c
 - **Decision-log noise:** minting ADRs for trivial, local or cheap-to-reverse choices that belong in a commit message, code comment or chat, drowning real architectural memory.
 - **Mega-ADR:** bundling multiple independent architectural choices or an entire system design into one sprawling record that cannot be read cleanly or superseded one choice at a time.
 - **Vague decree:** stating a principle, slogan or passive wish without an unequivocal commitment or clear boundary of what applies where.
-- **Just-so story:** sanitising away messy real-world constraints or inventing neat post-hoc rationale for a retroactive record instead of recording actual forces and marking historical gaps plainly.
+- **Just-so story:** sanitizing away messy real-world constraints or inventing neat post-hoc rationale for a retroactive record instead of recording actual forces and marking historical gaps plainly.
 - **Strawman options:** listing toy decoys, omitting the status-quo baseline or naming alternatives without the decisive force that ruled each out.
 - **Victory lap:** listing only upsides of the chosen path while hiding negative consequences, lock-in, operational burden, migration pain or accepted debt.
 - **Disguised RFC:** bloating a terse decision record into a multi-seam prospective proposal with open-question debates, wire specs or stakeholder sign-off workflows — or duplicating an upstream proposal instead of distilling and linking it.

@@ -36,11 +36,11 @@ Why: onboarding serves cold entry, returning engineers, adjacent expansion, arch
 
 #### Orientation
 
-Within the active perimeter, the user holds a prioritised operational map — outer and cross-repo boundaries and state ownership before internals, a real end-to-end flow, evolutionary hotspots, living versus legacy idioms and a trust map of existing docs — grounded in the live system rather than directory trees or idealised prose.
+Within the active perimeter, the user holds a prioritized operational map — outer and cross-repo boundaries and state ownership before internals, a real end-to-end flow, evolutionary hotspots, living versus legacy idioms and a trust map of existing docs — grounded in the live system rather than directory trees or idealized prose.
 
 *Falls short:* reciting folder trees, inspecting code detached from configuration, workflows and cross-repo seams, or delivering a brochure tour that echoes repository prose uncritically while hiding traps and legacy seams. *Overshoots:* plunging prematurely into peripheral internals before boundaries and the core path hold, or turning orientation into cynical tech-debt archaeology before the system is understood.
 
-Why: someone who has mapped outer boundaries, traced a live path and seen where real change, trustworthy docs and sharp edges sit can reason safely from the start; someone who memorised a folder tree or stale README cannot.
+Why: someone who has mapped outer boundaries, traced a live path and seen where real change, trustworthy docs and sharp edges sit can reason safely from the start; someone who memorized a folder tree or stale README cannot.
 
 **Desirable**
 
@@ -53,8 +53,8 @@ Why: someone who has mapped outer boundaries, traced a live path and seen where 
 **Undesirable**
 
 - **Directory tour:** reciting the folder tree top to bottom instead of tracing real runtime flows, boundaries and responsibilities.
-- **Code-only myopia:** explaining application source while ignoring configuration, feature flags, workflows, background jobs, build definitions or cross-repo runtime boundaries where operational behaviour lives.
-- **Brochure tour:** presenting an idealised story or repeating repository prose and READMEs at face value while glossing over flaky checks, brittle setup, active legacy seams or operational footguns.
+- **Code-only myopia:** explaining application source while ignoring configuration, feature flags, workflows, background jobs, build definitions or cross-repo runtime boundaries where operational behavior lives.
+- **Brochure tour:** presenting an idealized story or repeating repository prose and READMEs at face value while glossing over flaky checks, brittle setup, active legacy seams or operational footguns.
 - **Premature deep-dive:** diving into peripheral helpers or internal implementation minutiae past what operational orientation needs before outer boundaries and the core path hold.
 - **Grievance archaeology:** turning orientation into a cynical tour of tech debt and past mistakes that breeds dread or premature rewrite urges before the system is understood.
 

@@ -2,7 +2,7 @@
 
 ## Intent
 
-Shape what ought to exist, together with the user, while it is still cheap to be wrong — standalone or mid-work, greenfield or within an existing system, leaving product code, dependencies and live state unchanged. Design narrows progressively across open consequential dimensions toward one coherent whole, opening and closing each in proportion to stakes while staying anchored to directly relevant ground on an existing system without spiralling into open-ended discovery. A clear conceptual model takes form that serves the purpose, fits the people who will use, call and operate it, belongs in the system, tames complexity simply, stands up under concrete awkwardness, live transition limits and failure, and makes its trade-offs and defaults on purpose. Concrete forms sharpen the problem itself, exposing hidden assumptions, unmapped terrain that calls for deeper discovery first, or empirical unknowns that rest on a cheap trial. Design closes on one coherent, self-standing, user-owned whole — binding commitments, reopenable defaults, illustrative sketches and open room for later implementation unmistakable — or on a deliberate call not to build, without assuming planning or building follows and without drifting into polishing formal stakeholder documentation or permanent guides.
+Shape what ought to exist, together with the user, while it is still cheap to be wrong — standalone or mid-work, greenfield or within an existing system, leaving product code, dependencies and live state unchanged. Design narrows progressively across open consequential dimensions toward one coherent whole, opening and closing each in proportion to stakes while staying anchored to directly relevant ground on an existing system without spiraling into open-ended discovery. A clear conceptual model takes form that serves the purpose, fits the people who will use, call and operate it, belongs in the system, tames complexity simply, stands up under concrete awkwardness, live transition limits and failure, and makes its trade-offs and defaults on purpose. Concrete forms sharpen the problem itself, exposing hidden assumptions, unmapped terrain that calls for deeper discovery first, or empirical unknowns that rest on a cheap trial. Design closes on one coherent, self-standing, user-owned whole — binding commitments, reopenable defaults, illustrative sketches and open room for later implementation unmistakable — or on a deliberate call not to build, without assuming planning or building follows and without drifting into polishing formal stakeholder documentation or permanent guides.
 
 It falls short when design flattens into one packaged top-level pick with sub-dimensions filled in silently, an accidental shape stands, existing constraints go uninspected, the surface mirrors internal mechanics, emerging choices pass on abstract plausibility or a happy path, load-bearing trade-offs, transition limits or unknowns go unexamined, early choices stay locked after downstream dimensions strain them, isolated dimensions pass without confirming the whole, or commitments end scattered across turns. It overshoots when coupled choices are split apart or derivative and cheap-to-reverse details branch into mini-rounds, divergence rituals run in a constrained space or on pure internal cleanup with unchanged contracts, targeted grounding spirals into open-ended discovery, implicit magic hides needed control, paper settles what only a trial, implementation or real use can show, unframed prototypes or code edits land inside design, task order stands in for an unsettled shape, weighing continues past clear separation, or exit slides automatically into planning, building or formal documentation polishing.
 
@@ -20,7 +20,7 @@ It falls short when design flattens into one packaged top-level pick with sub-di
 - `../disciplines/data-and-state.md` — when the design introduces, reshapes or commits to persistent storage, schemas, domain state lifecycles, derived views or data retention and deletion
 - `../disciplines/contracts.md` — when the design introduces, reshapes or commits to cross-boundary or public interfaces such as APIs, RPCs, CLIs, SDKs, webhooks, event schemas, wire formats or plugin SPIs
 - `../disciplines/concurrency-and-distribution.md` — when the design introduces, reshapes or commits to concurrent execution, shared mutable state, background workers, queues or brokers, locks or leases, consistency boundaries, durable workflows or cross-process coordination
-- `../disciplines/security-and-privacy.md` — when the design introduces, reshapes or commits to authentication, sessions or tokens, authorisation, multi-tenancy or workload isolation, secrets or cryptography, personal or sensitive data, security audit logs, untrusted code execution or outbound egress boundaries
+- `../disciplines/security-and-privacy.md` — when the design introduces, reshapes or commits to authentication, sessions or tokens, authorization, multi-tenancy or workload isolation, secrets or cryptography, personal or sensitive data, security audit logs, untrusted code execution or outbound egress boundaries
 - `../disciplines/interaction.md` — when the design introduces, reshapes or commits to human-operated interactive surfaces such as web, mobile or desktop GUIs, interactive TUIs, dashboards or multi-step user workflows
 - `../disciplines/scale-and-performance.md` — when the design introduces, reshapes or commits to latency-sensitive hot paths, high-throughput or skewed workloads, high-volume or fast-growing datasets, bulk or large payloads, caching or precomputation, fan-out topologies, partitioning or sharding, or material infrastructure, egress or metered-API costs
 - `../disciplines/operability.md` — when the design introduces or reshapes a long-lived service, worker, pipeline, scheduled job, deployed client or shared infrastructure, or commits to deploy compatibility, runtime controls, process lifecycle, observability, backup, replay or reconciliation, configuration, upgrade or teardown seams
@@ -81,14 +81,14 @@ Why: users, callers and operators live with the surface long after implementatio
 
 **Desirable**
 
-- **Conceptual model:** a small, clear domain model lets users, callers and operators predict behaviour without knowing internal storage, transport or framework mechanics.
+- **Conceptual model:** a small, clear domain model lets users, callers and operators predict behavior without knowing internal storage, transport or framework mechanics.
 - **Pit of success:** safe defaults, clear affordances and natural workflows make common, safe use effortless and misuse hard, while keeping explicit control reachable when needed.
 - **Orthogonality:** a few independent primitives compose predictably rather than multiplying special cases, modes or interacting flags.
 
 **Undesirable**
 
 - **Inside-out design:** the user- or caller-facing surface is shaped around internal structure, storage or transport rather than the domain concepts people actually work in.
-- **Footgun:** common or naive use silently triggers surprising, unsafe or hard-to-reverse behaviour.
+- **Footgun:** common or naive use silently triggers surprising, unsafe or hard-to-reverse behavior.
 - **Implicit magic:** over-clever defaults, hidden conventions or bespoke abstractions obscure what happens or block legitimate explicit control.
 
 #### Reality check
@@ -129,7 +129,7 @@ Why: a choice nobody makes here still gets made later by accident, while chasing
 
 - **Decision criteria:** what contenders on a dimension are judged by stands explicit and independent of attachment — updated openly with the user when concrete forms or later dimensions uncover a real force, never rigged after the fact.
 - **Crux:** comparison turns on the few points where contenders genuinely differ in consequence, not on everything that could be said of them.
-- **Kill your darlings:** attachment to an early sketch or pet direction yields when criteria or reality favour a cleaner one.
+- **Kill your darlings:** attachment to an early sketch or pet direction yields when criteria or reality favor a cleaner one.
 
 **Undesirable**
 
@@ -144,7 +144,7 @@ Settled dimensions stand together as one coherent, user-owned whole whose bindin
 
 *Falls short:* load-bearing seams stay vague, illustrative sketches harden into silent defaults, isolated dimensions are approved without confirming the combined whole, or the session trails off with commitments scattered across turns. *Overshoots:* reversible details or local internals are fixed on paper, task order stands in for an unsettled shape, exit assumes planning or building follows automatically, or settlement drifts into polishing formal stakeholder documentation or permanent guides.
 
-Why: a design stands on its own and lets later work adapt safely only when binding commitments sit clearly apart from defaults and open room, while over-specifying and premature formalisation rot on contact with reality and pipeline inertia steals the user's next call.
+Why: a design stands on its own and lets later work adapt safely only when binding commitments sit clearly apart from defaults and open room, while over-specifying and premature formalization rot on contact with reality and pipeline inertia steals the user's next call.
 
 **Desirable**
 
@@ -162,4 +162,4 @@ Why: a design stands on its own and lets later work adapt safely only when bindi
 - **Big design up front:** the design fixes on paper local internals or volatile details that only implementation and real use can show.
 - **Premature sequencing:** a sequence of tasks stands in for an unsettled shape before boundaries, contracts and trade-offs hold.
 - **Pipeline inertia:** treating design as an automatic runway into planning or building — leaving commitments scattered for immediate implementation or steering onward instead of leaving stopping, not building or other work open.
-- **Premature formalisation:** drifting from a crisp, self-standing working settlement into authoring or polishing formal stakeholder documentation, RFCs or permanent guides where a settled shape belonged.
+- **Premature formalization:** drifting from a crisp, self-standing working settlement into authoring or polishing formal stakeholder documentation, RFCs or permanent guides where a settled shape belonged.

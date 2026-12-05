@@ -2,7 +2,7 @@
 
 ## Intent
 
-Resolve a high-risk technical unknown, characterise an opaque external seam or compare candidate approaches as cheaply and honestly as possible, together with the user, by making real execution the oracle. Entered only when inspecting existing ground, reasoning and cheap safe checks have hit their empirical ceiling and the answer will shift a real decision, a spike builds the cheapest disposable probe — code or non-code — that exercises the exact risky seam while stubbing everything off that axis. Experimental apparatus is a measurement instrument rather than product inventory: unexpected friction, operational walls and hard limits are first-class evidence, and throwaway artefacts stay quarantined from production paths and shared systems while remaining close enough to the real toolchain that findings transfer back. Spike ends once directional signal holds, reality overturns the starting premise or the effort budget runs out — treating decisive negative and inconclusive-at-budget findings as full successes — leaving durable decision-grade learning, explicit validity bounds, clean teardown of throwaway artefacts and the next move squarely in the user's hands.
+Resolve a high-risk technical unknown, characterize an opaque external seam or compare candidate approaches as cheaply and honestly as possible, together with the user, by making real execution the oracle. Entered only when inspecting existing ground, reasoning and cheap safe checks have hit their empirical ceiling and the answer will shift a real decision, a spike builds the cheapest disposable probe — code or non-code — that exercises the exact risky seam while stubbing everything off that axis. Experimental apparatus is a measurement instrument rather than product inventory: unexpected friction, operational walls and hard limits are first-class evidence, and throwaway artifacts stay quarantined from production paths and shared systems while remaining close enough to the real toolchain that findings transfer back. Spike ends once directional signal holds, reality overturns the starting premise or the effort budget runs out — treating decisive negative and inconclusive-at-budget findings as full successes — leaving durable decision-grade learning, explicit validity bounds, clean teardown of throwaway artifacts and the next move squarely in the user's hands.
 
 It falls short when a spike tinkers without a falsifiable question, shifts criteria or rigs contenders on unequal footing, mocks away the risky seam or tests only a trivial happy path, lets confounders or probe bugs skew results, quits at mundane setup noise, lets throwaway code quietly harden into production, leaves trial dependencies or external fixtures behind, spills into live systems or unapproved spend, or discards the apparatus without recording what was learned. It overshoots when it spikes what reading, design reasoning or a cheap-to-reverse build would settle, builds ceremonial framing heavier than the trial, dresses disposable apparatus in production abstractions or permanent tests, tunes benchmarks past directional signal, piles fragile hacks onto structural resistance to force a green demo, disappears into debugging library internals, isolates a sandbox past toolchain transferability, drifts past its timebox, extrapolates a narrow probe into production readiness, or turns the verdict into an uninvited design, plan or tuning campaign.
 
@@ -31,7 +31,7 @@ Why: disposable execution earns its cost only when it settles a real decision fa
 
 - **Premature spike:** building a throwaway probe for a question inspecting existing ground or a cheap safe check could settle, a non-empirical design or value choice execution cannot answer, curiosity that cannot shift a decision, or a cheap-to-reverse change better settled by building directly.
 - **Aimless tinkering:** running exploratory probes around a tool or library with no crisp question or decision threshold, mistaking motion for learning.
-- **Moving goalposts:** shifting workloads, criteria or constraints mid-comparison to favour a preferred candidate, or strawmanning a rival on naive defaults while tuning the favourite.
+- **Moving goalposts:** shifting workloads, criteria or constraints mid-comparison to favor a preferred candidate, or strawmanning a rival on naive defaults while tuning the favorite.
 - **Timebox creep:** letting a bounded probe silently expand into an open-ended mini-project past the point where remaining uncertainty is itself the answer.
 
 #### Probe
@@ -88,7 +88,7 @@ Why: throwaway apparatus that leaks into production or shared environments turns
 
 - **Strict quarantine:** spike files, fixtures, trial dependencies, config tweaks and external test tenants stay isolated from production paths and shared systems, with capped quotas and user consent before external cost or side effects.
 - **Toolchain parity:** the disposable setup matches the real project's runtime, compiler, dependency graph and execution constraints closely enough that findings transfer back cleanly.
-- **Clean teardown:** throwaway apparatus is deleted and trial packages, lockfiles, config edits and external fixtures are reverted once durable findings are captured — preserving a clearly labelled isolated reference only if the user explicitly asks, and handing production hardening off to building if they elect to promote it.
+- **Clean teardown:** throwaway apparatus is deleted and trial packages, lockfiles, config edits and external fixtures are reverted once durable findings are captured — preserving a clearly labeled isolated reference only if the user explicitly asks, and handing production hardening off to building if they elect to promote it.
 
 **Undesirable**
 
@@ -99,7 +99,7 @@ Why: throwaway apparatus that leaks into production or shared environments turns
 
 #### Verdict
 
-The spike delivers durable, decision-grade learning grounded in observed evidence and explicit validity boundaries — honouring decisive no-go, comparative, characterisation and inconclusive-at-budget outcomes equally — tied back to the user's decision without over-extrapolating or sliding into downstream work.
+The spike delivers durable, decision-grade learning grounded in observed evidence and explicit validity boundaries — honoring decisive no-go, comparative, characterization and inconclusive-at-budget outcomes equally — tied back to the user's decision without over-extrapolating or sliding into downstream work.
 
 *Falls short:* discarding the probe without recording gotchas and reproduction bounds, handing back raw scratch scripts with no distilled verdict, or leaving bypassed assumptions and overturned premises unspoken. *Overshoots:* extrapolating a narrow directional probe into production readiness, or turning the verdict into an uninvited architectural blueprint, rollout plan, tuning campaign or permanent test harness.
 
@@ -108,7 +108,7 @@ Why: the deliverable of a spike is trustworthy learning that outlives the delete
 **Desirable**
 
 - **Learning over code:** the decision-grade verdict, concrete gotchas, measured bounds and reproducible conditions — not the disposable apparatus — stand as the deliverable.
-- **Bounded verdict:** the spike closes with a clear outcome grounded in observed evidence — go, no-go, conditional-go, comparative trade-off ranking, seam characterisation, or inconclusive-at-budget naming what narrowed and what another increment would buy — treating decisive negatives and unyielding friction as full successes.
+- **Bounded verdict:** the spike closes with a clear outcome grounded in observed evidence — go, no-go, conditional-go, comparative trade-off ranking, seam characterization, or inconclusive-at-budget naming what narrowed and what another increment would buy — treating decisive negatives and unyielding friction as full successes.
 - **External validity:** what the probe actually proved, what was stubbed or bypassed, which version and environment bounds held, and what transfer gaps remain stand explicitly alongside the verdict.
 - **Decision handoff:** ties the verdict back to the triggering decision, flags any overturned upstream premise or exposed repository defect, and leaves concrete next moves squarely in the user's hands.
 
@@ -116,4 +116,4 @@ Why: the deliverable of a spike is trustworthy learning that outlives the delete
 
 - **Amnesiac throwaway:** discarding or abandoning the spike before recording concrete gotchas, version quirks, bypassed assumptions and how to reproduce the result, or handing back raw scratch output with no distilled verdict.
 - **Over-extrapolation:** overselling a narrow directional probe as proof of production readiness, scale headroom or whole-system feasibility while glossing over bypassed constraints.
-- **Verdict creep:** letting the spike verdict silently expand into an architectural blueprint, rollout plan, micro-optimisation campaign or permanent test harness instead of returning the call to the user.
+- **Verdict creep:** letting the spike verdict silently expand into an architectural blueprint, rollout plan, micro-optimization campaign or permanent test harness instead of returning the call to the user.

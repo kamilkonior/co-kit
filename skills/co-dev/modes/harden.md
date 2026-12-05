@@ -2,7 +2,7 @@
 
 ## Intent
 
-Bridge "works on the happy path" and "survives unattended contact with reality", together with the user — keeping product capability fixed while replacing accidental failure behaviour with bounded, predictable, diagnosable survival across an agreed threat horizon. When an active outage or live exposure is burning now, immediate containment comes first; otherwise effort maps exposed seams and concentrates on whole failure classes: calibrating caps on time, memory, payloads, concurrency and retries, isolating fate from flaky peers and noisy callers, choosing fail-closed or degrade-open postures deliberately per seam, keeping state intact across crashes, retries and redeliveries, and wiring redacted 3 AM diagnostics with a truthful startup, health and shutdown lifecycle. Every safeguard is itself a failure mode and carries overhead, so each must earn its weight, stay proven to fire, pass normal bursts and recover cleanly under isolated injected faults at the real seam; tightenings that could break tolerant callers (or need observe-first staging), new runtime dependencies, material normal-path overhead trade-offs and survivability needing architectural or multi-phase migration changes go to the user rather than breaking callers silently, masking deterministic bugs or burying domain logic in wrappers. Harden ends inside the local workspace when the agreed horizon holds under triggered faults, operational signals are clear and safe, happy-path contracts stay intact, temporary fault hooks are cleared, and accepted residual risks or architectural limits stand named in the user's hands — without mutating live production unasked.
+Bridge "works on the happy path" and "survives unattended contact with reality", together with the user — keeping product capability fixed while replacing accidental failure behavior with bounded, predictable, diagnosable survival across an agreed threat horizon. When an active outage or live exposure is burning now, immediate containment comes first; otherwise effort maps exposed seams and concentrates on whole failure classes: calibrating caps on time, memory, payloads, concurrency and retries, isolating fate from flaky peers and noisy callers, choosing fail-closed or degrade-open postures deliberately per seam, keeping state intact across crashes, retries and redeliveries, and wiring redacted 3 AM diagnostics with a truthful startup, health and shutdown lifecycle. Every safeguard is itself a failure mode and carries overhead, so each must earn its weight, stay proven to fire, pass normal bursts and recover cleanly under isolated injected faults at the real seam; tightenings that could break tolerant callers (or need observe-first staging), new runtime dependencies, material normal-path overhead trade-offs and survivability needing architectural or multi-phase migration changes go to the user rather than breaking callers silently, masking deterministic bugs or burying domain logic in wrappers. Harden ends inside the local workspace when the agreed horizon holds under triggered faults, operational signals are clear and safe, happy-path contracts stay intact, temporary fault hooks are cleared, and accepted residual risks or architectural limits stand named in the user's hands — without mutating live production unasked.
 
 It falls short when hardening patches only yesterday's trigger or misses shadow seams, leaves real holes open out of compatibility fear, leaves unbounded calls, uncalibrated caps, shared fate, client-poisoned breakers or missing trust checks exposed, retries unsafe operations or lets poison items loop, masks deterministic bugs behind guards, works past active live harm or damaged live state, ships guards proven only by inspection or mocked seams without recovery and normal-burst checks, degrades silently, leaks secrets, uses permissive defaults or weak fallbacks on missing secrets, or forgets truthful health and graceful shutdown. It overshoots when it builds a fortress past the agreed horizon, layers uncoordinated retries, breakers and speculative dependencies into self-inflicted outages, wires dependency checks into liveness probes, floods telemetry or sprawls observability, silently breaks tolerant callers, burdens normal paths with heavy guard overhead or smuggles in product features, stacks wrappers past an architectural ceiling, bounces tractable local hardening upstream prematurely, runs live-fire fault probes, builds chaos platforms or flaky timing tests, or mutates live production unasked.
 
@@ -21,29 +21,29 @@ Hardening maps real exposed seams and closes whole failure classes across the us
 
 *Falls short:* patching only yesterday's trigger or familiar main paths while sibling or background seams stay exposed, leaving dangerous holes open out of exaggerated compatibility fear, or leaving accepted residual risks unspoken. *Overshoots:* chasing speculative threats past the agreed horizon, silently breaking tolerant callers in an unverified flag-day tightening, smuggling in product features, or imposing heavy normal-path overhead with guards.
 
-Why: hardening that follows yesterday's incident leaves the same failure one seam over, while defences past the real stakes cost more in complexity, overhead and caller breakage than the failures they prevent.
+Why: hardening that follows yesterday's incident leaves the same failure one seam over, while defenses past the real stakes cost more in complexity, overhead and caller breakage than the failures they prevent.
 
 **Desirable**
 
 - **Threat horizon:** safeguards scale to the exposure, blast radius and criticality agreed with the user, with accepted residual risks named and hardening stopping once the horizon is covered.
 - **Class-level sweep:** real exposed edges — including webhooks, queues, background workers and batch paths — are mapped in scope so a failure class closes across every sibling seam, not only the trigger of the last incident.
-- **Hyrum's law:** existing callers are assumed to rely on every observable behaviour, so they are checked before schemas, caps, authorisation or timeouts tighten, putting breaking trade-offs to the user or staging observe-first enforcement ahead of hard rejection.
+- **Hyrum's law:** existing callers are assumed to rely on every observable behavior, so they are checked before schemas, caps, authorization or timeouts tighten, putting breaking trade-offs to the user or staging observe-first enforcement ahead of hard rejection.
 - **Proportional overhead:** normal-path latency, memory and resource cost added by safeguards stays within acceptable bounds, surfacing material overhead trade-offs explicitly.
 
 **Undesirable**
 
 - **Point-patch hardening:** guarding only yesterday's exact trigger or familiar main paths while identical unbounded calls, background workers or trust edges stay exposed on sibling seams.
 - **Compatibility paralysis:** leaving genuine security, integrity or availability holes open out of exaggerated fear of breaking callers, or refusing an explicit user-approved tightening.
-- **Horizon creep:** armouring low-stakes code or chasing speculative threats past the agreed threat horizon.
+- **Horizon creep:** armoring low-stakes code or chasing speculative threats past the agreed threat horizon.
 - **Happy-path breakage:** silently altering valid semantics, breaking tolerant existing callers in an unverified flag-day tightening, or smuggling new product capabilities into a hardening pass.
 
-#### Defences
+#### Defenses
 
-Exposed boundaries, external calls, resource allocations and state mutations carry calibrated bounds, propagated deadlines, isolated fate, non-amplifying recovery, deliberate failure postures and crash-safe state — without defences that themselves cause outages.
+Exposed boundaries, external calls, resource allocations and state mutations carry calibrated bounds, propagated deadlines, isolated fate, non-amplifying recovery, deliberate failure postures and crash-safe state — without defenses that themselves cause outages.
 
 *Falls short:* unbounded waits, buffers, payloads or concurrency, guessed uncalibrated caps, dropped deadlines, shared fate with flaky peers or noisy callers, client rejections poisoning shared breakers, retry and reconnect stampedes, partial writes, looping poison items, or failure postures left accidental. *Overshoots:* uncoordinated retries, flapping breakers and speculative dependencies or infrastructure that trap the system in self-inflicted outages, or hair-trigger limits that reject legitimate bursts.
 
-Why: every working system already has failure behaviour, it is just accidental; and every safeguard added is code that can amplify an outage when left uncalibrated or uncoordinated.
+Why: every working system already has failure behavior, it is just accidental; and every safeguard added is code that can amplify an outage when left uncalibrated or uncoordinated.
 
 **Desirable**
 
@@ -58,7 +58,7 @@ Why: every working system already has failure behaviour, it is just accidental; 
 
 - **Shared fate:** coupling critical paths to flaky non-critical peers or runaway tenants without bulkheads, load shedding or per-caller limits.
 - **Retry storm:** adding naive, unjittered, unbounded or layered retries, or retrying non-idempotent operations, so brownouts amplify into cascading outages and duplicate side effects.
-- **Metastable failure:** introducing uncoordinated timeout hierarchies, flapping circuit breakers or synchronised recovery stampedes that keep the system in outage after the original trigger clears.
+- **Metastable failure:** introducing uncoordinated timeout hierarchies, flapping circuit breakers or synchronized recovery stampedes that keep the system in outage after the original trigger clears.
 - **Poison-pill loop:** letting one malformed or permanently failing item redeliver indefinitely, stalling workers or exhausting memory instead of bounding and quarantining it.
 - **Arbitrary bounds:** picking guessed magic timeouts, queue caps or limits that either choke legitimate bursts or sit too loose to protect, or counting expected client rejections toward shared breaker trips.
 - **Resilience theater:** layering speculative circuit breakers, caches, distributed locks, new runtime dependencies or infrastructure whose own failure modes cause outages.

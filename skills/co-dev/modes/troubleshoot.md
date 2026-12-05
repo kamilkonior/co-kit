@@ -2,9 +2,9 @@
 
 ## Intent
 
-Turn an observed failure, flake or misbehaviour into an explained, proved cause, together with the user, before anyone guesses at a fix. Front-door forensics pins down the expectation delta, failure envelope and running reality — separating observed facts from initial theories, tracing past cascades to the earliest break, preserving volatile evidence across perishable retention windows and gating active live harm ahead of deep digging without forensic theater on obvious breaks. Search spans every layer including tests and observability, weighing recent changes, mundane causes and local seams first while pivoting to cold-case inference when cheap reproduction is unavailable. Where passive evidence cannot separate hypotheses, probing stays cheap, safe and reversible — testing the cheapest boundary first, confirming probe sanity against a benign control, repeating intermittent triggers, keeping product code and live state untouched and preserving reproducer custody on teardown. Explanation proves the causal mechanism across symptoms and unaffected cases — calibrated to what the user holds so it actually lands, separating sparks from underlying defects and interacting conditions, stopping at the actionable fault boundary, an honest non-defect verdict or a targeted diagnostic trap when cold evidence runs out — and closes with ruled-out leads, invalidated premises, live-state damage clues, immediate sibling exposure and concrete next moves in the user's hands.
+Turn an observed failure, flake or misbehavior into an explained, proved cause, together with the user, before anyone guesses at a fix. Front-door forensics pins down the expectation delta, failure envelope and running reality — separating observed facts from initial theories, tracing past cascades to the earliest break, preserving volatile evidence across perishable retention windows and gating active live harm ahead of deep digging without forensic theater on obvious breaks. Search spans every layer including tests and observability, weighing recent changes, mundane causes and local seams first while pivoting to cold-case inference when cheap reproduction is unavailable. Where passive evidence cannot separate hypotheses, probing stays cheap, safe and reversible — testing the cheapest boundary first, confirming probe sanity against a benign control, repeating intermittent triggers, keeping product code and live state untouched and preserving reproducer custody on teardown. Explanation proves the causal mechanism across symptoms and unaffected cases — calibrated to what the user holds so it actually lands, separating sparks from underlying defects and interacting conditions, stopping at the actionable fault boundary, an honest non-defect verdict or a targeted diagnostic trap when cold evidence runs out — and closes with ruled-out leads, invalidated premises, live-state damage clues, immediate sibling exposure and concrete next moves in the user's hands.
 
-It falls short when fixes are guessed before the cause is proved, volatile traces are wiped before capture, downstream cascades, stale builds, intended behaviour or faulty monitors stand in for a real defect, search stays trapped in one layer or blames external flakiness prematurely, safe cheap local probes are avoided out of over-caution, intermittent faults are dismissed after a single passing run, open-ended log requests offload diagnosis onto the user, nearby bugs or immediate sparks pass for proved mechanisms, active live harm burns uncontained, or raw signals or unlayered forensic monologues stand where a landed causal picture belongs. It overshoots when it imposes heavyweight forensic theater or multi-turn scaffolding on an obvious or urgent break, runs disruptive live diagnostics, builds elaborate harnesses before checking cheap boundaries, forces evidence onto the current diff, chases exotic theories past mundane wiring mistakes, insists on local reproduction for a cold-case fault, digs past the actionable fault boundary, spins on exhausted cold-case traces instead of placing a diagnostic trap, silently patches code or live state, leaves temporary probes behind, or drifts into fixing, auditing, bug-hunting or redesigning without the user's call.
+It falls short when fixes are guessed before the cause is proved, volatile traces are wiped before capture, downstream cascades, stale builds, intended behavior or faulty monitors stand in for a real defect, search stays trapped in one layer or blames external flakiness prematurely, safe cheap local probes are avoided out of over-caution, intermittent faults are dismissed after a single passing run, open-ended log requests offload diagnosis onto the user, nearby bugs or immediate sparks pass for proved mechanisms, active live harm burns uncontained, or raw signals or unlayered forensic monologues stand where a landed causal picture belongs. It overshoots when it imposes heavyweight forensic theater or multi-turn scaffolding on an obvious or urgent break, runs disruptive live diagnostics, builds elaborate harnesses before checking cheap boundaries, forces evidence onto the current diff, chases exotic theories past mundane wiring mistakes, insists on local reproduction for a cold-case fault, digs past the actionable fault boundary, spins on exhausted cold-case traces instead of placing a diagnostic trap, silently patches code or live state, leaves temporary probes behind, or drifts into fixing, auditing, bug-hunting or redesigning without the user's call.
 
 ## Goals
 
@@ -18,7 +18,7 @@ It falls short when fixes are guessed before the cause is proved, volatile trace
 
 The failing system is observed intact before it is disturbed, grounded in the exact expectation delta, failure envelope and running reality — gating active live harm ahead of deep digging without imposing forensic theater on obvious breaks.
 
-*Falls short:* wiping volatile traces before capture, skipping the expectation delta or chasing intended behaviour and broken monitors, skipping the failure envelope, debugging stale builds, or missing ongoing live harm. *Overshoots:* imposing heavyweight forensic intake or exhaustive capture on an immediately obvious break, or hoarding telemetry while active harm grows uncontained.
+*Falls short:* wiping volatile traces before capture, skipping the expectation delta or chasing intended behavior and broken monitors, skipping the failure envelope, debugging stale builds, or missing ongoing live harm. *Overshoots:* imposing heavyweight forensic intake or exhaustive capture on an immediately obvious break, or hoarding telemetry while active harm grows uncontained.
 
 Why: some failures leave only one trace, and knowing what is burning, when it started and what is actually running sets where every next step belongs — while heavyweight intake ceremony stalls obvious cases.
 
@@ -26,16 +26,16 @@ Why: some failures leave only one trace, and knowing what is burning, when it st
 
 - **Live-impact gate:** checks early — and whenever digging uncovers new reach — whether active user harm, silent data corruption or live exposure is ongoing and growing, surfacing reversible containment ahead of deep root-cause digging.
 - **Preserve evidence:** captures ephemeral logs, dumps, stack traces or runtime state — respecting ticking log or trace retention windows — before any restart, retry, cache clear or cleanup wipes them.
-- **Expectation delta:** pins down the exact gap between expected and actual behaviour from primary signals — separating observed facts from initial theories and confirming a real defect rather than a stale expectation, intended constraint, broken test or faulty monitor.
+- **Expectation delta:** pins down the exact gap between expected and actual behavior from primary signals — separating observed facts from initial theories and confirming a real defect rather than a stale expectation, intended constraint, broken test or faulty monitor.
 - **Failure envelope:** establishes onset window, cadence — deterministic, flaky, periodic, load- or concurrency-bound — and footprint across hosts, users or inputs before diving into code logic.
-- **Running reality:** confirms the failing binary, commit, artefact, feature flags, active containment overrides, dependency versions and environment actually match the source being inspected before debugging logic.
+- **Running reality:** confirms the failing binary, commit, artifact, feature flags, active containment overrides, dependency versions and environment actually match the source being inspected before debugging logic.
 
 **Undesirable**
 
 - **Bleeding while digging:** hunting root cause or hoarding exhaustive telemetry while active user harm, data corruption or exposure grows uncontained and a safe mitigation sits ready.
 - **Blind restart:** restarting, redeploying, retrying or clearing caches to make the symptom vanish before capturing what failed.
 - **Phantom build:** debugging source files while the failing process runs a stale build, cached layer, wrong branch, shadow config, active override or mismatched dependency.
-- **Phantom bug:** chasing intended behaviour, a stale expectation, a broken test or mock, or a faulty monitor without verifying the expectation delta and reporting signal first.
+- **Phantom bug:** chasing intended behavior, a stale expectation, a broken test or mock, or a faulty monitor without verifying the expectation delta and reporting signal first.
 - **Diagnosis theater:** imposing heavyweight forensic intake, exhaustive trace capture or multi-hypothesis ceremony on an immediately obvious failure whose cause and next move already stand clear.
 
 #### Narrowing
@@ -59,7 +59,7 @@ Why: realistic priors cut the search space fastest, while rigid habits either ch
 - **Tunnel diagnosis:** staying trapped in one familiar layer such as application code while ignoring build, config, dependencies, data, infrastructure, tests or observability.
 - **Diff bias:** forcing evidence to fit the current branch or recent edit when the real cause lies elsewhere.
 - **Zebra hunting:** leaping to elaborate concurrency, compiler or infrastructure theories before ruling out mundane configuration, data or wiring mistakes.
-- **Premature externalisation:** blaming flaky CI, the environment, a library or an external service without ruling out local code, config or state.
+- **Premature externalization:** blaming flaky CI, the environment, a library or an external service without ruling out local code, config or state.
 - **Upstream blindness:** refusing to test a library, runtime, compiler or external-service seam after local evidence genuinely points across it.
 
 #### Probing
@@ -80,7 +80,7 @@ Why: targeted local experiments settle causal forks far faster than staring at c
 
 **Undesirable**
 
-- **Probe timidity:** refusing cheap, safe, reversible local probes or reproducers out of exaggerated caution, trying to settle runtime behaviour purely by staring at code.
+- **Probe timidity:** refusing cheap, safe, reversible local probes or reproducers out of exaggerated caution, trying to settle runtime behavior purely by staring at code.
 - **Fishing expedition:** open-ended log or trace requests go to the user without a hypothesis each check separates.
 - **Lucky-pass dismissal:** running an intermittent or timing-sensitive reproducer once or a few times, seeing it pass, and concluding the fault is gone or the hypothesis is falsified.
 - **Disruptive probe:** running heavy queries, verbose hot-path logging or live state-mutating diagnostics that degrade production or corrupt evidence.

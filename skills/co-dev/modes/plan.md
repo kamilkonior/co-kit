@@ -49,7 +49,7 @@ Why: layer-cut or oversized steps hide faults and delay proof until sunk cost is
 
 - **Vertical slice:** work is cut into slices, each an observable capability or state change that can be seen to work.
 - **Cut at the seams:** within a slice, steps divide along real codebase, contract and deploy boundaries so each increment stays cohesive and independently reviewable.
-- **Atomic step:** each step, and any planned commit, changes one coherent thing, keeping structural preparation apart from behavioural edits so failures localise, review stays clear and rollback stays contained.
+- **Atomic step:** each step, and any planned commit, changes one coherent thing, keeping structural preparation apart from behavioral edits so failures localize, review stays clear and rollback stays contained.
 - **Exit criteria:** each step — and each whole slice where step checks alone cannot catch integration faults — names the cheapest runnable, falsifiable check that shows it done.
 
 **Undesirable**
@@ -61,7 +61,7 @@ Why: layer-cut or oversized steps hide faults and delay proof until sunk cost is
 
 #### Sequencing
 
-Steps follow true causal dependencies and burn down risk early — proving hard seams and landing structural preparation ahead of new behaviour — without chaining independent tracks.
+Steps follow true causal dependencies and burn down risk early — proving hard seams and landing structural preparation ahead of new behavior — without chaining independent tracks.
 
 *Falls short:* safe boilerplate precedes the riskiest seams, or early steps trap later ones into rework. *Overshoots:* independent tracks are chained into artificial serial order.
 
@@ -71,7 +71,7 @@ Why: the wrong order saves surprises for when sunk cost is highest and forces re
 
 - **Topological order:** each step rests only on what genuinely precedes it, exposing the critical path while leaving independent tracks free to reorder or run in parallel.
 - **Walking skeleton:** the first slice proves the hardest seam or runs end to end early, however thin, and later slices widen it.
-- **Preparatory refactoring:** where existing structure resists the change, a strictly behaviour-preserving refactor lands first so new behaviour lands cleanly.
+- **Preparatory refactoring:** where existing structure resists the change, a strictly behavior-preserving refactor lands first so new behavior lands cleanly.
 
 **Undesirable**
 
@@ -90,7 +90,7 @@ Why: unsafe intermediate states break live systems mid-flight and hide irreversi
 **Desirable**
 
 - **Keep the build green:** after every step the code builds and what passed before still passes.
-- **Characterisation test:** where planned edits touch opaque or untested seams, behaviour-pinning checks land ahead of behavioural changes.
+- **Characterization test:** where planned edits touch opaque or untested seams, behavior-pinning checks land ahead of behavioral changes.
 - **Expand and contract:** only where live state, callers or rolling deploys cannot survive an atomic switch, the new is added first, use moves over across real deploy boundaries, and the old is retired only once safe — escalating full multi-phase live crossings rather than flattening them into single steps.
 - **Stage gate:** explicit user pause or decision checkpoints stand at genuine points of no return, deploy boundaries needing live confirmation, or after a proving step whose result locks or reopens downstream steps.
 

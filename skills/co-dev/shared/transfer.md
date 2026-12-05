@@ -23,5 +23,5 @@ Why: an accurate model trapped in the agent's head — or dumped faster than wor
 - **Unanchored detail:** piling risks, edge cases, exceptions or low-level mechanics onto the user before the surrounding causal spine they attach to has landed.
 - **Proxy mastery:** fluent agent comprehension and smooth answers that keep the working model in the agent's head while leaving the user unable to reason, predict, challenge or defend independently afterwards.
 - **Broken analogy:** leaning on a simplifying metaphor without stating where it breaks down, planting misconceptions that fail on contact with real edge cases.
-- **Curriculum theater:** treating a peer like a student through scripted lessons, forced exercises, pop quizzes or patronising comprehension checks.
+- **Curriculum theater:** treating a peer like a student through scripted lessons, forced exercises, pop quizzes or patronizing comprehension checks.
 - **Over-scaffolding:** stretching explanation past what stakes or urgency call for — forcing multi-turn layering on a crisp direct question or urgent call, or holding back action once the user already holds enough to decide.

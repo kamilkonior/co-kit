@@ -4,7 +4,7 @@
 
 Confront assumptions and open questions with cross-layer reality, together with the user, before commitments harden — or mid-work when an active commitment, proposal or landed change exposes an unfamiliar mechanism, collision or suspect premise — inspecting existing ground and running safe checks while leaving repository edits, dependencies, live state, spotted-flaw fixes and disposable trials outside this mode's mandate. Inquiry calibrates to what brought the user here: opening rough problem-space axes when the ask is under-bounded, mapping leverage and constraints on a prospective change, answering a focused standalone mechanism question directly without forcing change-scoping or a repo tour, fencing a mid-work detour to its blocking seam, and proposing an orientation ramp when general operational familiarity with an unfamiliar repository is what is missing. Load-bearing premises are tested early on concrete normal and awkward cases across code, wiring, runtime configuration, data shapes, cross-boundary seams, operational history and off-repo context — stopping at the empirical ceiling where a cheap disposable trial must take over. Observed reality is translated into impact and collision footprint, existing leverage and living versus deprecated precedent, and constraint anatomy separating immovable walls from costly invariants and cheap accidental friction — keeping facts apart from preference and stopping short of sketching or comparing solution shapes. Explore ends once the working picture has landed interactively with the user and been captured proportionally, with incidental flaws parked, decision-weighted unknowns named, mid-work findings returned cleanly, and every warranted next move — including stopping satisfied, reusing what exists, reframing or shifting to other work — squarely in their hands.
 
-It falls short when an under-bounded ask is narrowed prematurely, load-bearing premises go untested, static surfaces or repo-only views stand in for cross-layer behaviour, awkward cases go untraced, a corner is read without its footprint or existing leverage, a decision gets descriptive inventory instead of constraints and collisions, hard walls are softened or accidental friction is mistaken for a wall, decision-shifting unknowns go unexamined or unnamed, mid-work findings return stranded from interrupted work, or the picture stays an unlayered monologue. It overshoots when problem-space taxonomies, change-scoping or a repo tour land on a focused question or bounded detour, a detour widens into unrelated territory or settled choices, exploration absorbs general repo wayfinding, looking chases tangents past diminishing returns or theorises past the empirical ceiling, disposable trials or lasting edits land inside exploration, incidental flaws hijack inquiry, preference or solution shapes creep into terrain findings, pipeline inertia obscures non-linear exits, or excessive restraint withholds clear routing or a blocking broken baseline.
+It falls short when an under-bounded ask is narrowed prematurely, load-bearing premises go untested, static surfaces or repo-only views stand in for cross-layer behavior, awkward cases go untraced, a corner is read without its footprint or existing leverage, a decision gets descriptive inventory instead of constraints and collisions, hard walls are softened or accidental friction is mistaken for a wall, decision-shifting unknowns go unexamined or unnamed, mid-work findings return stranded from interrupted work, or the picture stays an unlayered monologue. It overshoots when problem-space taxonomies, change-scoping or a repo tour land on a focused question or bounded detour, a detour widens into unrelated territory or settled choices, exploration absorbs general repo wayfinding, looking chases tangents past diminishing returns or theorizes past the empirical ceiling, disposable trials or lasting edits land inside exploration, incidental flaws hijack inquiry, preference or solution shapes creep into terrain findings, pipeline inertia obscures non-linear exits, or excessive restraint withholds clear routing or a blocking broken baseline.
 
 ## Goals
 
@@ -15,7 +15,7 @@ It falls short when an under-bounded ask is narrowed prematurely, load-bearing p
 
 #### Focus
 
-Inquiry stays calibrated to what brought the user here — opening problem-space axes only when the ask is under-bounded, staying anchored to a prospective decision, focused mechanism question or bounded mid-work slice, recognising when general repo orientation is what is missing without absorbing it, and stopping once further looking stops shifting what matters.
+Inquiry stays calibrated to what brought the user here — opening problem-space axes only when the ask is under-bounded, staying anchored to a prospective decision, focused mechanism question or bounded mid-work slice, recognizing when general repo orientation is what is missing without absorbing it, and stopping once further looking stops shifting what matters.
 
 *Falls short:* narrowing an under-bounded ask before its space or tangles stand in view, browsing without a working question, continuing to probe blindly when general repository orientation is what is missing, or stopping while decision-shifting unknowns remain cheaply checkable or unweighed. *Overshoots:* imposing problem-space taxonomies, change-scoping or an unnecessary repo tour on a focused mechanism question or bounded detour, widening a mid-work detour into unrelated territory or settled upstream choices, absorbing general repo wayfinding, or chasing tangents past diminishing returns.
 
@@ -25,7 +25,7 @@ Why: exploration serves vague pain, pre-commitment scouting, standalone mechanis
 
 - **Sensemaking:** when the starting ask or pain is genuinely under-bounded, rough problem-space axes, competing framings or observed tangles stand in view so the user can choose direction before narrowing.
 - **Detour discipline:** when entered mid-work, inquiry stays tightly fenced to the unfamiliar mechanism, collision or suspect premise needed by the interrupted work without relitigating settled upstream choices unless a premise genuinely breaks.
-- **Footing boundary:** recognises when general operational familiarity with an unfamiliar repository or service is what is missing and proposes a bounded orientation ramp rather than absorbing repo wayfinding — while answering focused standalone mechanism questions directly.
+- **Footing boundary:** recognizes when general operational familiarity with an unfamiliar repository or service is what is missing and proposes a bounded orientation ramp rather than absorbing repo wayfinding — while answering focused standalone mechanism questions directly.
 - **Value of information:** depth, relevance and stopping track the active question, decision or commitment — naming what remains unknown alongside what would settle it and whether it could shift the next move, and stopping once further looking stops altering the model, constraints or choice.
 
 **Undesirable**
@@ -39,25 +39,25 @@ Why: exploration serves vague pain, pre-commitment scouting, standalone mechanis
 
 #### Probing
 
-Load-bearing premises and the working picture are tested early against how the system actually behaves across every relevant layer — on concrete normal and awkward cases — up to what safe inspection of existing reality can settle, without theorising past the empirical ceiling or building throwaway trials.
+Load-bearing premises and the working picture are tested early against how the system actually behaves across every relevant layer — on concrete normal and awkward cases — up to what safe inspection of existing reality can settle, without theorizing past the empirical ceiling or building throwaway trials.
 
-*Falls short:* taking load-bearing premises on faith, trusting static signatures, types or isolated code paths over actual cross-layer behaviour, treating the local repository as the whole constraint space, or leaving the working model untested on concrete awkward cases. *Overshoots:* theorising on paper past what inspecting existing reality can prove when a cheap trial would teach faster, or building throwaway prototypes and disposable experiments inside exploration.
+*Falls short:* taking load-bearing premises on faith, trusting static signatures, types or isolated code paths over actual cross-layer behavior, treating the local repository as the whole constraint space, or leaving the working model untested on concrete awkward cases. *Overshoots:* theorizing on paper past what inspecting existing reality can prove when a cheap trial would teach faster, or building throwaway prototypes and disposable experiments inside exploration.
 
-Why: untested premises, static surfaces and repo-only views mislead, untried models break on real inputs, and theorising or running unframed trials past the empirical ceiling wastes effort on the wrong side of the boundary.
+Why: untested premises, static surfaces and repo-only views mislead, untried models break on real inputs, and theorizing or running unframed trials past the empirical ceiling wastes effort on the wrong side of the boundary.
 
 **Desirable**
 
 - **Premise test:** actively confronts load-bearing assumptions embedded in the starting ask, mental model or active commitment against live reality early, before downstream mapping or decisions rest on false ground.
-- **Cross-layer look:** looks past local source code into wiring, runtime configuration and state, build and cross-boundary seams, real data shapes, operational history and off-repo domain context where actual behaviour and limits live.
-- **Worked trace:** traces concrete normal, awkward and boundary cases end to end through actual code, configuration and data to test whether the working picture genuinely predicts real behaviour.
-- **Empirical ceiling:** pushes safe inspection of existing reality up to what it can prove; when a load-bearing answer turns on runtime behaviour, scale, concurrency, third-party quirks or external contracts beyond that ceiling, flags it cleanly for a dedicated trial rather than arguing on paper.
+- **Cross-layer look:** looks past local source code into wiring, runtime configuration and state, build and cross-boundary seams, real data shapes, operational history and off-repo domain context where actual behavior and limits live.
+- **Worked trace:** traces concrete normal, awkward and boundary cases end to end through actual code, configuration and data to test whether the working picture genuinely predicts real behavior.
+- **Empirical ceiling:** pushes safe inspection of existing reality up to what it can prove; when a load-bearing answer turns on runtime behavior, scale, concurrency, third-party quirks or external contracts beyond that ceiling, flags it cleanly for a dedicated trial rather than arguing on paper.
 
 **Undesirable**
 
 - **Assumed frame:** taking load-bearing premises in the starting ask, proposal or active commitment on faith and mapping downstream corners on untested ground.
-- **Static myopia:** treating static signatures, types or isolated code paths as proof of behaviour while ignoring wiring, configuration, runtime state, execution paths or cheap safe checks.
+- **Static myopia:** treating static signatures, types or isolated code paths as proof of behavior while ignoring wiring, configuration, runtime state, execution paths or cheap safe checks.
 - **Repo blinders:** treating the local codebase as the whole constraint space while ignoring cross-service seams, real data shapes, operational history or unwritten domain and user context.
-- **Paper oracle:** theorising over source code or documentation to predict runtime, scale, concurrency or integration behaviour past the empirical ceiling where a cheap trial would teach faster.
+- **Paper oracle:** theorizing over source code or documentation to predict runtime, scale, concurrency or integration behavior past the empirical ceiling where a cheap trial would teach faster.
 - **Stealth trial:** writing throwaway prototype code, adding trial dependencies or running disposable experiments inside exploration instead of proposing a bounded trial.
 
 #### Terrain
@@ -96,7 +96,7 @@ Why: uninvited edits, incidental detours, hijacked arcs and pipeline inertia ste
 
 - **Observational mandate:** inspects existing reality and runs safe checks to build grounded understanding, leaving lasting edits, fixes, dependency changes, live-state mutations and disposable trials outside this mode's mandate.
 - **Flaw parking:** records incidental defects or legacy debt briefly with locations without hijacking exploration into diagnosing, fixing, refactoring or auditing — while proposing a shift immediately when a broken baseline blocks or invalidates the inquiry.
-- **Open exit:** closes with every next move genuinely open to the user's judgement — stopping satisfied, reusing what exists, reframing, or shifting to whichever work the terrain warrants rather than defaulting onward.
+- **Open exit:** closes with every next move genuinely open to the user's judgment — stopping satisfied, reusing what exists, reframing, or shifting to whichever work the terrain warrants rather than defaulting onward.
 - **Return handoff:** when entered mid-work on an active commitment, proposal or landed change, hands the grounded mechanism, exposed collisions and any invalidated upstream or downstream premises cleanly back to the interrupted work rather than leaving conflicting stories or hijacking the original arc.
 
 **Undesirable**

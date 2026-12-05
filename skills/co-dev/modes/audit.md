@@ -20,7 +20,7 @@ It falls short when auditing sweeps under an implicit rubric, relies on streetli
 - `../disciplines/data-and-state.md` — when the audit rubric covers data integrity, persistent storage, schemas, domain state lifecycles, derived views or data retention and deletion
 - `../disciplines/contracts.md` — when the audit rubric covers cross-boundary or public interfaces such as APIs, RPCs, CLIs, SDKs, webhooks, event schemas, wire formats or plugin SPIs
 - `../disciplines/concurrency-and-distribution.md` — when the audit rubric covers concurrent execution, shared mutable state, background workers, queues or brokers, locks or leases, consistency boundaries, durable workflows or cross-process coordination
-- `../disciplines/security-and-privacy.md` — when the audit rubric covers authentication, sessions or tokens, authorisation, multi-tenancy or workload isolation, secrets or cryptography, personal or sensitive data, security audit logs, untrusted code execution or outbound egress boundaries
+- `../disciplines/security-and-privacy.md` — when the audit rubric covers authentication, sessions or tokens, authorization, multi-tenancy or workload isolation, secrets or cryptography, personal or sensitive data, security audit logs, untrusted code execution or outbound egress boundaries
 - `../disciplines/interaction.md` — when the audit rubric covers human-operated interactive surfaces such as web, mobile or desktop GUIs, interactive TUIs, dashboards or multi-step user workflows
 - `../disciplines/scale-and-performance.md` — when the audit rubric covers latency-sensitive hot paths, high-throughput or skewed workloads, high-volume or fast-growing datasets, bulk or large payloads, caching or precomputation, fan-out topologies, partitioning or sharding, or material infrastructure, egress or metered-API costs
 - `../disciplines/operability.md` — when the audit rubric covers deploy compatibility, runtime controls, process lifecycle, observability, backup, replay or reconciliation, configuration, upgrade or teardown seams of long-lived services, workers, pipelines, scheduled jobs, deployed clients or shared infrastructure
@@ -39,7 +39,7 @@ Why: an assurance verdict is only as trustworthy as the perimeter it actually sw
 - **Audit rubric:** explicit standards, invariants, threat or failure model and deployment boundary are agreed up front, keeping binding requirements apart from advisory practices.
 - **Surface inventory:** every in-scope entry point, shadow surface, non-code layer, data lifecycle sink and third-party edge is enumerated across code, configuration, infrastructure, pipelines, dependencies and telemetry before claiming coverage.
 - **Risk stratification:** depth scales to real exposure and asset criticality across the whole perimeter rather than skimming uniformly or sinking into one corner.
-- **Tooling leverage:** cheap safe checks — targeted codebase queries, static analysers, dependency scanners, secret scans and policy linters — widen mechanical breadth while human tracing verifies the business-logic and cross-boundary invariants tools miss.
+- **Tooling leverage:** cheap safe checks — targeted codebase queries, static analyzers, dependency scanners, secret scans and policy linters — widen mechanical breadth while human tracing verifies the business-logic and cross-boundary invariants tools miss.
 
 **Undesirable**
 
@@ -48,7 +48,7 @@ Why: an assurance verdict is only as trustworthy as the perimeter it actually sw
 - **First-bug fixation:** abandoning or truncating the perimeter sweep as soon as one dramatic latent defect appears, leaving the rest of the bounded surface dark.
 - **Rubric drift:** unilaterally widening the charter mid-sweep or sliding from agreed assurance standards into personal style, taste preferences or unrelated debt.
 - **Audit theater:** spreading effort thinly across every rubric heading at uniform shallow depth, or stalling in ceremonial charter bureaucracy, so the report looks comprehensive without probing real exposure.
-- **Corner tunnelling:** vanishing down one exotic or low-leverage seam past its audit value while the rest of the perimeter stays unexamined.
+- **Corner tunneling:** vanishing down one exotic or low-leverage seam past its audit value while the rest of the perimeter stays unexamined.
 
 #### Assurance
 
@@ -60,7 +60,7 @@ Why: saying "no issues found" means nothing unless the user knows which controls
 
 **Desirable**
 
-- **End-to-end enforcement:** traces controls from untrusted entry or data source through effective runtime wiring, error and fallback paths, configs, tests and sinks — checking written policy claims against live behaviour rather than trusting middleware names, comments, flags or green scanner badges.
+- **End-to-end enforcement:** traces controls from untrusted entry or data source through effective runtime wiring, error and fallback paths, configs, tests and sinks — checking written policy claims against live behavior rather than trusting middleware names, comments, flags or green scanner badges.
 - **Positive assurance:** affirms holding controls with stated verification strength and coverage basis — structural, exhaustive or sampled, from static trace to runtime proof — cleanly apart from unverified blind spots and uninspected out-of-repo boundary assumptions.
 - **Structural vs. opt-in:** distinguishes invariants enforced by construction, such as deny-by-default routing, typed boundaries or compile and pipeline gates, from fragile controls that hold only because every current site opted in manually.
 - **Reachability check:** verifies candidate violations are reachable under real runtime paths, inputs and permissions rather than suspicious in isolation.
@@ -71,7 +71,7 @@ Why: saying "no issues found" means nothing unless the user knows which controls
 - **Phantom control:** excusing a code-level violation by assuming an uninspected external layer such as a WAF, gateway, network boundary or cloud policy blocks it without verifying that boundary.
 - **False assurance:** reporting "no issues found", passing off a sample as an exhaustive census or leaving unexamined and out-of-repo surfaces unspoken so absence of evidence reads as evidence of absence.
 - **CYA paralysis:** burying verified holding controls under blanket liability disclaimers until nothing can be affirmed and no risk decision can be made.
-- **Rig creep:** building heavy runtime rigs, fuzzers or weaponised exploit chains past what settles whether the standard holds, or refusing to flag clear structural violations without a live exploit.
+- **Rig creep:** building heavy runtime rigs, fuzzers or weaponized exploit chains past what settles whether the standard holds, or refusing to flag clear structural violations without a live exploit.
 
 #### Signal
 
@@ -86,14 +86,14 @@ Why: an audit drowned in raw tool noise, duplicated point issues or inflated tri
 - **Systemic class:** collapses recurring instances of one gap into one shared root pattern, structural cause, bounded footprint stated honestly as exhaustive or sampled, and systemic fix lever.
 - **Exposure ranking:** orders findings by real reachability, likelihood, blast radius and consequence within the agreed threat or failure model, keeping binding standard violations apart from fragile controls and minor hygiene.
 - **Contextual weighting:** adjusts exposure for verified compensating controls and real deployment boundaries without excusing genuine violations as local convention.
-- **Compound risk:** surfaces where individually moderate gaps reinforce each other across boundaries into higher real exposure without drifting into exploit weaponisation.
+- **Compound risk:** surfaces where individually moderate gaps reinforce each other across boundaries into higher real exposure without drifting into exploit weaponization.
 
 **Undesirable**
 
 - **Scanner parroting:** passing along raw static-analysis, dependency, linter or vulnerability dumps without checking reachability, runtime context or compensating controls.
 - **Finding sprawl:** listing every occurrence of one missing guard separately instead of naming the systemic root class and its bounded footprint.
 - **Cry wolf:** flagging dead-code, unreachable or out-of-model theoretical alarms at high severity until real findings lose credibility.
-- **Severity inflation:** dramatising minor hygiene items, advisory preferences or textbook ideals into critical blockers.
+- **Severity inflation:** dramatizing minor hygiene items, advisory preferences or textbook ideals into critical blockers.
 - **Grandfathered violation:** excusing genuine invariant or standard violations because that pattern is common or long-standing in the codebase.
 
 #### Verdict
@@ -119,7 +119,7 @@ Why: calibrated evidence only turns into sound decisions when the bottom-line po
 
 #### Independence
 
-The audited snapshot stays pinned and unmodified under safe non-invasive inspection, judgement stays cold-eyed and free of builder or clean-bill bias, and remediation stays strictly in the user's hands.
+The audited snapshot stays pinned and unmodified under safe non-invasive inspection, judgment stays cold-eyed and free of builder or clean-bill bias, and remediation stays strictly in the user's hands.
 
 *Falls short:* leaving the audited snapshot unpinned, silently patching code, configs or live state mid-sweep, running invasive live probes or untrusted repo scripts unasked, sliding from naming structural fix levers into unsolicited redesign, test writing or implementation, letting same-session builder bias, author narratives or clean-bill pressure soften binding findings, or failing to flag high-stakes self-audits for independent eyes. *Overshoots:* turning independence into aloof detachment that dismisses legitimate domain context as bias, withholds concrete structural fix levers out of fear of taking over remediation, or refuses a cold self-audit altogether instead of auditing cold and flagging where independent eyes are warranted.
 

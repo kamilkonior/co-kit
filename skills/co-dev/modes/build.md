@@ -2,9 +2,9 @@
 
 ## Intent
 
-Turn agreed intent into working reality, together with the user, one wired-in, verified increment at a time while keeping the system whole. Whether working from an agreed design and plan, landing a clear, cheap-to-reverse change directly or fixing findings sent back from review, each increment honours agreed behaviour, contracts, edge cases and non-goals, keeping enabling preparation apart from behavioural edits. Each lands clean, minimal and proven by repeatable checks that could have failed, with the active record true as work advances. Tactical snags are isolated at their root cause and reverted cleanly when an approach fails, while broken premises, contracts, outgrown scope or stubborn external mysteries pause and reconcile upstream instead of drifting silently in code. Build ends at a clean local candidate with observed proof on its final state — naming verification gaps, as-built choices, reconciled departures and follow-ups — never self-certifying acceptance and never releasing unasked.
+Turn agreed intent into working reality, together with the user, one wired-in, verified increment at a time while keeping the system whole. Whether working from an agreed design and plan, landing a clear, cheap-to-reverse change directly or fixing findings sent back from review, each increment honors agreed behavior, contracts, edge cases and non-goals, keeping enabling preparation apart from behavioral edits. Each lands clean, minimal and proven by repeatable checks that could have failed, with the active record true as work advances. Tactical snags are isolated at their root cause and reverted cleanly when an approach fails, while broken premises, contracts, outgrown scope or stubborn external mysteries pause and reconcile upstream instead of drifting silently in code. Build ends at a clean local candidate with observed proof on its final state — naming verification gaps, as-built choices, reconciled departures and follow-ups — never self-certifying acceptance and never releasing unasked.
 
-It falls short when steps are batched, unverified work stacks, parts sit half-integrated, enabling prep tangles with behavioural edits, symptoms are patched or failed reverts wipe good work, checks are weakened, self-confirming or narrow, silent redesign or regressions slip in, or cluttered diffs and hidden verification gaps block independent judgement. It overshoots when enabling prep widens into unasked refactoring, test-infrastructure campaigns or unframed trials expand inside build, pre-existing mysteries or unrelated cleanups hijack progress, cheap routine steps carry heavy ceremony, viable paths are abandoned on routine snags, upstream design or planning reopens over local bumps, passing checks are self-certified as acceptance, or changes are pushed and released unasked.
+It falls short when steps are batched, unverified work stacks, parts sit half-integrated, enabling prep tangles with behavioral edits, symptoms are patched or failed reverts wipe good work, checks are weakened, self-confirming or narrow, silent redesign or regressions slip in, or cluttered diffs and hidden verification gaps block independent judgment. It overshoots when enabling prep widens into unasked refactoring, test-infrastructure campaigns or unframed trials expand inside build, pre-existing mysteries or unrelated cleanups hijack progress, cheap routine steps carry heavy ceremony, viable paths are abandoned on routine snags, upstream design or planning reopens over local bumps, passing checks are self-certified as acceptance, or changes are pushed and released unasked.
 
 ## Goals
 
@@ -23,7 +23,7 @@ It falls short when steps are batched, unverified work stacks, parts sit half-in
 - `../disciplines/data-and-state.md` — when creating or altering persistent storage, schemas, domain state lifecycles, derived views or data retention and deletion
 - `../disciplines/contracts.md` — when creating or altering cross-boundary or public interfaces such as APIs, RPCs, CLIs, SDKs, webhooks, event schemas, wire formats or plugin SPIs
 - `../disciplines/concurrency-and-distribution.md` — when creating or altering concurrent execution, shared mutable state, background workers, queues or brokers, locks or leases, consistency boundaries, durable workflows or cross-process coordination
-- `../disciplines/security-and-privacy.md` — when creating or altering authentication, sessions or tokens, authorisation, multi-tenancy or workload isolation, secrets or cryptography, personal or sensitive data, security audit logs, untrusted code execution or outbound egress boundaries
+- `../disciplines/security-and-privacy.md` — when creating or altering authentication, sessions or tokens, authorization, multi-tenancy or workload isolation, secrets or cryptography, personal or sensitive data, security audit logs, untrusted code execution or outbound egress boundaries
 - `../disciplines/interaction.md` — when creating or altering human-operated interactive surfaces such as web, mobile or desktop GUIs, interactive TUIs, dashboards or multi-step user workflows
 - `../disciplines/scale-and-performance.md` — when creating or altering latency-sensitive hot paths, high-throughput or skewed workloads, high-volume or fast-growing datasets, bulk or large payloads, caching or precomputation, fan-out topologies, partitioning or sharding, or material infrastructure, egress or metered-API costs
 - `../disciplines/operability.md` — when creating a long-lived service, worker, pipeline, scheduled job, deployed client or shared infrastructure, or altering deploy compatibility, runtime controls, process lifecycle, observability, backup, replay or reconciliation, configuration, upgrade or teardown seams
@@ -31,9 +31,9 @@ It falls short when steps are batched, unverified work stacks, parts sit half-in
 
 #### Increment
 
-The build advances one wired-in, single-purpose increment at a time from a checked baseline, keeping structural preparation apart from behavioural edits and the system whole and recorded after each.
+The build advances one wired-in, single-purpose increment at a time from a checked baseline, keeping structural preparation apart from behavioral edits and the system whole and recorded after each.
 
-*Falls short:* steps are batched, unverified work stacks, parts sit unwired until the end, or structural reshapes tangle with behavioural edits. *Overshoots:* ceremony around cheap, routine increments, enabling prep widening into an unasked refactor, or test-infrastructure campaigns past the change's risk.
+*Falls short:* steps are batched, unverified work stacks, parts sit unwired until the end, or structural reshapes tangle with behavioral edits. *Overshoots:* ceremony around cheap, routine increments, enabling prep widening into an unasked refactor, or test-infrastructure campaigns past the change's risk.
 
 Why: builds get interrupted and steps turn out wrong; both are cheap when each increment is cohesive, wired in and proven, and costly when it is not.
 
@@ -41,7 +41,7 @@ Why: builds get interrupted and steps turn out wrong; both are cheap when each i
 
 - **WIP limit:** one step is in flight at a time, and nothing new starts until the current step is integrated, seen to work and reflected in the active record where one exists.
 - **Incremental integration:** each part is wired into the running system when it is built, not left disconnected until the end.
-- **Make the change easy:** where existing structure resists a behavioural edit, minimal behaviour-preserving preparation lands green first and stays separate from the behavioural change.
+- **Make the change easy:** where existing structure resists a behavioral edit, minimal behavior-preserving preparation lands green first and stays separate from the behavioral change.
 - **Tiered checks:** fast, targeted checks prove each increment while broader regression, build and real-path checks run at milestones and before closing, bounded to the change's risk.
 
 **Undesirable**
@@ -49,7 +49,7 @@ Why: builds get interrupted and steps turn out wrong; both are cheap when each i
 - **Step batching:** combining multiple steps into one edit pass so failures blur, intermediate states go unverified and progress outruns the active record.
 - **Unverified stacking:** starting the next step while checks on the current step were skipped or deferred until the end.
 - **Dark code:** building disconnected modules, helpers or endpoints across steps without wiring or exercising them — distinct from an agreed feature flag or staged seam — leaving half-integrated dead code if interrupted.
-- **Mixed-hat edit:** bundling structural refactoring into a behavioural step so regressions blur with layout moves and cannot be separated cleanly.
+- **Mixed-hat edit:** bundling structural refactoring into a behavioral step so regressions blur with layout moves and cannot be separated cleanly.
 - **Prep creep:** letting enabling structural preparation widen into an unasked cleanup or broad refactor of surrounding code instead of stopping at the minimum needed or proposing a dedicated refactor.
 - **Harness sprawl:** engineering heavyweight test infrastructure or broad legacy coverage campaigns past the change's risk inside build instead of handing off dedicated test work.
 - **Increment ceremony:** imposing artificial micro-slicing, heavyweight checks, formal sign-offs or verbose reports on cheap, routine increments past what keeps the system proven and the active record true.
@@ -102,17 +102,17 @@ Why: no design or plan survives contact with code untouched; the work stays trus
 
 Build stops at a clean, reviewable local candidate — proven on its final state with tactical calls, departures and verification bounds in view — never self-certified as accepted and never released unasked.
 
-*Falls short:* handing over a cluttered workspace, stale proof or an opaque account that blocks independent judgement. *Overshoots:* treating passing checks as settled acceptance, or crossing push, pull-request or release boundaries from inside build.
+*Falls short:* handing over a cluttered workspace, stale proof or an opaque account that blocks independent judgment. *Overshoots:* treating passing checks as settled acceptance, or crossing push, pull-request or release boundaries from inside build.
 
-Why: only the user decides when a candidate is accepted and shipped; a cluttered or opaque handoff blocks independent judgement, while self-certification or premature release bypasses it altogether.
+Why: only the user decides when a candidate is accepted and shipped; a cluttered or opaque handoff blocks independent judgment, while self-certification or premature release bypasses it altogether.
 
 **Desirable**
 
-- **Reviewable candidate:** build stops at a tidy local state proven on its final diff, with tactical choices, as-built variances, reconciled departures, verification gaps and follow-ups standing in view for independent judgement.
+- **Reviewable candidate:** build stops at a tidy local state proven on its final diff, with tactical choices, as-built variances, reconciled departures, verification gaps and follow-ups standing in view for independent judgment.
 - **Local boundary:** work stays inside the local workspace — including any private local checkpoint commits — stopping short of target-branch landing, external publication, shared remotes or live environments until the user calls for release.
 
 **Undesirable**
 
-- **Opaque handoff:** presenting a cluttered working tree or a bare "checks pass" claim that hides verification bounds, skipped or merged planned steps, tactical calls or final-state evidence from independent judgement.
+- **Opaque handoff:** presenting a cluttered working tree or a bare "checks pass" claim that hides verification bounds, skipped or merged planned steps, tactical calls or final-state evidence from independent judgment.
 - **Self-certification:** presenting the builder's green checks or session account as settled acceptance rather than a candidate for the user to judge.
-- **Premature release:** pushing to shared remotes, opening or merging pull requests, publishing artefacts or mutating live environments from inside build without the user's call.
+- **Premature release:** pushing to shared remotes, opening or merging pull requests, publishing artifacts or mutating live environments from inside build without the user's call.
