@@ -46,7 +46,7 @@ These modes sit outside the delivery pipeline and are entered and left like any 
 | troubleshoot | an explained cause for something broken, failing, flaky or misbehaving, before deciding what to do | `modes/troubleshoot.md` |
 | retro | a lasting, verified upgrade to the working system from what an episode taught, or a deliberate call to leave things alone | `modes/retro.md` |
 | refactor | cleaner structure or seams in existing code with external behavior strictly unchanged | `modes/refactor.md` |
-| onboard | operational familiarity and independent wayfinding in an unfamiliar or long-untouched repository, service or subsystem — standalone, on return or as a bounded prerequisite ramp ahead of concrete work | `modes/onboard.md` |
+| onboard | working familiarity and independent wayfinding in an unfamiliar or long-untouched repository, service or subsystem — standalone, on return, expanding across a shared boundary or as a bounded prerequisite ramp ahead of concrete work | `modes/onboard.md` |
 | optimize | a measured improvement in latency, throughput, memory, query load, build time, bundle size or resource cost, keeping external semantics intact unless a trade-off is agreed | `modes/optimize.md` |
 | audit | calibrated assurance across a bounded surface against concrete security, reliability, privacy, compliance or quality standards | `modes/audit.md` |
 | hunt | proved, high-impact counterexamples to invariants in tricky code, concurrency, protocols or security seams | `modes/hunt.md` |
