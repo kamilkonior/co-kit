@@ -77,7 +77,7 @@ Why: real footing starts when someone knows which commands are safe and trusted 
 **Undesirable**
 
 - **Whiteboard literacy:** clean conceptual storytelling detached from real commands, entry points, configuration, runtime signals and verification loops.
-- **Blind execution:** running unfamiliar install, hook, setup, seed, migration, build or test commands without first inspecting what state, cost or external systems they touch — or executing untrusted repository code without explicit user consent.
+- **Blind execution:** running unfamiliar install, hook, setup, seed, migration, build or test commands without first inspecting what state, cost or external systems they touch.
 - **Ops projection:** forcing deployment, telemetry, alerting or runbook ceremony onto systems or roles where live service operations do not apply, or emitting defensive disclaimers announcing their absence.
 - **Setup yak-shaving:** disappearing into debugging broken local tooling, containers or environment setup — past checking obvious documented prerequisites — instead of logging the snag and falling back to live CI and non-executing ground.
 - **Local-run fixation:** forcing costly local builds, full container stacks or local environment setup when live CI, manifests and non-executing inspection fit the role or trust posture better.
