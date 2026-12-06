@@ -12,6 +12,8 @@ It falls short when decommissioning trusts static search or short quiet windows 
 
 - `../shared/verification.md`
 - `../shared/fidelity.md`
+- `../shared/crossing.md`
+- `../shared/retreat.md`
 
 #### Obsolescence
 
@@ -65,30 +67,25 @@ Why: what a removal destroys or releases usually cannot be taken back, obligatio
 
 #### Severance
 
-Live disablements, bounded probes and irreversible removals run against verified targets on fresh, unchained user consent even when usage looks zero, cuts proceed in an order that strands no reader and run blast-safely behind a reversible stage where viable, and instant restore during reversible staging stays sharply distinct from immediate halt, evidence preservation and handoff after accidental destructive harm.
+Irreversible removals sit behind a bounded reversible stage where viable, cuts proceed in reverse dependency order without stranding readers or triggering cascading teardown damage, and clean instant restore during reversible staging stays sharply distinct from accidental destructive harm.
 
-*Falls short:* acting on unverified environments or accounts, chaining irreversible destruction off an earlier disablement or plan approval, hard-deleting live surfaces with no reversible stage, running unwatched or lossy scream tests, dropping what running versions or remaining offboarding steps still need, locking or saturating healthy neighbors during destruction, or improvising fixes after accidental destructive harm. *Overshoots:* gating removals that version control restores cheaply, parking reversible kill switches and standbys indefinitely with no expiry, or treating a clean revert during reversible staging as a destructive incident.
+*Falls short:* hard-deleting live surfaces with no reversible stage, running unwatched or lossy scream tests, dropping what running versions or remaining offboarding steps still need, or triggering cascading deletes, foreign-key locks or dead-man alert storms against healthy neighbors. *Overshoots:* gating removals that version control restores cheaply, parking reversible kill switches and standbys indefinitely with no expiry, or treating a clean revert during reversible staging as a destructive incident.
 
-Why: deletion is the one step without an undo, so verified target identity, unchained consent, cut order, blast safety and a held reversible stage decide whether a surprise costs minutes or a restore from backup — while endless staging leaves zombies behind and panic fixes compound real harm.
+Why: deletion is the one step without an undo, so cut order, teardown blast safety and a held reversible stage decide whether a surprise costs minutes or a restore from backup — while endless staging leaves zombies behind.
 
 **Desirable**
 
-- **Target-pinned consent:** before live disablement or a probe, and separately before irreversible removal — even when usage is confirmed zero or on cold resumption after a hold — confirms exact environment, account, region, resource identity and competing reconcilers, surfaces what remains unproven alongside what becomes irreversible, and obtains fresh, explicit, unchained user consent, supplying ready-to-run target-pinned cut and undo commands when controls are user-only.
 - **Reversible-first gate:** for live, shared, stateful or uncertain targets, places irreversible destruction behind a bounded, held reversible stage so hidden callers or regressions surface while retreat stays instant, naming an owner and dismantling trigger whenever staging outlasts the session and skipping staging for cheap-to-restore local dead code.
 - **Scream test:** where passive proof still leaves doubt on a live surface whose failure is detectable, recoverable and bounded, runs a consented, actively watched reversible disablement so hidden callers surface while restoring stays instant.
 - **Reverse-order cut:** detaches producers, triggers and schedules, updates or silences dead-man alerts, drains in-flight work and waits out rolling deploys and caches before cutting backing stores — keeping admin or SSO access alive until dependent offboarding finishes.
-- **Blast-safe destruction:** runs heavy drops, bulk purges, foreign-key removals and policy revocations throttled and lock-safe so shared databases, queues, buckets and healthy neighbors stay unaffected.
-- **Reversible restore:** during a reversible stage or scream test, restores immediately if a live caller or regression surfaces and takes the surfaced caller to the user without waving it off or treating a clean revert as a destructive incident.
-- **Harm halt:** if accidental destructive harm, collateral neighbor breakage or unintended data loss occurs mid-teardown, halts teardown at once, preserves volatile signals and exact deleted-versus-remaining state, and hands off active containment or live state repair rather than improvising fixes.
+- **Reversible restore:** during a consented reversible stage or scream test, restores immediately under the agreed trigger if a live caller or regression surfaces and takes the surfaced caller to the user without waving it off or treating a clean revert as a destructive incident — reserving immediate halt-and-handoff for accidental destructive harm.
 
 **Undesirable**
 
-- **Unpinned or chained cut:** executing a live disablement or irreversible removal against an unverified environment, account, region or resource, or chaining irreversible destruction off an earlier disablement, soak or plan approval — even when usage looks confirmed zero.
 - **Cold-turkey deletion:** hard-deleting a live, shared, stateful or uncertain endpoint, queue, table, credential or flag with no reversible stage where reversible disablement was viable.
 - **Unheard scream:** running a scream test unwatched, on a silent, async-lossy or high-harm surface, while a reconciler silently reverts it, or waving off a surfaced caller instead of restoring and taking it to the user.
 - **Deletion skew:** dropping a column, config key, secret, queue or admin credential while running versions, replicas, cached clients or remaining offboarding steps still depend on it.
-- **Teardown blast:** triggering blocking DDL locks, unthrottled bulk purges, unintended cascading deletes or dead-man alert storms against healthy neighbors during destruction.
-- **Improvised rescue:** pressing on, patching live state ad hoc or treating accidental destructive harm like a reversible restore instead of halting teardown, preserving volatile signals and handing off containment or state repair.
+- **Teardown blast:** triggering blocking DDL locks, unintended cascading deletes, foreign-key stalls or dead-man alert storms against healthy neighbors during destruction.
 - **Reversible limbo:** parking kill switches, disabled services, standbys or brownout states indefinitely with no owner or dismantling trigger so they accrue spend and zombie complexity.
 - **Ceremonial staging:** forcing multi-stage disablement gates, scream tests or soak windows onto private dead code or cheap-to-restore local artifacts.
 

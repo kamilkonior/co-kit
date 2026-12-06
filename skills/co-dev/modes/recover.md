@@ -12,19 +12,21 @@ It falls short when recovery acts on view lag, scopes only tickets, misses copie
 
 - `../shared/fidelity.md`
 - `../shared/verification.md`
+- `../shared/crossing.md`
+- `../shared/retreat.md`
 
 #### Scoping
 
-Authoritative damage is confirmed and active bleeding surfaced early via read-safe checks, cohorts are bounded by evidence across onset and async stragglers, and every copy, escaped effect and expiring input is traced — without loading hot primaries, dumping sprawling queries, sweeping older debt or stalling while windows close.
+Authoritative damage is confirmed and active bleeding surfaced early via read-safe checks, cohorts are bounded by evidence across onset and async stragglers, and every copy, escaped effect and expiring input is traced — without loading hot primaries, sweeping older debt or stalling while windows close.
 
-*Falls short:* repairing view or replica lag, fixing only tickets, missing stragglers, copies or escaped effects, dumping sprawling queries on user-only operators, or letting active bleeding, expiring inputs or scheduled jobs worsen damage. *Overshoots:* scanning hot primaries, catching healthy records, chasing the last sliver while windows close, or sweeping in unrelated older debt.
+*Falls short:* repairing view or replica lag, fixing only tickets, missing stragglers, copies or escaped effects, or letting active bleeding, expiring inputs or scheduled jobs worsen damage. *Overshoots:* scanning hot primaries, catching healthy records, chasing the last sliver while windows close, or sweeping in unrelated older debt.
 
 Why: missed records resurface in support and audits, while phantom targets, hot-primary scans or over-wide selection turn scoping itself into damage.
 
 **Desirable**
 
 - **Damage confirmation:** confirms authoritative live state is genuinely wrong — ruling out broken views or queries, stale replicas or self-healed lag — and surfaces active uncontained bleeding immediately.
-- **Blast radius:** bounds the damaged set by evidence over authoritative data rather than complaints across onset and when new writes plus async stragglers stopped, stratified into distinct damage cohorts via replicas, offline exports or bounded indexed checks — tight and ready to run when access is user-only.
+- **Blast radius:** bounds the damaged set by evidence over authoritative data rather than complaints across onset and when new writes plus async stragglers stopped, stratified into distinct damage cohorts via replicas, offline exports or bounded indexed checks.
 - **Precision and recall:** checks selection both ways against an independent signal — event log, processor records or invariant check — exposing missed damaged rows and caught healthy ones.
 - **Data lineage:** traces damage into every copy and consequence — replicas, caches, indexes, warehouses, downstream consumers and escaped charges, emails, webhooks or partner state.
 - **Perishable sources:** checks early for expiring backups, logs, dead-letter queues, processor records or dispute windows — and scheduled jobs about to consume bad state — preserving inputs and gating consumers before slow digging loses them.
@@ -33,7 +35,6 @@ Why: missed records resurface in support and audits, while phantom targets, hot-
 
 - **Phantom damage:** launching live repair over a broken query, stale replica, transient cache lag or self-healed retry without confirming authoritative state is wrong.
 - **Hot-primary scan:** running heavy unindexed scoping or verification scans on hot primaries instead of read-safe replicas, offline exports or bounded indexed checks.
-- **Query dump:** handing a user-only operator vague inspection asks or sprawling query checklists instead of tight, load-safe, ready-to-run checks.
 - **Streetlight effect:** scoping only what is easiest to see — tickets, the primary table or the obvious window — while derived copies, escaped effects and slow-built damage stay dark.
 - **Friendly fire:** widening selection until it catches healthy records, legitimate concurrent writes or already-repaired rows so the correction itself causes damage.
 - **Decay paralysis:** chasing certainty on the last sliver while customers stay wronged, writes pile onto damaged rows and retention or dispute windows close.
@@ -91,25 +92,20 @@ Why: unguarded internal writes fuse a repair bug into the original fault, while 
 
 #### Execution
 
-Live internal writes cross only on verified target and actor scope, realistic rehearsal, explicit preview consent and separate canary confirmation before throttled batches — with exact runnable commands for user-only operators and clean halt-and-escalate on divergence or live harm — without chaining gates or imposing multi-gate ceremony on cheap derived refreshes.
+Live internal writes cross only after realistic rehearsal, an explicit counts-and-deltas preview separate from policy agreement, and separate canary confirmation before rate-capped, checkpointed batches — without imposing multi-gate ceremony on cheap derived refreshes.
 
-*Falls short:* running unpreviewed, unpinned or mid-run edited writes, treating policy agreement as write consent or chaining canary sign-off into full backfill, handing operators vague commands, saturating live tables or pressing past abort limits. *Overshoots:* imposing multi-gate preview-and-canary approvals on cheap, load-safe derived refreshes, or aborting over expected pre-accounted no-ops.
+*Falls short:* running unpreviewed console writes or mid-run script edits, or skipping a canary slice before scaling authoritative backfills. *Overshoots:* imposing multi-gate preview-and-canary approvals on cheap, load-safe derived refreshes.
 
-Why: execution momentum turns policy alignment or canary previews into unapproved full-table writes, while vague operator steps and abort overrides compound live damage.
+Why: execution momentum turns policy alignment or untested scripts into blind full-table writes, while multi-gate ceremony stalls unambiguous derived refreshes.
 
 **Desirable**
 
-- **Target-pinned preview:** verifies target environment, shard and least-privilege actor, rehearses against production-shaped constraints and skew, and puts exact counts, value deltas and samples in view for explicit consent separate from policy agreement — supplying exact ready-to-run preview, execution and undo commands with expected readouts when datastores are user-only.
+- **Delta preview:** rehearses against production-shaped constraints and skew, putting exact counts, value deltas and samples in view for explicit write consent separate from policy agreement.
 - **Canary batch:** proves a cheap canary slice and confirms real outcomes with the user as a separate hold point before scaling to rate-capped, checkpointed batches — skipping multi-gate canary choreography on cheap, load-safe derived refreshes once the user agrees to rebuild.
-- **Abort threshold:** sets abort limits on unexpected divergence, error spikes, lock waits, lag or live degradation before running — halting cleanly with exact checkpoint state without tripping on expected pre-accounted no-ops, and escalating live harm immediately.
 
 **Undesirable**
 
-- **Blind surgery:** running unreviewed console writes, unpreviewed live SQL or mid-run script edits — or targeting an unverified environment, shard or actor — without a dry-run diff of counts, deltas and samples.
-- **Gate chaining:** treating remedy policy agreement as permission for live writes, or chaining dry-run or canary approval straight into full production backfills without confirming canary results.
-- **Hand-wavy repair:** giving a user-only operator vague repair prose, unpinned commands or hand-wavy undo steps to translate under pressure.
-- **Repair stampede:** running unthrottled backfills, replays or cache flushes that lock hot tables, spike replication lag, exhaust connection pools or trigger load outages.
-- **Abort override:** pressing past abort limits on divergence or live degradation, or failing to escalate containment when a repair harms production.
+- **Blind surgery:** running unreviewed console writes, unpreviewed live SQL or mid-run script edits without a dry-run diff of counts, deltas and samples.
 - **Approval theater:** imposing multi-gate preview-and-canary approvals on cheap, load-safe derived-store refreshes with no customer impact.
 
 #### Make-whole
@@ -123,7 +119,7 @@ Why: money, messages and partner mutations leaving the system cannot roll back �
 **Desirable**
 
 - **Internal-first order:** reconciles authoritative internal state before irreversible external actions or notices — allowing urgent pre-settlement voids once primary truth holds, without blocking on slow downstream analytics rebuilds.
-- **Compensating transaction:** answers escaped effects with an opposite action — refund, credit, void or reversal — paced to partner limits and explicitly approved by the user knowing it is irreversible, supplying exact target-pinned, idempotency-keyed payloads when partner consoles are user-only.
+- **Compensating transaction:** answers escaped effects with an opposite action — refund, credit, void or reversal — paced to partner limits and explicitly approved by the user knowing it is irreversible.
 - **Exactly-once:** keys every external compensation and partner replay for idempotency and counts every channel that may have made a party whole — repair scripts, support refunds, chargebacks and partner fixes — in one remediation ledger.
 - **Targeted notice:** sends customer or partner corrections only to confirmed affected parties, matching settled reality rather than pending actions.
 
@@ -144,7 +140,7 @@ Why: unverified repairs hide cross-store drift, careless unwinds reopen live fau
 
 **Desirable**
 
-- **Closed accounting:** proves value-level convergence via independent, read-safe checks — tight and ready to run when user-only — across primary stores, derived copies, partners and untouched neighbors, accounting for every scoped record across repaired, compensated, quarantined or written-off, or closing at an owned settlement checkpoint.
+- **Closed accounting:** proves value-level convergence via independent, read-safe checks across primary stores, derived copies, partners and untouched neighbors, accounting for every scoped record across repaired, compensated, quarantined or written-off, or closing at an owned settlement checkpoint.
 - **Bounded custody:** records policy rulings, landed changes and owned residuals, unwinds repair-scoped pauses and suppressed hooks in safe order once convergence holds without lifting active fault-containment overrides until the fault is fixed, and binds kept before-images and staging tables to an owner and retention expiry.
 - **State-only boundary:** keeps recovery strictly to live state via disposable interventions, handing off stopping the fault, root-cause diagnosis, permanent code fixes, schema shifts and prevention cleanly to the user.
 
