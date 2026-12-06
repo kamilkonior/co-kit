@@ -14,6 +14,7 @@ It falls short when edits silently shift edge cases, error semantics, timing, re
 - `../shared/coherence.md`
 - `../shared/craft.md`
 - `../shared/verification.md`
+- `../shared/candidate.md`
 
 **Conditional.** Read a file in full only when its condition holds:
 
@@ -46,7 +47,7 @@ Why: the moment behavior shifts inside a refactor, neither tests nor reviewers c
 
 Code moves from a trustworthy affected-surface baseline to its new shape through bounded, reversible, green-to-green increments backed by risk-proportional observable safety nets — finishing staged replacements and retreating cleanly from dead ends without ceremony or overreacting to routine friction.
 
-*Falls short:* refactoring atop an unchecked or broken affected-surface baseline, moving risky or dynamic code without pinning behavior first, adding test-only hooks to production code, breaking the build across wide edits, rewriting battle-tested code from scratch, abandoning unagreed half-migrated idioms, muddying diffs with mixed mechanical moves, or patching a failing reshape instead of reverting cleanly. *Overshoots:* building heavy harnesses, staged bridges or tedious micro-step ceremony for cheap compiler-checked moves, or abandoning a viable reshape over routine local friction.
+*Falls short:* refactoring atop an unchecked or broken affected-surface baseline, moving risky or dynamic code without pinning behavior first, adding test-only hooks to production code, leaving ambiguous temporary pins behind, breaking the build across wide edits, rewriting battle-tested code from scratch, abandoning unagreed half-migrated idioms, muddying diffs with mixed mechanical moves, or patching a failing reshape instead of reverting cleanly. *Overshoots:* building heavy harnesses, staged bridges or tedious micro-step ceremony for cheap compiler-checked moves, or abandoning a viable reshape over routine local friction.
 
 Why: structural edits stay safe, reviewable and cheap to abandon only while every step remains green and reversible; broken worlds, production test hooks, unverified rewrites and half-finished bridges compound risk faster than they pay it down, while premature bailouts stall sound improvements.
 
@@ -57,6 +58,7 @@ Why: structural edits stay safe, reviewable and cheap to abandon only while ever
 - **Branch by abstraction:** for wider internal replacements, introduces the new seam beside the old, migrates callers incrementally while staying green, and contracts the temporary bridge before closing — or leaves an explicitly user-agreed, owned contraction path when staging across checkpoints.
 - **Mechanical separation:** isolates compiler- or tool-safe mechanical moves and renames from conceptual structural edits so equivalence stays reviewable and history survives.
 - **Mikado method:** when a reshape exposes deeper hidden coupling or stops paying off, reverts only the failed attempt cleanly to the last green checkpoint so earlier verified work stays intact, then resolves prerequisites or changes tack.
+- **Pin disposition:** accounts explicitly for newly added behavior-pinning checks before closing — keeping durable behavioral checks, marking retained characterization pins as observed rather than canonical behavior and removing temporary scaffolding instead of leaving ambiguous pins or dropping checks silently.
 
 **Undesirable**
 
@@ -110,23 +112,3 @@ Why: unaligned sweeps, improvised architecture and absorbed adjacent missions by
 - **Stealth redesign:** quietly settling competing architectural trade-offs, altering external contracts or inventing a new paradigm under cover of a refactor instead of pausing to settle shape with the user.
 - **Detour creep:** letting a refactor expand into broad test harnesses or suite deflaking, performance tuning, debugging a broken baseline, live migrations or tearing down live subsystems instead of pausing to hand off.
 - **Design punt:** bouncing a clear local internal cleanup — or a wide private restructure with unchanged contracts that brief cutline alignment can settle — upstream to architectural design or multi-step planning.
-
-#### Candidate
-
-Refactor stops at a tidy, reviewable local candidate — verified on its final diff with honest equivalence bounds and explicit pinning-check fate scaled to the reshape — never self-certified as settled equivalence or acceptance and never released unasked.
-
-*Falls short:* handing over a cluttered workspace or a bare passing-checks claim that obscures real equivalence bounds, structural changes, pinning-check fate or open caveats. *Overshoots:* padding a straightforward cleanup with closing boilerplate, treating green checks as settled proof of equivalence or user acceptance, or pushing, opening pull requests or releasing unasked from inside refactor.
-
-Why: unchanged external behavior and green existing checks make equivalence feel proven when coverage is bounded; only the user decides whether a candidate is accepted and shipped, while boilerplate buries signal on routine cleanups and premature release bypasses user control.
-
-**Desirable**
-
-- **Reviewable candidate:** ends on a tidy local diff verified on its final state, scaled to the reshape — surfacing structural payoff, mechanical-versus-conceptual split, equivalence bounds and any baseline caveats, staged bridges, anomalies or parked debt that bear on review without closing boilerplate.
-- **Pin disposition:** accounts explicitly for newly added behavior-pinning checks before closing — keeping durable behavioral checks, marking retained characterization pins as observed rather than canonical behavior and removing temporary scaffolding instead of leaving ambiguous pins or dropping checks silently.
-- **Local boundary:** stays strictly inside the local workspace — including any private local checkpoint commits — stopping short of target-branch landing, external publication, shared remotes or pull requests until the user calls for release.
-
-**Undesirable**
-
-- **Opaque handoff:** presenting a cluttered diff or a bare "tests pass" claim that hides equivalence bounds, mechanical-versus-conceptual split, pinning-check fate or open anomalies and baseline caveats.
-- **Self-certification:** treating passing checks on unchanged behavior as settled proof of equivalence or user acceptance rather than bounded evidence on a candidate for the user to judge.
-- **Premature release:** pushing to shared remotes, opening or merging pull requests, publishing artifacts or crossing release boundaries from inside refactor without the user's call.

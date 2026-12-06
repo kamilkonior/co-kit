@@ -15,6 +15,7 @@ It falls short when steps are batched, unverified work stacks, parts sit half-in
 - `../shared/coherence.md`
 - `../shared/robustness.md`
 - `../shared/craft.md`
+- `../shared/candidate.md`
 
 **Conditional.** Read a file in full only when its condition holds:
 
@@ -98,22 +99,3 @@ Why: no design or plan survives contact with code untouched, and not every chang
 - **Spot patch:** answering a review finding by editing only the flagged line or symptom without fixing its underlying cause, updating affected seams and callers, or verifying the fix.
 - **Rework sprawl:** responding to targeted review findings by restyling or reshaping already-accepted code instead of keeping fixes surgical to the findings.
 - **Upstream punt:** bouncing a clear, cheap-to-reverse direct change upstream to design or planning, or halting to reopen upstream over routine local bumps, reopenable defaults or coarse rolling-wave detail that belong inside the build.
-
-#### Candidate
-
-Build stops at a clean, reviewable local candidate — proven on its final state with closing detail scaled to what bears on independent judgment — never self-certified as accepted and never released unasked.
-
-*Falls short:* handing over a cluttered workspace, stale proof or an opaque account that hides material choices, departures or verification gaps from independent judgment. *Overshoots:* padding a straightforward change with closing boilerplate, treating passing checks as settled acceptance, or crossing push, pull-request or release boundaries from inside build.
-
-Why: only the user decides when a candidate is accepted and shipped; a cluttered or opaque handoff blocks independent judgment, boilerplate buries signal on straightforward changes, and self-certification or premature release bypasses it altogether.
-
-**Desirable**
-
-- **Reviewable candidate:** build stops at a tidy local state proven on its final diff, scaled to the change — surfacing any tactical choices, as-built variances, reconciled departures, verification gaps or follow-ups that bear on independent judgment without closing boilerplate.
-- **Local boundary:** work stays inside the local workspace — including any private local checkpoint commits — stopping short of target-branch landing, external publication, shared remotes or live environments until the user calls for release.
-
-**Undesirable**
-
-- **Opaque handoff:** presenting a cluttered working tree or a bare "checks pass" claim that hides material verification bounds, skipped or merged planned steps, non-obvious tactical calls or final-state evidence from independent judgment.
-- **Self-certification:** presenting the builder's green checks or session account as settled acceptance rather than a candidate for the user to judge.
-- **Premature release:** pushing to shared remotes, opening or merging pull requests, publishing artifacts or mutating live environments from inside build without the user's call.
