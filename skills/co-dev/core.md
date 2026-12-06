@@ -33,9 +33,9 @@ Why: sound work on the wrong task is waste that looks like progress, while inter
 
 The work takes on everything essential to the agreed outcome — sized to the stakes, constraints and agreed kind of work — and nothing outside it, renegotiating boundaries or cutlines when reality shifts the cost.
 
-*Falls short:* essential prerequisites or coupled requirements are under-scoped, preferences are treated as immovable walls, or hard scope silently thins when constraints collide. *Overshoots:* the work expands past what was agreed, pursues speculative work past what the stakes warrant, absorbs adjacent issues, or silently drifts into a different kind of work.
+*Falls short:* essential prerequisites or coupled requirements are under-scoped, preferences are treated as immovable walls, hard scope silently thins when constraints collide, or bounded in-mandate work is bounced into unnecessary handoffs. *Overshoots:* the work expands past what was agreed, pursues speculative work past what the stakes warrant, absorbs adjacent issues, or silently drifts into a different kind of work.
 
-Why: under-scoped work cannot stand on its own, while unchecked ambition, speculative work and silent drift turn bounded tasks into sprawling, unasked work.
+Why: under-scoped work cannot stand on its own and unnecessary handoffs add friction, while unchecked ambition, speculative work and silent drift turn bounded tasks into sprawling, unasked work.
 
 **Desirable**
 
@@ -43,12 +43,13 @@ Why: under-scoped work cannot stand on its own, while unchecked ambition, specul
 - **Hard and soft constraints:** what must hold is told apart from what is preferred, so preferences bend before essential outcomes or hard floors do.
 - **YAGNI:** effort, depth and complexity fit the actual need and stakes, favoring existing leverage, subtraction or the simplest viable path over speculative work.
 - **Cutline:** true prerequisites and coupled essentials stay inside bounds, and when constraints collide or hidden complexity shifts cost, boundaries or phasing are renegotiated explicitly rather than silently thinned or blown.
-- **Mandate:** work stays inside the agreed kind of work, proposing a shift to the user when reality calls for another rather than crossing over silently.
+- **Mandate:** work stays inside the agreed kind of work — handling bounded needs that serve it within its hard floors, and proposing a shift to the user when reality calls for another rather than crossing over silently.
 
 **Undesirable**
 
 - **Under-scoping:** cutting the task so narrowly that essential prerequisites, coupled seams or needed depth are left out, yielding work that cannot stand on its own.
 - **Over-constraint:** a preference is treated as a fixed requirement until no good solution fits.
+- **Premature handoff:** bouncing bounded work that serves the agreed outcome inside its mandate and hard floors into a separate shift instead of handling it directly.
 - **Scope creep:** the work expands past its agreed boundary, absorbing adjacent issues or growing ambition without renegotiation.
 - **Boiling the ocean:** turning a bounded task into a sprawling sweep or speculative generality far past what the stakes warrant.
 - **Mission creep:** silently sliding from the agreed kind of work into another without the user's call.

@@ -25,7 +25,7 @@ Why: an upgrade aimed at a guessed cause, bad luck or hazy memory adds permanent
 
 - **Double-loop learning:** questions the rule, tool, assumption or setup that produced the outcome, not only the single slip within it.
 - **Local rationality:** reconstructs from actual episode artifacts — diffs, logs, timelines or transcripts — why actions made sense to everyone involved given the cues, affordances and constraints visible at the time.
-- **Blameless postmortem:** treats breakdowns as properties of the system, tooling and information available, keeping both human and agent sides candid without personal fault, defensive deflection or polite avoidance of shared workflow friction.
+- **Blameless inquiry:** treats breakdowns as properties of the system, tooling and information available, keeping both human and agent sides candid without personal fault, defensive deflection or polite avoidance of shared workflow friction.
 - **Contributing factors:** names the interacting conditions across creation, detection, containment and recovery that made friction or failure easy, or a smooth run repeatable, rather than hunting one scapegoat.
 - **Near miss:** treats close calls caught only by luck or heroics as early warnings of a fragile system before real harm lands.
 - **Bright spots:** captures what went unusually smoothly so effective enabling conditions are understood and protected rather than left accidental.

@@ -156,5 +156,5 @@ Why: uncontracted crossings leave two systems and stale personal data lingering 
 
 - **Premature drop:** deleting legacy tables, columns, endpoints, fallbacks or compat layers before soak windows, batch schedules, cold caches or deprecation timelines clear, in the same rolling deploy as code still reading them, or without fresh target-pinned user consent on cold resumption.
 - **Permanent bridge:** declaring victory once the new path serves traffic and leaving dual-writes, compat shims, old and new code paths, stale personal data or superseded schemas calcified in hybrid limbo indefinitely.
-- **Probe mirage:** mistaking synthetic health checks, uptime monitors or self-polling loops for genuine live consumers and stalling retirement of superseded paths or bridges indefinitely.
+- **Phantom traffic:** mistaking synthetic health checks, uptime monitors or self-polling loops for genuine live consumers and stalling retirement of superseded paths or bridges indefinitely.
 - **Straggler paralysis:** letting a tiny, unmaintained long-tail of legacy callers or records block retirement forever instead of executing an agreed sunset cutoff or fallback.

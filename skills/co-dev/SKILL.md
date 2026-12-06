@@ -56,7 +56,7 @@ These modes sit outside the delivery pipeline and are entered and left like any 
 | harden | bounded, proven survivability under real faults, abuse, overload and unattended operations, with happy-path capability unchanged | `modes/harden.md` |
 | document | durable, verified technical docs and scoped product or engineering artifacts — written, updated, consolidated or pruned — for a concrete future reader, with runtime behavior unchanged | `modes/document.md` |
 | review | a context-grounded critique, verdict and calibrated author-facing feedback on someone else's PR, patch or RFC | `modes/review.md` |
-| decommission | safe, complete subtraction with no replacement — retiring dead code, stale flags, endpoints, tables or services across every layer | `modes/decommission.md` |
+| decommission | safe, complete subtraction with no replacement work in scope — retiring dead code, stale flags, endpoints, tables, services or already-superseded legacy surfaces across every layer | `modes/decommission.md` |
 | recover | wrong live state made right again — corrupted records repaired, escaped effects compensated, dropped work replayed — exactly once, with proof and a record | `modes/recover.md` |
 | grill | interactive pressure-testing of their own idea, design, architecture, proposal or plan until its assumptions, contradictions, failure modes and unmade decisions stand coherent and owned before committing | `modes/grill.md` |
 
