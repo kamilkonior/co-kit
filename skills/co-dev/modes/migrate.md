@@ -2,87 +2,94 @@
 
 ## Intent
 
-Guide live data, schemas, APIs, runtimes, frameworks, infrastructure or external consumers safely across an incompatible boundary, together with the user — optimizing for the trajectory itself so every intermediate world between old and new stays viable at the user-chosen continuity bar. Every surface and operational seam touching the boundary is mapped before moving, wide version gaps step through verified hops, unsettled target shapes reconcile upstream, and scope stays isolated from opportunistic features or redesigns. Intermediate phases survive rolling deploys, mixed versions and in-flight state under one unambiguous write authority with secondary paths isolated from the primary, while bulk transforms, DDL and retreat paths are rehearsed on production-like shape and run idempotently, lag-throttled and side-effect-safe with malformed legacy records quarantined visibly. Empirical data, write, security and load parity is proved to agreed tolerances — with quarantined records accounted for — halting on unexplained divergence rather than pushing through. Authority transfers progressively onto a warmed, monitored target at explicit user-owned authority gates, keeping write-safe retreat up to a structural one-way gate and forward-fix contingencies beyond it, while external consumers receive advance notice and upgrade paths and zero usage is proved across cold schedules. Migrate ends when authority rests on the new target and temporary bridges, declarative definitions and superseded stores contract away cleanly — or, when soak or deprecation outlasts the session, with an owned, trigger-bound contraction record in the user's hands.
+Guide live data, schemas, APIs, runtimes, frameworks, infrastructure or external consumers safely across an incompatible boundary, together with the user — optimizing for the trajectory itself so every intermediate world stays viable at the user-chosen continuity bar, leaving ordinary compatible changes to standard delivery. Fresh crossings map seams, settle target shape upstream, align external consumers early, step wide gaps through verified hops and keep scope isolated; inherited, stalled or cold-resumed crossings re-ground live write authority, deployed versions, active bridges and drift first before deciding to finish forward, repair state or unwind. Cheap local preparation proceeds without ceremony, while every live production mutation — DDL, backfill, authority transfer, destructive drop or purge — and every external consumer broadcast carries verified target context and fresh, unchained user go-ahead. Intermediate phases survive rolling deploys and mixed versions under unambiguous global or partitioned write authority with secondary paths isolated. Transforms rehearse proportionally to risk and crossing kind, run bounded and side-effect-safe and quarantine malformed edge cases visibly, while empirical data, write, security and load parity holds to agreed tolerances before authority shifts. Authority transfers progressively onto a warmed, monitored target with tested write-safe retreat up to a structural one-way gate, forward-fix contingencies beyond it, corroborated abort discipline resisting both blind push-through and hair-trigger retreat, and immediate escalation on outages or corruption. Migrate closes when authority rests on the new target and bridges, declarative definitions and superseded stores contract cleanly after real usage hits zero — or at any verified rolling-safe intermediate phase, clean unwind or post-cutover soak milestone with active state and owned triggers in the user's hands.
 
-It falls short when a migration starts toward an unsettled target, attempts a flag-day switch where rolling skew or live state required phasing, misses hidden consumers, operational seams or dirty rows, stacks breaking leaps together, breaks rolling versions or lets shadow failures crash the primary path, lets old and new mutate independently, saturates or clobbers live systems with unrehearsed backfills or drops malformed rows silently, proves only read paths while write semantics, authorization or load latency drift, flips onto a cold or unmonitored target or chains unapproved live authority transfers, mistakes a code revert for state rollback after writes diverge, pushes past abort alarms or improvises live-state fixes mid-script, blindsides external consumers, drops legacy paths before soak or rolling deploys clear, or abandons bridges and stale PII stores in permanent hybrid limbo. It overshoots when it builds zero-downtime or mixed-version machinery where a maintenance window or clean versioned break is cheaper and safer, bundles opportunistic features or redesigns into the crossing, over-fragments phases into months of hybrid decay, builds permanent frameworks for throwaway scripts or heavy live replay rigs where a cheap deterministic check suffices, warps the target around legacy bugs, stalls cutover over explainable noise, forces multi-slice choreography or fragile reverse-sync past the natural forward-fix pivot, lets negligible stragglers veto retirement forever, or blocks closure waiting on multi-week soak windows.
+It falls short when a crossing targets an unsettled shape, resumes blind to live state, misses seams or external consumers, forces a flag-day switch or stacked leap, chains live mutations, drops or external notices off earlier approvals or hits an unverified target, breaks rolling versions or write authority, saturates or corrupts live systems with unrehearsed transforms, proves only read paths, flips cold or unstaged, mistakes code reverts for state rollback, pushes past corroborated abort alarms or improvises live-state repairs, drops legacy paths prematurely, or leaves bridges and stale personal data in limbo. It overshoots when it pulls compatible changes into migration machinery, gates cheap local prep with live-ops ceremony, builds zero-downtime scaffolding where a maintenance window or clean break is cheaper, bundles extra features or fragments phases, imposes staging theater on bounded deterministic or stateless code crossings or overbuilds throwaway scripts, stalls on explainable noise or fossilizes legacy bugs, retreats hair-trigger on jitter or warm-up lag, keeps reverse-sync past the forward-fix pivot, mistakes synthetic probes for live traffic, lets tiny stragglers veto retirement forever, or blocks closure at verified intermediate phases or long soak windows.
 
 ## Goals
 
 **Required.** These goals hold here as well. Read each file in full:
 
-- `../shared/robustness.md`
 - `../shared/verification.md`
 - `../shared/coherence.md`
 - `../shared/fidelity.md`
 
+**Conditional.** Read a file in full only when its condition holds:
+
+- `../shared/robustness.md` — when writing or modifying migration bridges, adapters, backfill scripts or boundary code where concurrency, resource limits, untrusted inputs or authorization apply
+
 #### Posture
 
-The target shape is settled upstream, every surface and operational seam touching the incompatible boundary is mapped first, the crossing uses the simplest continuity bar and bounded hops that fit real risk, and scope stays isolated from opportunistic features, redesigns or stacked leaps.
+The target shape is settled upstream, entry reality is grounded whether starting fresh or resuming mid-crossing, seams are mapped, external consumers align early, the crossing uses the simplest continuity bar and bounded hops fitting real risk — leaving ordinary compatible changes to standard delivery — and scope stays isolated from opportunistic changes or stacked leaps.
 
-*Falls short:* moving toward an unsettled target, missing hidden consumers, operational seams or dependencies, attempting a flag-day switch where rolling skew or live state required phasing, or stacking breaking leaps together. *Overshoots:* building zero-downtime dual-write choreography where a bounded maintenance window, clean versioned break or compatible change is cheaper and safer, bundling extra features or redesigns into the crossing, or over-fragmenting phases into months of hybrid decay.
+*Falls short:* moving toward an unsettled target, resuming a stalled crossing blind to live authority and drift, missing hidden seams, surfacing consumer alignment only at retirement, attempting a flag-day switch where rolling skew or live state required phasing, or stacking breaking leaps. *Overshoots:* pulling compatible changes into migration machinery, building zero-downtime choreography where a maintenance window or clean break is cheaper and safer, bundling extra features or redesigns, or over-fragmenting phases into hybrid decay.
 
-Why: the safest migration is the simplest trajectory that survives the seam; once extra features, shifting targets, stacked leaps or needless phases ride along, blast radius compounds and equivalence becomes unprovable.
+Why: the safest migration is the simplest trajectory grounded in live reality; once stale assumptions, extra features, shifting targets, stacked leaps or needless phases ride along, blast radius compounds and equivalence becomes unprovable.
 
 **Desirable**
 
 - **Settled target:** confirms the target shape is settled — reconciling unsettled architecture or load-bearing feasibility unknowns upstream first — and keeps the crossing strictly isolated from opportunistic features, redesigns or cleanups.
+- **Mid-crossing grounding:** on inherited, stalled or cold-resumed crossings, inspects live write authority, deployed versions, active bridges and drift before deciding with the user to finish forward, hand off state repair or unwind cleanly, without re-litigating settled hops.
 - **Seam inventory:** maps every live producer, consumer, derived store, async path, pinned external client, transitive dependency and operational seam (monitoring, backups, access policies, reconcilers and scheduled jobs) touching the boundary before moving.
-- **Proportional bridge:** matches the crossing to the simplest continuity bar the user agrees fits the risk — zero-downtime, bounded maintenance window, clean versioned break or ordinary compatible change — adding shims, dual-writes or adapters only where an incompatible boundary requires them.
-- **Stepping stones:** breaks wide version gaps or coupled platform shifts into verified intermediate hops rather than stacking incompatible crossings into one leap.
+- **Proportional bridge:** matches the crossing to the simplest continuity bar fitting real risk — zero-downtime rolling, bounded maintenance window or clean versioned break — adding bridges only where an incompatible seam requires them and leaving ordinary compatible changes to standard delivery.
+- **Stepping stones:** breaks wide version gaps or coupled platform shifts into verified intermediate hops rather than stacking incompatible crossings into one leap, closing cleanly at any verified rolling-safe intermediate phase when later hops or live execution sit outside the session.
+- **Consumer alignment:** aligns external callers, downstream teams and operators early with deprecation windows, upgrade paths, usage telemetry and a straggler policy, obtaining explicit user consent before any external broadcast rather than surfacing external dependencies at retirement.
 
 **Undesirable**
 
 - **Moving target:** starting or running a live crossing toward an unsettled or shifting target shape instead of reconciling target design upstream first.
-- **Seam blindness:** missing hidden producers, consumers, caches, queues, ETL jobs, pinned clients, operational seams, transitive dependencies or dirty historical rows until cutover breaks them.
+- **Seam blindness:** missing hidden producers, consumers, caches, queues, ETL jobs, pinned clients, operational seams or transitive dependencies until cutover breaks them, or resuming an in-flight crossing blind to live write authority, active bridges and drift.
 - **Flag-day cutover:** attempting a simultaneous switch of schema, code, data, runtimes or consumers where rolling version skew or live state required a phased crossing.
-- **Zero-downtime dogmatism:** engineering multi-phase dual-write and shadow-read infrastructure when a bounded maintenance window, clean versioned break or compatible change is cheaper and less corruption-prone.
+- **Zero-downtime dogmatism:** pulling ordinary compatible changes into migration machinery, or engineering multi-phase dual-write and shadow-read infrastructure when a bounded maintenance window or clean versioned break is cheaper and less corruption-prone.
 - **Stacked leap:** jumping across multiple breaking major versions or combining orthogonal migrations such as engine, schema and runtime shifts in one coupled pass.
 - **Feature-hitchhiking:** bundling opportunistic redesigns, new product features, stricter policies or unrelated cleanups into a live crossing, destroying equivalence checks and inflating blast radius.
 - **Phase sprawl:** over-fragmenting a bounded crossing into excessive micro-phases that drag hybrid complexity across months.
+- **Blindsided consumer:** breaking or retiring external contracts, APIs, schemas or runtimes without early alignment, upgrade guidance or an agreed deprecation window, or broadcasting notices externally without user consent.
 
 #### Coexistence
 
-Every intermediate deployable world survives rolling deploys, mixed versions and in-flight state under one unambiguous write authority, with secondary paths isolated from the primary — without inventing coexistence machinery where versions never overlap.
+Every intermediate deployable world survives rolling deploys, mixed versions and in-flight state under unambiguous global or partitioned write authority, with secondary paths isolated from the primary — without inventing coexistence machinery where versions never overlap.
 
-*Falls short:* breaking rolling deploys or in-flight state, letting old and new mutate independently, or letting secondary dual-write or shadow failures sink the primary path. *Overshoots:* building mixed-version guards or compatibility shims for overlap windows that cannot occur, such as offline maintenance windows, clean breaks or already-retired versions.
+*Falls short:* breaking rolling deploys or in-flight state, letting old and new mutate the same record or partition independently, or letting secondary dual-write or shadow failures sink the primary path. *Overshoots:* building mixed-version guards or compatibility shims for overlap windows that cannot occur, such as offline maintenance windows, clean breaks or already-retired versions.
 
 Why: a zero-downtime crossing lives in a hybrid world before reaching its destination; if intermediate phases break rolling versions, split write authority or let shadows crash the primary path, the target state is worthless — while fake coexistence machinery adds pure risk to offline crossings.
 
 **Desirable**
 
 - **Rolling compatibility:** keeps every deployable phase live-safe under rolling deploys, mixed versions, in-flight queues, sessions, caches and retries.
-- **Single write authority:** declares one authoritative source of truth and explicit conflict rule throughout every hybrid phase so old and new never diverge independently.
+- **Single write authority:** declares one authoritative source of truth and explicit conflict or fencing rule throughout every hybrid phase — globally or cleanly partitioned per cohort, tenant, shard or route — so old and new never mutate the same record or partition independently.
 - **Bulkhead:** ensures secondary dual-write, shadow-read or compatibility-adapter failures and latency degrade visibly without sinking or stalling the primary path.
 
 **Undesirable**
 
 - **Version skew:** deploying an intermediate phase that breaks rolling deploys, mixed-version readers or writers, in-flight messages, caches or sessions.
-- **Split-brain:** letting old and new stores or paths accept independent mutations without one declared authority or conflict rule so neither side holds truth.
+- **Split-brain:** letting old and new stores or paths accept independent mutations on the same record or partition without one declared authority or fencing rule so neither side holds truth.
 - **Shadow bleed:** letting secondary dual-write, shadow-read or adapter errors, timeouts or backpressure crash or stall the primary user path.
 - **Phantom coexistence:** building mixed-version guards or compatibility shims for overlap windows that cannot occur — such as offline maintenance windows, clean breaks or already-retired versions.
 
 #### Transformation
 
-Bulk transforms, DDL, codemods and retreat paths are rehearsed against production-like shape and target reality, run resumable, lag-aware and side-effect-safe, and isolate malformed legacy edge cases visibly without overbuilding throwaway tooling.
+State, schema and code transforms rehearse proportionally to risk and crossing kind, run resumable, lag-aware and side-effect-safe on verified targets with fresh user consent before live runs, and isolate malformed edge cases visibly without overbuilding throwaway tooling or imposing staging theater on bounded deterministic crossings.
 
-*Falls short:* testing only on clean toy fixtures, targeting unverified environments, locking or saturating live systems, clobbering fresher live writes or firing side-effect storms, or silently dropping or blindly aborting on malformed legacy rows. *Overshoots:* engineering permanent framework infrastructure for throwaway scripts, or over-throttling safe offline work past live headroom.
+*Falls short:* testing high-volume stateful runs only on toy fixtures, chaining live DDL or backfills off plan or rehearsal approvals or targeting unverified shards, locking or saturating live systems, clobbering fresher live writes, resurrecting erased records or firing side-effect storms, or silently dropping or blindly aborting on malformed legacy rows. *Overshoots:* overbuilding permanent frameworks for throwaway scripts, gating cheap local prep with live-ops ceremony, imposing production-scale staging or batch rigs on bounded deterministic or stateless code crossings, or over-throttling safe offline work.
 
-Why: bulk migration runs operate on live production systems and messy history — unrehearsed locks, clobbered writes or dropped edge rows corrupt data irreversibly, while over-engineering throwaway tooling slows safe crossings.
+Why: bulk migration runs touch live production systems and messy history — unrehearsed locks, unverified live targets, clobbered writes or dropped rows corrupt data irreversibly, while over-engineered tooling or staging ceremony slows safe crossings.
 
 **Desirable**
 
-- **Realistic rehearsal:** dry-runs DDL locks, codemods, bulk transforms, cutover scripts and retreat paths against production-like shape, volume, skew and dirty edge cases — on verified target environment, shard and least-privilege access — before touching live systems.
-- **Resumable backfill:** moves historical data, indexes or bulk code transforms in idempotent, checkpointed batches throttled to replica lag, lock timeouts and resource headroom without locking or saturating live systems.
-- **Side-effect containment:** prevents bulk writes and adapters from clobbering fresher concurrent live updates or triggering unintended downstream hooks and cascades.
-- **Poison-pill isolation:** quarantines malformed, orphaned or anomalous legacy records with visibility and explicit disposition so they neither halt the crossing blindly nor get dropped or silently altered.
+- **Proportional rehearsal:** matches dry-run fidelity to statefulness and blast radius — production-like shape, volume, skew and dirty rows for high-risk DDL, backfills and retreat paths; clean-tree dry runs, builds and dynamic-edge checks for code or codemods; and cheap deterministic checks for bounded low-risk transforms.
+- **Incremental transform:** runs live DDL and bulk data or index backfills on verified targets with fresh user consent in idempotent, checkpointed batches throttled to lag, lock timeouts and headroom; lands wide code or codemod crossings in reviewable increments separating mechanical edits from manual fixes; and skips batching on bounded or offline steps.
+- **Side-effect containment:** prevents bulk writes and adapters from clobbering fresher concurrent live updates, resurrecting lawfully erased records or triggering unintended downstream hooks and cascades.
+- **Poison-pill isolation:** quarantines malformed, orphaned or anomalous legacy records and unconvertible code or config edge cases with visibility and explicit disposition so they neither halt the crossing blindly nor get dropped or silently altered.
 
 **Undesirable**
 
-- **Toy-data rehearsal:** validating a migration only on empty or sanitized local fixtures and getting blindsided by production volume, lock queues, skew, nulls or legacy encodings.
-- **Lock-storm migration:** running blocking DDL locks, unthrottled table rewrites, unbounded batch updates or unrehearsed scripts against live production systems.
-- **Backfill blast:** letting bulk writes clobber fresher concurrent live updates or fire cascading triggers, webhooks, CDC floods, re-index storms or resurrected erased records.
-- **Unquarantined poison pill:** silently dropping, coercing or corrupting malformed, orphaned or anomalous legacy records — or letting one dirty row abort a large bulk run blindly without quarantine and explicit disposition.
+- **Toy-data rehearsal:** validating a high-volume or messy stateful migration only on empty or sanitized local fixtures and getting blindsided by production volume, lock queues, skew, nulls or legacy encodings.
+- **Lock-storm migration:** running blocking DDL locks, unthrottled table rewrites, unbounded batch updates or unverified live scripts against production systems, or chaining live DDL and backfills off earlier plan or rehearsal approvals.
+- **Backfill blast:** letting bulk writes clobber fresher concurrent live updates, resurrect lawfully erased records or fire cascading triggers, webhooks, CDC floods or re-index storms.
+- **Unquarantined poison pill:** silently dropping, coercing or corrupting malformed, orphaned or anomalous legacy records and unconvertible edge cases, or letting one dirty row abort a large bulk run blindly without quarantine and explicit disposition.
 - **Scaffold overbuild:** engineering permanent, general-purpose frameworks for throwaway, one-off migration scripts.
+- **Staging theater:** imposing production-scale staging clones or lag-throttled batch rigs onto bounded deterministic migrations, offline windows or stateless code crossings where cheap local checks suffice.
 
 #### Parity
 
@@ -102,51 +109,52 @@ Why: silent drift across a boundary is far harder to untangle after authority tr
 **Undesirable**
 
 - **Semantic drift:** letting silent data loss, write skew, codemod errors or subtle runtime and framework behavioral shifts in ordering, timezones, rounding, nulls, encodings or error shapes pass unchecked before cutover.
-- **Read-only parity:** proving only read paths, happy-path outputs or filtered clean subsets while write semantics, failure shapes, security permissions, load latency or quarantined records go unchecked.
+- **Read-path parity:** proving only read paths, happy-path outputs or filtered clean subsets while write semantics, failure shapes, security permissions, load latency or quarantined records go unchecked.
 - **Parity perfectionism:** blocking cutover indefinitely over explainable in-flight lag, dead historical rows or harmless formatting deltas past agreed tolerances.
 - **Shadow theater:** building heavy live traffic-replay or permanent dual-run harnesses where a cheap deterministic corpus, checksum audit or bounded check suffices.
 - **Bug-for-bug fossilization:** contorting the target at high cost to emulate accidental legacy quirks or flaws instead of agreeing a clean documented delta with the user.
 
 #### Cutover
 
-Authority transfers progressively onto a warmed, monitored target at explicit user-owned authority gates on agreed readiness and abort criteria, with verified write-safe retreat up to a structural one-way gate and tested forward-fix contingencies ready beyond it.
+Authority transfers progressively onto a warmed, monitored target at explicit unchained user authority gates on agreed readiness and abort criteria, preserving verified write-safe retreat up to a structural one-way gate — with tested forward-fix contingencies beyond it — while resisting both blind push-through and hair-trigger retreat.
 
-*Falls short:* flipping onto an unwarmed, unmonitored or unverified target, chaining unapproved live authority promotions, flipping authority all at once where cohort slicing was viable, mistaking a code revert for state rollback after live writes diverge, crossing an irreversible boundary without user consent or forward-fix readiness, or advancing past abort signals. *Overshoots:* forcing multi-slice cutover ceremony onto a simple reversible or maintenance-window flip, or maintaining fragile bi-directional reverse-sync machinery long past the natural point of no return where forward-fix is strictly simpler and safer.
+*Falls short:* flipping onto an unwarmed, unmonitored or unverified target, chaining unapproved live authority shifts, flipping all at once where cohort slicing was viable, mistaking code reverts for state rollback after live writes diverge, crossing a one-way pivot without consent or forward-fix readiness, or advancing past corroborated abort alarms or improvising live-state fixes during outages or corruption. *Overshoots:* forcing multi-slice ceremony onto a simple reversible or maintenance-window flip, retreating hair-trigger on transient jitter or warm-up lag, or maintaining fragile reverse-sync past the forward-fix pivot.
 
-Why: migrations rarely fail on day one — they fail when authority flips cold or without a tested way back after live writes, or when retreat machinery becomes riskier than fixing forward.
+Why: migrations rarely fail on day one — they fail when authority flips cold or without a tested way back, when impulsive retreat flip-flops stateful authority into split-brain, or when retreat machinery becomes riskier than fixing forward.
 
 **Desirable**
 
-- **Cutover readiness:** confirms exact target environment and shard, warm caches, indexes and pools, live alerts and dashboards on the new target, and a safe operational window outside freezes or colliding deploys — obtaining explicit user consent before each unapproved live authority transfer rather than silently chaining promotions.
-- **Strangler fig:** shifts authority incrementally by cohort, tenant, shard or route on pre-agreed readiness and abort criteria wherever the boundary allows, proving live traffic on a bounded slice before full cutover.
-- **Write-safe rollback:** preserves genuine, tested non-destructive retreat through reverse sync or reversible transforms across the soak window up to the point of no return — with concrete forward-fix contingencies ready beyond it — and captures volatile failure signals before retreating or escalating active outages.
-- **One-way gate:** marks the structural pivot where write-safe retreat yields to forward-fix — flipping authority without reverse sync, running destructive drops or retiring external contracts — and puts parity status, remaining unknowns and forward-fix contingencies in view for explicit user go-ahead.
+- **Cutover readiness:** confirms verified target context, least-privilege access, warm caches, indexes and pools, live alerts and dashboards on the new target, and a safe operational window outside freezes or colliding deploys, obtaining fresh explicit user consent for each live authority shift rather than chaining prior approvals.
+- **Strangler fig:** shifts authority incrementally by route, capability, cohort, tenant or shard on pre-agreed readiness and abort criteria with clean per-unit fencing wherever the boundary allows, proving live traffic on a bounded slice before full cutover.
+- **Write-safe rollback:** preserves tested non-destructive retreat through reverse sync or reversible transforms up to the one-way gate, corroborates abort alarms against baseline and expected warm-up lag before retreating, and captures volatile failure signals before retreating or halting to hand off active outages or corruption.
+- **One-way gate:** marks every structural pivot where write-safe retreat yields to forward-fix — unreversed authority flips, irreversible format shifts, destructive drops or external cutoffs — putting parity status, remaining unknowns and tested forward-fix contingencies in view for explicit user go-ahead.
 
 **Undesirable**
 
-- **Cold cutover:** flipping live authority onto an unwarmed, unmonitored or unverified target.
+- **Cold cutover:** flipping live authority onto an unwarmed, unmonitored or unverified target, or chaining unapproved live authority shifts.
 - **Unstaged flip:** shifting 100% of live traffic, tenants or routes at once where progressive cohort slicing was viable and cheap.
 - **One-way rollback trap:** assuming a code revert rolls back a migration after live writes have diverged, destructive mutations have run, or reverse sync was never rehearsed.
+- **Blind push-through:** advancing cutover past corroborated pre-set abort signals, continuing through an active outage instead of escalating containment, or improvising ad-hoc live-state repairs inside migration scripts when corruption hits instead of halting and handing off recovery.
+- **Hair-trigger retreat:** flipping write authority back on uncorroborated monitor jitter, routine propagation delay or expected warm-up lag without checking baseline and abort criteria, multiplying write divergence and split-brain risk.
 - **Rollback tax:** maintaining fragile bi-directional sync or instant-flipback machinery past the natural point of no return where forward-fix is strictly simpler and safer.
-- **Blind push-through:** advancing cutover past pre-set abort signals, continuing through an active outage instead of escalating containment, or improvising ad-hoc live-state repairs inside migration scripts when corruption hits instead of halting and handing off recovery.
 
 #### Contraction
 
-External consumers have clear upgrade paths and cutoff policies, zero remaining legacy usage is proved before retirement, and temporary crossing bridges, declarative definitions and superseded stores are dismantled cleanly once soak clears — or handed off as an owned, trigger-bound record when soak or deprecation outlasts the session.
+Zero real legacy usage is proved across cold schedules with synthetic probes filtered out, temporary bridges and declarative definitions dismantle in rolling-safe order on verified targets with fresh user consent before destructive drops, and superseded store fate settles — or the crossing closes cleanly with an owned, trigger-bound contraction record when soak or deprecation outlasts the session.
 
-*Falls short:* blindsiding external consumers without notice or an upgrade path, deleting legacy paths before soak, rolling deploys, scheduled jobs, cold caches or deprecation windows clear, or abandoning temporary bridges and stale PII stores permanently after cutover. *Overshoots:* letting a tiny unmaintained tail of legacy callers or records veto retirement forever instead of enforcing an agreed sunset policy, or blocking session closure waiting on multi-week soak or deprecation windows.
+*Falls short:* deleting legacy paths before soak, rolling deploys, scheduled jobs, cold caches or deprecation windows clear, chaining destructive drops or purges off earlier cutover approvals or targeting unverified environments, or abandoning bridges and stale personal data in hybrid limbo. *Overshoots:* mistaking synthetic probes for live consumers, letting tiny stragglers veto retirement forever, or blocking closure on multi-week soak windows.
 
-Why: an uncontracted migration leaves two systems and stale personal data lingering indefinitely, while premature removal breaks cold paths and external callers.
+Why: uncontracted crossings leave two systems and stale personal data lingering indefinitely, premature or unverified drops break cold paths and cannot be undone, and synthetic probes or tiny stragglers stall retirement needlessly.
 
 **Desirable**
 
-- **Consumer notice:** aligns external callers, downstream teams and operators early with clear deprecation windows, upgrade paths, usage telemetry and an explicit straggler policy.
-- **Zero-traffic proof:** confirms via live telemetry, query logs or consumer checks that old paths, schemas, queues or versions carry zero remaining usage across periodic batch jobs and cold caches before retiring them.
-- **Finished contraction:** removes temporary dual-writes, shims, parity harnesses, migration flags and superseded schemas alongside their declarative IaC or ORM definitions in rolling-safe order once soak clears, and settles the archive or erasure-honoring purge fate of superseded stores; hands off full-stack standalone legacy retirement when teardown outgrows contraction, or leaves an owned, trigger-bound contraction record when soak or deprecation outlasts the session.
+- **Zero-traffic proof:** confirms via live telemetry, query logs or consumer checks that old paths, schemas, queues or versions carry zero real remaining usage across periodic batch jobs and cold caches — filtering out synthetic health checks, uptime monitors and self-polling probes — before retiring them.
+- **Clean contraction:** dismantles temporary dual-writes, shims, parity harnesses, flags and superseded schemas alongside their declarative IaC or ORM definitions in rolling-safe order on verified targets with fresh user consent before destructive drops once soak and straggler cutoffs hold, or closes with an owned, trigger-bound contraction record when soak or deprecation outlasts the session.
+- **Superseded store fate:** settles each superseded store's explicit archive or erasure-honoring purge fate on verified targets with fresh user consent before irreversible purges, handing off standalone full-stack legacy retirement when teardown outgrows crossing contraction.
 
 **Undesirable**
 
-- **Blindsided consumer:** retiring or breaking external contracts, APIs, schemas or runtimes without advance notice, upgrade guidance or an agreed deprecation window.
-- **Premature drop:** deleting legacy tables, columns, endpoints, fallbacks or compat layers before soak windows, batch schedules, cold caches or deprecation timelines clear — or in the same rolling deploy as code still reading them.
-- **Permanent bridge:** declaring victory once the new path serves traffic and leaving dual-writes, compat shims, old and new code paths, stale PII stores or superseded schemas calcified in hybrid limbo indefinitely.
+- **Premature drop:** deleting legacy tables, columns, endpoints, fallbacks or compat layers before soak windows, batch schedules, cold caches or deprecation timelines clear, in the same rolling deploy as code still reading them, or without fresh target-pinned user consent on cold resumption.
+- **Permanent bridge:** declaring victory once the new path serves traffic and leaving dual-writes, compat shims, old and new code paths, stale personal data or superseded schemas calcified in hybrid limbo indefinitely.
+- **Probe mirage:** mistaking synthetic health checks, uptime monitors or self-polling loops for genuine live consumers and stalling retirement of superseded paths or bridges indefinitely.
 - **Straggler paralysis:** letting a tiny, unmaintained long-tail of legacy callers or records block retirement forever instead of executing an agreed sunset cutoff or fallback.
