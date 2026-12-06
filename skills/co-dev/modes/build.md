@@ -58,7 +58,7 @@ Why: builds get interrupted and steps turn out wrong; both are cheap when each i
 
 When an attempt stalls or a check fails, the fault boundary and cause are checked before retrying or patching, dead edits revert cleanly to green, and stubborn external or pre-existing mysteries hand off for diagnosis before thrashing.
 
-*Falls short:* thrashing through blind retries, patching symptoms instead of causes, layering workarounds onto broken edits, wiping good progress on revert, or waving off failures as pre-existing without checking. *Overshoots:* vanishing into unbounded debugging of pre-existing mysteries, running unframed experiments in place, or abandoning a viable path over a routine local snag before isolating its cause.
+*Falls short:* thrashing through blind retries, patching symptoms instead of causes, layering workarounds onto broken edits, or wiping good progress on revert. *Overshoots:* vanishing into unbounded debugging of pre-existing mysteries, running unframed experiments in place, or abandoning a viable path over a routine local snag before isolating its cause.
 
 Why: failed attempts are normal in real code; what separates cheap correction from corrupted work is isolating what broke, reverting cleanly and knowing when a mystery outgrows tactical building.
 
@@ -73,7 +73,6 @@ Why: failed attempts are normal in real code; what separates cheap correction fr
 
 - **Yak shaving:** each workaround spawns the next until the work moves far from what it was for.
 - **Nuke and pave:** undoing a failed attempt by wiping more than that attempt changed, discarding verified progress or unrelated edits.
-- **Blame shifting:** dismissing a failing check as pre-existing or flaky without checking whether the current diff caused or interacted with it.
 - **Debugging creep:** disappearing into unbounded investigation or unasked repair of a pre-existing defect, flaky suite or cross-layer mystery instead of pausing to hand off diagnosis.
 - **Premature bailout:** abandoning a viable approach, reverting blindly or escalating over a routine local snag before isolating its cause.
 

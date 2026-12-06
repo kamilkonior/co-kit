@@ -75,7 +75,7 @@ Why: complex mechanisms break at semantic disagreements, race windows, asymmetri
 
 Every reported defect collapses duplicate triggers into one root finding backed by a minimal witness across a real reachable boundary against a benign control — or an explicitly bounded analytical trace when execution is infeasible or full-stack setup dominates — separating confirmed invariant breaks from documented intent, contract ambiguities and design opinions without discarding composable primitives or weaponizing past proof.
 
-*Falls short:* raising speculative scares without reachability, faking breaks via private internals or illegal synthetic schedules, letting harness bugs or broken baselines masquerade as product breaks, citing flaky timing luck as proof, splitting one broken invariant across duplicate reports, mislabeling intended behavior as a defect, or discarding moderate composable primitives. *Overshoots:* weaponizing full exploit chains or polishing a reproducer past clear proof, or reporting architectural design commentary without a proved invariant break.
+*Falls short:* raising speculative scares without reachability, faking breaks via private internals or illegal synthetic schedules, citing flaky timing luck as proof, splitting one broken invariant across duplicate reports, mislabeling intended behavior as a defect, or discarding moderate composable primitives. *Overshoots:* weaponizing full exploit chains or polishing a reproducer past clear proof, or reporting architectural design commentary without a proved invariant break.
 
 Why: one proved, consolidated witness beats fifty speculative warnings or duplicate symptoms, while false-positive intent errors, design opinions and weaponization erode trust and waste attention past what already justifies action.
 
@@ -89,7 +89,6 @@ Why: one proved, consolidated witness beats fifty speculative warnings or duplic
 **Undesirable**
 
 - **Internal-call mirage:** claiming a break by invoking private internals with impossible state, mocking away real upstream guards or pinning a synthetic race schedule prevented by actual synchronization.
-- **Harness mirage:** reporting a probe setup bug, mock artifact or pre-existing broken baseline as a product defect without confirming the closest benign control succeeds.
 - **Speculative scare:** reporting hand-waved theoretical bugs or unverified static suspicions as confirmed findings instead of proving them or parking them as unprobed leads.
 - **Unpinned flake:** citing an unreproducible timing coincidence or noisy retry loop as solid proof instead of isolating the race window, schedule or honest analytical interleaving trace.
 - **Spec invention:** flagging documented behavior, explicit caller contracts or intentional trade-offs as defects because they violate an idealized invariant the system never claimed.

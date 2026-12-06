@@ -15,6 +15,13 @@ It falls short when it dives into local tuning while active live degradation bur
 - `../shared/coherence.md`
 - `../shared/craft.md`
 
+**Conditional.** Read a file in full only when its condition holds (for domain disciplines, apply them to local tuning inside the agreed surface and route structural ceilings upstream rather than redesigning):
+
+- `../shared/diagnosis.md` — when an unexpected regression, contention anomaly, leak or benchmark divergence resists quick inspection
+- `../disciplines/scale-and-performance.md` — when tuning latency-sensitive hot paths, high-throughput or skewed workloads, high-volume datasets, caching, fan-out topologies, partitioning or material infrastructure and metered-API costs
+- `../disciplines/concurrency-and-distribution.md` — when tuning concurrent execution, shared mutable state, locks, queues, background workers or cross-process coordination
+- `../disciplines/probabilistic-systems.md` — when tuning non-deterministic, ML, LLM, RAG, ranked-search or agentic pipelines, retrieval paths or model-backed latency and cost trade-offs
+
 #### Measurement
 
 Every optimization aligns early on the target metric — grounding stopping bounds with a cheap initial profile on directional asks — and rests on safe, controlled observation backed by representative baselines or local causal proof with explicit transfer bounds, scaling rigor to the uncertainty.
@@ -98,7 +105,7 @@ Why: faster wrong results and hidden cross-tier cost shifts trade visible speed 
 
 **Desirable**
 
-- **Correctness pin:** verifies a trustworthy green baseline first — pausing on broken or flaky ground — and pins hot-path semantics and edge cases proportionally to risk before rewriting algorithms, queries, caching or concurrency.
+- **Correctness pin:** verifies a trustworthy green baseline first — pausing on broken or flaky affected ground — and pins hot-path semantics and edge cases proportionally to risk before rewriting algorithms, queries, caching or concurrency.
 - **Counter-metrics:** coupled resources and costs — tail latency versus throughput, memory, write amplification, contention, cold-miss cost, downstream load and billing lines — stay tracked alongside the headline metric.
 - **Explicit trade-off:** correctness and semantics hold by default, and any gain that bends freshness, consistency, durability or accuracy, or introduces new runtime dependencies, infrastructure tiers or material memory, cold-miss or maintenance cost, goes to the user for consent before committing.
 
