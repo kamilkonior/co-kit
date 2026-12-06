@@ -42,7 +42,7 @@ Say what you need and the agent picks the mode, or name the mode and/or artifact
 
 - `/co-dev <mode> <what you need>`
 - `/co-dev <mode> <artifact> <what you need>` (e.g. `/co-dev document pr`)
-- `/co-dev <artifact> <what you need>` (e.g. `/co-dev message` — full list in [artifacts/router.md](skills/co-dev/artifacts/router.md))
+- `/co-dev <artifact> <what you need>` (e.g. `/co-dev message`, `/co-dev skill-feedback` — full list in [artifacts/router.md](skills/co-dev/artifacts/router.md))
 
 New to the codebase, returning after time away, or touching an unfamiliar part? Start with `/co-dev onboard` to get your bearings first.
 
@@ -85,6 +85,14 @@ To let the agent move through the six on its own, while decisions and go-aheads 
 | **Capture what was learned** | | |
 | `document` | docs or scoped artifacts (PRDs, ADRs, runbooks) need writing, updating or pruning for a future reader | `/co-dev document the event replay runbook and recovery steps` |
 | `retro` | your working system (checks, rules, tools or skills) should improve after friction, an incident or a win | `/co-dev retro why that migration check was missed` |
+
+#### Feedback
+
+Hit friction or saw something work well in a real session? Draft an anonymized, transcript-grounded field report you can review and share in an issue:
+
+```
+/co-dev skill-feedback
+```
 
 ### Pressure-test a plan
 
