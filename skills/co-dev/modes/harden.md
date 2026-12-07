@@ -19,8 +19,9 @@ It falls short when hardening patches only yesterday's trigger or misses in-scop
 **Conditional.** Read a file in full only when its condition holds (for domain disciplines, apply them to local hardening inside the agreed surface and route structural limits upstream rather than redesigning):
 
 - `../shared/diagnosis.md` — when an unexpected failure, leak, regression or flaky check resists quick inspection
-- `../disciplines/security-and-privacy.md` — when hardening abuse-exposed edges, authentication, sessions or tokens, authorization, tenancy or workload isolation, secrets or cryptography, sensitive data, untrusted parsing or execution, or outbound egress
-- `../disciplines/concurrency-and-distribution.md` — when hardening concurrent execution, shared mutable state, async tasks, background workers, queues or brokers, locks or leases, redelivery and ordering, multi-step idempotency or cross-process coordination
+- `../disciplines/security-and-privacy.md` — when hardening abuse-exposed edges, authentication, sessions or tokens, authorization, tenancy or workload isolation, secrets or cryptography, sensitive data, untrusted parsing, uploads or execution, or outbound egress
+- `../disciplines/concurrency-and-distribution.md` — when hardening concurrent execution, shared mutable state, transactions, async tasks, background workers, queues or brokers, locks or leases, redelivery and ordering, multi-step idempotency or cross-process coordination
+- `../disciplines/data-and-state.md` — when hardening persistent storage invariants, domain state lifecycles, derived caches or projections, numeric or time precision, soft-delete traps or retention and erasure seams
 - `../disciplines/probabilistic-systems.md` — when hardening non-deterministic, ML, LLM, RAG or agentic pipelines, prompts, retrieval paths, tool loops or model-backed thresholds and fallbacks
 
 #### Horizon

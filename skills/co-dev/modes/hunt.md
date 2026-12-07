@@ -15,7 +15,7 @@ It falls short when hunting skims uniformly like a shallow linter, quits after o
 
 **Conditional.** Read a file in full only when its condition holds — using it strictly as an adversarial lens to spot broken invariants and attack seams to prove, not as a design rubric or architectural checklist:
 
-- `../disciplines/security-and-privacy.md` — when hunting authentication, sessions or tokens, authorization, delegation, multi-tenancy or workload isolation, secrets or cryptography, sensitive data or erasure, untrusted execution or outbound egress seams
+- `../disciplines/security-and-privacy.md` — when hunting authentication, sessions or tokens, authorization, delegation, multi-tenancy or workload isolation, secrets or cryptography, sensitive data or erasure, untrusted parsing, uploads or execution or outbound egress seams
 - `../disciplines/concurrency-and-distribution.md` — when hunting concurrent execution, shared mutable state, transaction isolation, async tasks, queues or brokers, locks or leases, dual-write splits, replays or distributed workflows
 - `../disciplines/data-and-state.md` — when hunting persistent storage invariants, domain state lifecycles, derived caches or projections, numeric or time precision, soft-delete traps or retention and erasure seams
 - `../disciplines/probabilistic-systems.md` — when hunting ML, LLM, RAG or agentic pipelines, prompt or retrieval control-data boundaries, stochastic tool loops, deterministic policy envelopes or guardrail and feedback seams
