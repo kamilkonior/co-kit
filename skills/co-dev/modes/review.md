@@ -19,14 +19,7 @@ It falls short when review skims hunks in isolation or uniformly, trusts green C
 
 - `../shared/modularity.md` — when the PR, patch or RFC introduces or alters module boundaries, abstractions, shared seams or cross-layer structure
 - `../shared/transfer.md` — when the PR, patch or RFC touches an unfamiliar subsystem, cross-service flow or complex mechanism the user must hold to own and defend the verdict and comments
-- `../disciplines/data-and-state.md` — when the PR, patch or RFC introduces or alters persistent storage, schemas, domain state lifecycles, derived views or data retention and deletion
-- `../disciplines/contracts.md` — when the PR, patch or RFC introduces or alters cross-boundary or public interfaces such as APIs, RPCs, CLIs, SDKs, webhooks, event schemas, wire formats or plugin SPIs
-- `../disciplines/concurrency-and-distribution.md` — when the PR, patch or RFC introduces or alters concurrent execution, shared mutable state, transactions, async tasks, background workers, queues or brokers, locks or leases, consistency boundaries, durable workflows or cross-process coordination
-- `../disciplines/security-and-privacy.md` — when the PR, patch or RFC introduces or alters authentication, sessions or tokens, authorization or delegation, multi-tenancy or workload isolation, secrets or cryptography, personal or sensitive data or erasure, security audit logs, untrusted parsing, uploads or execution or outbound egress boundaries
-- `../disciplines/interaction.md` — when the PR, patch or RFC introduces or alters human-operated interactive surfaces such as web, mobile or desktop GUIs, interactive TUIs, dashboards or multi-step user workflows
-- `../disciplines/scale-and-performance.md` — when the PR, patch or RFC introduces or alters latency-sensitive hot paths, high-throughput or skewed workloads, high-volume or fast-growing datasets, bulk or large payloads, caching or precomputation, fan-out topologies, partitioning or sharding, or material infrastructure, egress or metered-API costs
-- `../disciplines/operability.md` — when the PR, patch or RFC introduces a long-lived service, worker, pipeline, scheduled job, deployed client or shared infrastructure, or alters deploy compatibility, runtime controls, process lifecycle, observability, backup, replay or reconciliation, configuration, upgrade or teardown seams
-- `../disciplines/probabilistic-systems.md` — when the PR, patch or RFC introduces or alters non-deterministic, statistical, fuzzy or drifting components such as ML models, LLMs, agentic loops, RAG, ranked search, recommenders, classifiers or forecasters, or their prompts, feature or retrieval pipelines, thresholds, guardrails or evals
+- `../disciplines/router.md` — when the PR, patch or RFC introduces or alters persistent data or state, cross-boundary contracts, concurrency or distribution, security or privacy, interactive surfaces, scale or cost, operability, or probabilistic, ML or LLM surfaces; follow it to read every matching discipline file in full
 
 #### Scrutiny
 

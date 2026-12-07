@@ -19,14 +19,7 @@ It falls short when auditing sweeps under an implicit rubric, relies on streetli
 - `../shared/transfer.md` — when the audit spans unfamiliar surfaces or uncovers complex cross-boundary or compound mechanisms the user must hold to weigh risk disposition
 - `../shared/modularity.md` — when the audit rubric covers architectural or structural quality, module boundaries, encapsulation, coupling, dependency direction or abstraction layers
 - `../shared/coherence.md` — when the audit rubric covers architectural or codebase quality, cross-system structural consistency, internal contradictions, living conventions, competing live mechanisms or canonical rule and logic ownership
-- `../disciplines/data-and-state.md` — when the audit rubric covers data integrity, persistent storage, schemas, domain state lifecycles, derived views or data retention and deletion
-- `../disciplines/contracts.md` — when the audit rubric covers cross-boundary or public interfaces such as APIs, RPCs, CLIs, SDKs, webhooks, event schemas, wire formats or plugin SPIs
-- `../disciplines/concurrency-and-distribution.md` — when the audit rubric covers concurrent execution, shared mutable state, transactions, async tasks, background workers, queues or brokers, locks or leases, consistency boundaries, durable workflows or cross-process coordination
-- `../disciplines/security-and-privacy.md` — when the audit rubric covers authentication, sessions or tokens, authorization or delegation, multi-tenancy or workload isolation, secrets or cryptography, personal or sensitive data or erasure, security audit logs, untrusted parsing, uploads or execution or outbound egress boundaries
-- `../disciplines/interaction.md` — when the audit rubric covers human-operated interactive surfaces such as web, mobile or desktop GUIs, interactive TUIs, dashboards or multi-step user workflows
-- `../disciplines/scale-and-performance.md` — when the audit rubric covers latency-sensitive hot paths, high-throughput or skewed workloads, high-volume or fast-growing datasets, bulk or large payloads, caching or precomputation, fan-out topologies, partitioning or sharding, or material infrastructure, egress or metered-API costs
-- `../disciplines/operability.md` — when the audit rubric covers deploy compatibility, runtime controls, process lifecycle, observability, backup, replay or reconciliation, configuration, upgrade or teardown seams of long-lived services, workers, pipelines, scheduled jobs, deployed clients or shared infrastructure
-- `../disciplines/probabilistic-systems.md` — when the audit rubric covers non-deterministic, statistical, fuzzy or drifting components such as ML models, LLMs, agentic loops, RAG, ranked search, recommenders, classifiers or forecasters, or their prompts, feature or retrieval pipelines, thresholds, guardrails or evals
+- `../disciplines/router.md` — when the audit rubric covers data integrity or state, cross-boundary contracts, concurrency or distribution, security or privacy, interactive surfaces, scale or cost, operability, or probabilistic, ML or LLM surfaces; follow it to read every matching discipline file in full
 
 #### Perimeter
 
