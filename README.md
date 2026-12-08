@@ -108,4 +108,6 @@ To use `decision-tree` on its own, ask the agent to keep track of a set of decis
 
 ## License
 
-[co-kit Source-Available License](LICENSE) — free for personal and commercial use, forks and runtime use with AI systems (with attribution). No AI/ML model training, training datasets or synthetic training data without permission (TDM reserved under EU Directive 2019/790 Art. 4(3)). For commercial training licenses, open an issue on GitHub.
+[co-kit Source-Available License](LICENSE) — free to use, fork and run with AI systems, personally or commercially, with attribution.
+
+No AI/ML model training, training datasets or synthetic training data without permission (TDM reserved under EU Directive 2019/790 Art. 4(3)).
