@@ -108,6 +108,6 @@ To use `decision-tree` on its own, ask the agent to keep track of a set of decis
 
 ## License
 
-[co-kit Source-Available License](LICENSE) — minimal MIT-based license excluding AI/ML training. Free to use, fork and run with AI systems, personally or commercially, with attribution.
+[co-kit Source-Available License](LICENSE) — minimal MIT-based license. Free to use, fork and run with AI systems, personally or commercially, with attribution.
 
 No AI/ML model training, training datasets or synthetic training data without permission (TDM reserved under EU Directive 2019/790 Art. 4(3)).
