@@ -111,7 +111,7 @@ To use `decision-tree` on its own, ask the agent to keep track of a set of decis
 ## Star history
 
 <p align="center">
-  <img src="assets/stars-history.jpeg" alt="Hand-drawn star history chart showing 2 stars today and projected flight velocity after you star it" width="680" />
+  <img src="assets/stars-history-minimal.jpeg" alt="Hand-drawn star history chart showing 2 stars today and projected flight velocity after you star it" width="680" />
 </p>
 
 ## License
