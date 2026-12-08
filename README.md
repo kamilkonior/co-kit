@@ -16,27 +16,19 @@ npx skills add kamilkonior/co-kit
 
 | Skill | What it does |
 |---|---|
-| `co-design` | Designs something with you: an architecture, a feature, a process, a strategy, a document. Both of you bring ideas, you decide what is yours to decide, and the result is a written design that can be built from without the agent. |
 | `co-dev` | Develops software with you, one mode at a time. Six pipeline modes carry a change from first look to live, and seventeen side-kicks cover the work around it. Each mode sets what you are optimizing for, and the agent changes mode only with your agreement. |
+| `co-design` | Designs something with you: an architecture, a feature, a process, a strategy, a document. Both of you bring ideas, you decide what is yours to decide, and the result is a written design that can be built from without the agent. |
 | `grill-me` | Interviews you about a design, one question at a time, until it's settled. You decide; the agent looks things up, recommends and keeps the order. |
 | `decision-tree` | A CLI memory for decisions: questions, options, selections and follow-ups in an append-only log. It answers what to decide next and what's already settled. |
 | `decision-tree-v2` | The next version of `decision-tree`: it adds statements, a reason on every judgment, several operations in one call, and a write result that says what each change displaced or brought back. Its log format is not compatible with `decision-tree`'s. |
 
-`grill-me` runs on `decision-tree`, so install those two together; that pair requires Node 20+. `decision-tree-v2` works on its own and also requires Node 20+. `co-design` and `co-dev` each work on their own.
+`grill-me` runs on `decision-tree`, so install those two together; that pair requires Node 20+. `decision-tree-v2` works on its own and also requires Node 20+. `co-dev` and `co-design` each work on their own.
 
 ## What to expect
 
 The agent carries the work as far as it can on its own, and comes to you for what is yours: decisions that shape the result, and anything hard to undo.
 
-## Usage
-
-### Design something together
-
-```
-/co-design how we should store events
-```
-
-### Develop software
+## `co-dev` — Develop software
 
 Say what you need and the agent picks the mode, or name the mode and/or artifact yourself:
 
@@ -46,7 +38,9 @@ Say what you need and the agent picks the mode, or name the mode and/or artifact
 
 New to the codebase, returning after time away, or touching an unfamiliar part? Start with `/co-dev onboard` to get your bearings first.
 
-**Pipeline.** Carries a change from first look to live — enter where you are, stop early if reality settles it: `explore` → `design` → `plan` → `build` → `walkthrough` → `ship`
+### Pipeline
+
+Carries a change from first look to live — enter where you are, stop early if reality settles it: `explore` → `design` → `plan` → `build` → `walkthrough` → `ship`
 
 | Mode | Use it when | Example |
 |---|---|---|
@@ -59,7 +53,9 @@ New to the codebase, returning after time away, or touching an unfamiliar part? 
 
 To let the agent move through the six on its own, while decisions and go-aheads stay yours, ask for `/co-dev sdlc`.
 
-**Side-kicks.** These sit outside the pipeline. Enter one cold or mid-work, and return when it's done:
+### Side-kicks
+
+These sit outside the pipeline. Enter one cold or mid-work, and return when it's done:
 
 | Side-kick | Use it when | Example |
 |---|---|---|
@@ -86,7 +82,7 @@ To let the agent move through the six on its own, while decisions and go-aheads 
 | `document` | docs or scoped artifacts (PRDs, ADRs, runbooks) need writing, updating or pruning for a future reader | `/co-dev document the event replay runbook and recovery steps` |
 | `retro` | your working system (checks, rules, tools or skills) should improve after friction, an incident or a win | `/co-dev retro why that migration check was missed` |
 
-#### Feedback
+### Feedback
 
 Hit friction or saw something work well in a real session? Draft an anonymized, transcript-grounded field report you can review and share in an issue:
 
@@ -94,7 +90,13 @@ Hit friction or saw something work well in a real session? Draft an anonymized, 
 /co-dev skill-feedback
 ```
 
-### Pressure-test a plan
+## `co-design` — Design something together
+
+```
+/co-design how we should store events
+```
+
+## `grill-me` — Pressure-test a plan
 
 ```
 /grill-me how we should store events
@@ -102,7 +104,7 @@ Hit friction or saw something work well in a real session? Draft an anonymized, 
 
 Each design you are grilled on gets its own log at `.co-kit/grill-me/<topic>.jsonl`. To continue one later, ask the agent to pick that session back up.
 
-### Keep track of decisions
+## `decision-tree` — Keep track of decisions
 
 To use `decision-tree` on its own, ask the agent to keep track of a set of decisions.
 
