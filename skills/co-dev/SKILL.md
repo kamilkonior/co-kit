@@ -67,17 +67,16 @@ Each mode sets what you are optimizing for. Changing mode is a decision that sha
 
 ## What to read
 
-A goal that was not read cannot be held. Files listed under a mode's Goals are either **required** or **conditional** (read lazily).
+A goal that was not read cannot be held.
 
-**Required** — read in full before acting in a mode:
+**On mode entry or switch** *(including returning to a mode or entering/re-entering an `sdlc` stage)*:
 
-1. `core.md`, the goals that hold in every mode
-2. the mode's file
-3. every required file that the mode's file lists under Goals (for `sdlc`, read each pipeline mode's file and its required files as work enters or re-enters that stage)
-
-**Conditional** — read in full only when its condition holds (before or mid-mode), leaving non-matching files unread and without mode-switch ceremony:
-
-- any conditional file that the mode's file lists under Goals (such as a shared lens, a discipline file, or `disciplines/router.md` — following the router to read every matching discipline file in full)
-- `artifacts/router.md` — in any mode (or outside a named mode) whenever the user names an artifact (such as `<mode> <artifact>` or standalone `<artifact>`) or the work involves authoring, updating or evaluating a concrete shaped artifact such as a README, runbook, API reference, architecture overview, PR description, async engineering message, changelog, work item, ADR, RFC, postmortem, skill feedback, standing agent instructions or project memory, or other standalone document (not informal in-mode notes); follow the router to read the single matching file in full
-
-When the mode changes, read the new mode's file and its required files, plus any conditional file that applies. `core.md` holds throughout. Re-read active files only when they have changed or are no longer in full view, as after a long session or a summary of it.
+- **Incoming mode:**
+  - its mode file — always read (or re-read) in full
+  - its required files — read in full if not yet loaded
+  - its conditional files — read in full only when their condition holds (before or mid-mode) and not yet loaded, leaving non-matching files unread; follow `disciplines/router.md` to every matching file
+- **Cross-mode:**
+  - `core.md` — read in full once; holds throughout
+  - `artifacts/router.md` — in any mode (or standalone), read when naming or authoring, updating or evaluating a shaped artifact (README, runbook, API reference, architecture, PR, message, changelog, work item, ADR, RFC, postmortem, skill feedback, AGENTS.md/project memory, etc. — not informal notes); follow it to the single matching file
+- **Already-loaded files** *(except the incoming mode file)*:
+  - re-read only if changed or no longer in full view *(as after a long session or summary)*
