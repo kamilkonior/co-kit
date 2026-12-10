@@ -16,7 +16,7 @@ npx skills add kamilkonior/co-kit
 
 | Skill | What it does |
 |---|---|
-| `co-dev` | Develops software with you, one mode at a time. Six pipeline modes carry a change from first look to live, and seventeen side-kicks cover the work around it. Each mode sets what you are optimizing for, and the agent changes mode only with your agreement. |
+| `co-dev` | Develops software with you, one mode at a time. Six pipeline modes carry a change from first look to live, and eighteen side-kicks cover the work around it. Each mode sets what you are optimizing for, and the agent changes mode only with your agreement. |
 | `co-design` | Designs something with you: an architecture, a feature, a process, a strategy, a document. Both of you bring ideas, you decide what is yours to decide, and the result is a written design that can be built from without the agent. |
 | `grill-me` | Interviews you about a design, one question at a time, until it's settled. You decide; the agent looks things up, recommends and keeps the order. |
 | `decision-tree` | A CLI memory for decisions: questions, options, selections and follow-ups in an append-only log. It answers what to decide next and what's already settled. |
@@ -65,7 +65,8 @@ These sit outside the pipeline. Enter one cold or mid-work, and return when it's
 | **Change what exists** | | |
 | `refactor` | the structure needs cleaning and behavior must not change | `/co-dev refactor split event storage from transport` |
 | `optimize` | something is too slow or costly and you want a measured gain | `/co-dev optimize event replay latency under 100ms p99` |
-| `migrate` | live data, schemas or APIs must cross a breaking change | `/co-dev migrate billing IDs from int32 to UUIDv7 with zero downtime` |
+| `migrate` | live data, schemas, wire contracts, clusters, credentials or consumers must cross an incompatible change | `/co-dev migrate billing IDs from int32 to UUIDv7 with zero downtime` |
+| `upgrade` | dependencies, frameworks, runtimes, base images, CI actions or CVEs need updating with behavior unchanged | `/co-dev upgrade resolve the Dependabot CVEs and bump Node from 18 to 22` |
 | `harden` | it must survive faults, abuse and load spikes | `/co-dev harden the payment webhook consumer before launch` |
 | `decommission` | dead code, flags, tables or services should go completely, with no replacement | `/co-dev decommission the legacy v1 export worker and its flags, queues and alerts` |
 | **Check it** | | |
