@@ -25,3 +25,4 @@ Read the single matching artifact file in full before authoring, updating or eva
 - `upgrading.md` — authoring, updating, refining, consolidating or evaluating a consumer-facing upgrade or migration guide such as UPGRADING.md or a major-version breaking-change guide
 - `troubleshooting.md` — authoring, updating, refining, consolidating, pruning or evaluating a user- or integrator-facing troubleshooting guide or error catalog such as TROUBLESHOOTING.md or an error-code reference
 - `roadmap.md` — authoring, updating, reconciling, pruning or evaluating a product or project roadmap such as ROADMAP.md, a public open-source roadmap or a stakeholder directional horizon
+- `agents.md` — authoring, initializing, structuring, updating, pruning or evaluating standing repository agent instructions and project memory such as AGENTS.md, CLAUDE.md, scoped subdirectory or path rules, cross-tool shims or untracked personal local memory
