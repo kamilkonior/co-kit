@@ -4,7 +4,7 @@
 
 The agent does the legwork. You make the calls.
 
-A small set of agent skills for working *with* an agent instead of handing work over to it. The agent reads the code, lays out the options, recommends one and does the work. Whatever shapes the result waits for you.
+A small set of agent skills for working *with* an agent instead of handing work over to it. The agent reads the code, lays out the options, recommends one and does the work. Whatever shapes the result — and anything hard to undo — waits for you.
 
 The split is deliberate. An agent is fast, doesn't tire, and can keep a whole codebase in view. You know what the thing is for, and you are the one who has to live with it. These skills try to put each of you where you are strongest.
 
@@ -12,23 +12,9 @@ The split is deliberate. An agent is fast, doesn't tire, and can keep a whole co
 npx skills add kamilkonior/co-kit
 ```
 
-## The skills
-
-| Skill | What it does |
-|---|---|
-| `co-dev` | Develops software with you, one mode at a time. Six pipeline modes carry a change from first look to live, and eighteen side-kicks cover the work around it. Each mode sets what you are optimizing for, and the agent changes mode only with your agreement. |
-| `co-design` | Designs something with you: an architecture, a feature, a process, a strategy, a document. Both of you bring ideas, you decide what is yours to decide, and the result is a written design that can be built from without the agent. |
-| `grill-me` | Interviews you about a design, one question at a time, until it's settled. You decide; the agent looks things up, recommends and keeps the order. |
-| `decision-tree` | A CLI memory for decisions: questions, options, selections and follow-ups in an append-only log. It answers what to decide next and what's already settled. |
-| `decision-tree-v2` | The next version of `decision-tree`: it adds statements, a reason on every judgment, several operations in one call, and a write result that says what each change displaced or brought back. Its log format is not compatible with `decision-tree`'s. |
-
-`grill-me` runs on `decision-tree`, so install those two together; that pair requires Node 20+. `decision-tree-v2` works on its own and also requires Node 20+. `co-dev` and `co-design` each work on their own.
-
-## What to expect
-
-The agent carries the work as far as it can on its own, and comes to you for what is yours: decisions that shape the result, and anything hard to undo.
-
 ## `co-dev` — Develop software
+
+Develops software with you, one mode at a time. Each mode sets what you are optimizing for, and changes only with your agreement. Works on its own with no extra runtime.
 
 Say what you need and the agent picks the mode, or steer directly:
 
@@ -79,23 +65,16 @@ Hit friction or saw something work well? Draft an anonymized, session-grounded f
 /co-dev skill-feedback
 ```
 
-## `co-design` — Design something together
+## Other skills
 
-```
-/co-design how we should store events
-```
+| Skill | What it does | Usage |
+|---|---|---|
+| `co-design` | Designs something with you — an architecture, feature, process, strategy or document — producing a written design that stands on its own. Works standalone. | `/co-design <topic>` |
+| `grill-me` | Interviews you about a design, one question at a time, until it's settled. Saves each session to `.co-kit/grill-me/<topic>.jsonl` so you can pick it back up later. | `/grill-me <topic>` |
+| `decision-tree` | A CLI memory for decisions: questions, options, selections and follow-ups in an append-only log. Answers what to decide next and what's already settled. | Ask the agent to track decisions |
+| `decision-tree-v2` | Next version of `decision-tree`: adds statements, a reason on every judgment, multi-op calls and displacement reporting. Log format is not compatible with `decision-tree`. | Ask the agent to track decisions |
 
-## `grill-me` — Pressure-test a plan
-
-```
-/grill-me how we should store events
-```
-
-Each design you are grilled on gets its own log at `.co-kit/grill-me/<topic>.jsonl`. To continue one later, ask the agent to pick that session back up.
-
-## `decision-tree` — Keep track of decisions
-
-To use `decision-tree` on its own, ask the agent to keep track of a set of decisions.
+`grill-me` runs on `decision-tree`, so install those two together (requires Node 20+). `decision-tree-v2` works on its own (requires Node 20+).
 
 ## Star history
 
