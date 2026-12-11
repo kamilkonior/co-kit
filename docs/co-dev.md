@@ -2,7 +2,11 @@
 
 Develop software with an agent, one mode at a time — knowing in each what you are optimizing for. *Part of [co-kit](../README.md).*
 
-Say what you need and the agent picks the mode, or steer directly: `/co-dev [mode] [artifact] <what you need>`.
+Say what you need and the agent picks the mode, or steer directly:
+
+```
+/co-dev [mode] [artifact] <what you need>
+```
 
 Modes set what you optimize for, and change only with your agreement. Artifacts shape the output. Domain lenses load automatically when relevant.
 
@@ -85,4 +89,8 @@ You do not invoke these. When work touches **data & state**, **contracts**, **co
 
 ## Feedback
 
-Hit friction or saw something work well? Draft an anonymized, session-grounded field report you can review and share: `/co-dev skill-feedback`
+Hit friction or saw something work well? Draft an anonymized, session-grounded field report you can review and share:
+
+```
+/co-dev skill-feedback
+```

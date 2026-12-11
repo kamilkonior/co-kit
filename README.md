@@ -30,7 +30,13 @@ The agent carries the work as far as it can on its own, and comes to you for wha
 
 ## `co-dev` — Develop software
 
-Say what you need and the agent picks the mode, or steer directly: `/co-dev [mode] [artifact] <what you need>`.
+Say what you need and the agent picks the mode, or steer directly:
+
+```
+/co-dev [mode] [artifact] <what you need>
+```
+
+See the [co-dev guide](docs/co-dev.md) for how-tos, all 18 side-kicks, 24 artifacts and automatic domain lenses.
 
 ### Pipeline
 
@@ -49,7 +55,7 @@ Ask for `/co-dev sdlc` to let the agent move through the six on its own while di
 
 ### Beyond the pipeline
 
-Eighteen side-kicks cover the work around delivery:
+Eighteen [side-kicks](docs/co-dev.md#side-kicks) cover the work around delivery:
 
 - **Find out:** `onboard`, `spike`
 - **Change:** `refactor`, `optimize`, `migrate`, `upgrade`, `harden`, `decommission`
@@ -57,13 +63,21 @@ Eighteen side-kicks cover the work around delivery:
 - **Fix & recover:** `troubleshoot`, `triage`, `recover`
 - **Capture:** `document`, `retro`
 
-Modes also pair with 24 shaped artifacts (`agents`, `pr`, `rfc`, `adr`, `runbook`, `message`, …) — e.g. `/co-dev retro agents`, `/co-dev document pr`, `/co-dev grill rfc`.
+Modes also pair with [24 shaped artifacts](docs/co-dev.md#artifacts) (`agents`, `pr`, `rfc`, `adr`, `runbook`, `message`, …):
 
-See **[docs/co-dev.md](docs/co-dev.md)** for top how-tos, all 18 side-kicks, the 24 artifacts and automatic domain lenses.
+```
+/co-dev retro agents
+/co-dev document pr
+/co-dev grill rfc
+```
 
 ### Feedback
 
-Hit friction or saw something work well? Draft an anonymized, session-grounded field report you can review and share: `/co-dev skill-feedback`
+Hit friction or saw something work well? Draft an anonymized, session-grounded field report you can review and share:
+
+```
+/co-dev skill-feedback
+```
 
 ## `co-design` — Design something together
 
