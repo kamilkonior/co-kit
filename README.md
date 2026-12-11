@@ -30,17 +30,11 @@ The agent carries the work as far as it can on its own, and comes to you for wha
 
 ## `co-dev` — Develop software
 
-Say what you need and the agent picks the mode, or name the mode and/or artifact yourself:
-
-- `/co-dev <mode> <what you need>`
-- `/co-dev <mode> <artifact> <what you need>` (e.g. `/co-dev document pr`)
-- `/co-dev <artifact> <what you need>` (e.g. `/co-dev message`, `/co-dev skill-feedback` — full list in [artifacts/router.md](skills/co-dev/artifacts/router.md))
-
-New to the codebase, returning after time away, or touching an unfamiliar part? Start with `/co-dev onboard` to get your bearings first.
+Say what you need and the agent picks the mode, or steer directly: `/co-dev [mode] [artifact] <what you need>`.
 
 ### Pipeline
 
-Carries a change from first look to live — enter where you are, stop early if reality settles it: `explore` → `design` → `plan` → `build` → `walkthrough` → `ship`
+`explore` → `design` → `plan` → `build` → `walkthrough` → `ship` — enter where you are, stop early if reality settles it.
 
 | Mode | Use it when | Example |
 |---|---|---|
@@ -51,45 +45,25 @@ Carries a change from first look to live — enter where you are, stop early if 
 | `walkthrough` | you want fresh-eyes inspection, ownership and a verdict on your branch or an inherited one | `/co-dev walkthrough` |
 | `ship` | you want an accepted change landed, live and confirmed healthy | `/co-dev ship` |
 
-To let the agent move through the six on its own, while decisions and go-aheads stay yours, ask for `/co-dev sdlc`.
+Ask for `/co-dev sdlc` to let the agent move through the six on its own while direction, acceptance and shipping stay yours.
 
-### Side-kicks
+### Beyond the pipeline
 
-These sit outside the pipeline. Enter one cold or mid-work, and return when it's done:
+Eighteen side-kicks cover the work around delivery:
 
-| Side-kick | Use it when | Example |
-|---|---|---|
-| **Find out** | | |
-| `onboard` | you are new or returning to a repo, service or subsystem and need operational footing and wayfinding | `/co-dev onboard onto the billing service` |
-| `spike` | a risky unknown needs a quick, throwaway experiment | `/co-dev spike whether NATS JetStream handles our replay volume and auth` |
-| **Change what exists** | | |
-| `refactor` | the structure needs cleaning and behavior must not change | `/co-dev refactor split event storage from transport` |
-| `optimize` | something is too slow or costly and you want a measured gain | `/co-dev optimize event replay latency under 100ms p99` |
-| `migrate` | live data, schemas, wire contracts, clusters, credentials or consumers must cross an incompatible change | `/co-dev migrate billing IDs from int32 to UUIDv7 with zero downtime` |
-| `upgrade` | dependencies, frameworks, runtimes, base images, CI actions or CVEs need updating with behavior unchanged | `/co-dev upgrade resolve the Dependabot CVEs and bump Node from 18 to 22` |
-| `harden` | it must survive faults, abuse and load spikes | `/co-dev harden the payment webhook consumer before launch` |
-| `decommission` | dead code, flags, tables or services should go completely, with no replacement | `/co-dev decommission the legacy v1 export worker and its flags, queues and alerts` |
-| **Check it** | | |
-| `test` | tests need writing, strengthening, deflaking or pruning | `/co-dev test add contract and failure-mode tests for webhook retries` |
-| `review` | someone else's PR, patch or RFC needs a verdict and author-facing feedback | `/co-dev review PR #412 for billing webhook idempotency` |
-| `grill` | your own idea, design or plan needs pressure-testing before you commit | `/co-dev grill our plan to move billing webhooks to an outbox` |
-| `audit` | you need assurance against security, reliability or quality standards | `/co-dev audit tenant isolation across billing endpoints` |
-| `hunt` | tricky code may hide races or bugs worth proving | `/co-dev hunt for races or state corruption in the payment retry loop` |
-| **Something is wrong** | | |
-| `troubleshoot` | something is broken or flaky and you need the proved cause before fixing | `/co-dev troubleshoot why CI fails on event replay` |
-| `triage` | a live outage, security incident or alert storm needs containing now | `/co-dev triage checkout 500s paging after release` |
-| `recover` | live state went wrong (corrupted records, escaped effects or dropped work) and needs putting right | `/co-dev recover the 1,400 duplicated invoices created during yesterday's retry bug` |
-| **Capture what was learned** | | |
-| `document` | docs or scoped artifacts (PRDs, ADRs, runbooks) need writing, updating or pruning for a future reader | `/co-dev document the event replay runbook and recovery steps` |
-| `retro` | your working system (checks, rules, tools or skills) should improve after friction, an incident or a win | `/co-dev retro why that migration check was missed` |
+- **Find out:** `onboard`, `spike`
+- **Change:** `refactor`, `optimize`, `migrate`, `upgrade`, `harden`, `decommission`
+- **Check:** `test`, `review`, `grill`, `audit`, `hunt`
+- **Fix & recover:** `troubleshoot`, `triage`, `recover`
+- **Capture:** `document`, `retro`
+
+Modes also pair with 24 shaped artifacts (`agents`, `pr`, `rfc`, `adr`, `runbook`, `message`, …) — e.g. `/co-dev retro agents`, `/co-dev document pr`, `/co-dev grill rfc`.
+
+See **[docs/co-dev.md](docs/co-dev.md)** for top how-tos, all 18 side-kicks, the 24 artifacts and automatic domain lenses.
 
 ### Feedback
 
-Hit friction or saw something work well in a real session? Draft an anonymized, transcript-grounded field report you can review and share in an issue:
-
-```
-/co-dev skill-feedback
-```
+Hit friction or saw something work well? Draft an anonymized, session-grounded field report you can review and share: `/co-dev skill-feedback`
 
 ## `co-design` — Design something together
 
