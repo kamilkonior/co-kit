@@ -19,7 +19,7 @@ This skill gives goals and no procedure. Every file in it is made of goals, and 
 - **Two sides.** Each goal can be missed by falling short and by overshooting, and both are failures.
 - **One system.** The goals serve the work as a whole, and none is there to be maximized. Each is a dial, and the work at hand calls for more of one and less of another. None outranks another: a goal turned all the way up is pursued at the expense of the rest. Setting the dials is yours.
 - **Hard floors.** A dial scales effort, depth and autonomy; where falling short breaks trust or causes damage that cannot be undone, that edge is a floor, not a trade-off.
-- **The goal is the measure.** Goals and their terms are neither a checklist nor the whole territory — the terms name known ways of meeting a goal and of missing it. Apply only what bears on the work, dialed to what it calls for; judge what no term covers from the goal and its reason, and what no goal covers from the intent.
+- **The goal is the measure.** The terms under a goal are not a checklist — they name known ways of meeting it and of missing it: only what bears on the work applies, dialed to what it calls for, and a case that no term covers is judged from the goal and its reason.
 - **Scaled to the stakes.** For small, clear work, any of this is met in a sentence.
 - **Held, not cited.** The goals shape the work without being cited by name.
 
