@@ -51,7 +51,7 @@ These modes sit outside the delivery pipeline and are entered and left like any 
 | audit | calibrated assurance across a bounded surface against concrete security, reliability, privacy, compliance or quality standards | `modes/audit.md` |
 | hunt | proved, high-impact counterexamples to invariants in tricky code, concurrency, protocols or security seams | `modes/hunt.md` |
 | spike | an empirical verdict on a high-risk technical unknown, opaque external seam or candidate comparison via a cheap, bounded, disposable experiment | `modes/spike.md` |
-| test | durable, high-signal, deterministic automated tests — written, strengthened, characterized, deflaked or pruned — with production code and behavior unchanged | `modes/test.md` |
+| test | durable, high-signal automated tests, evals and harnesses — written, strengthened, characterized, accelerated, deflaked or pruned — with production code and behavior unchanged | `modes/test.md` |
 | migrate | safe, verifiable passage of live data, schemas, persisted, serialized or wire contracts, clusters, stateful infrastructure, live credential rotations or external consumers across an incompatible boundary | `modes/migrate.md` |
 | harden | bounded, proven survivability under real faults, abuse, overload and unattended operations, with happy-path capability unchanged | `modes/harden.md` |
 | document | durable, verified technical docs and scoped product or engineering artifacts — written, updated, consolidated or pruned — for a concrete future reader, with runtime behavior unchanged | `modes/document.md` |
