@@ -33,7 +33,7 @@ Work in the mode the user names, or else in the one that supplies what they are 
 | design | a deliberate, coherent shape for what ought to exist — greenfield or within an existing system — before committing to build, or a grounded call not to | `modes/design.md` |
 | plan | a grounded, safe, verifiable sequence of steps from the real codebase to the target shape before executing, or an early call to re-scope or stop | `modes/plan.md` |
 | build | the change itself, agreed or clear and cheap to reverse | `modes/build.md` |
-| walkthrough | understanding, ownership and an explicit verdict on a landed change, pre-PR branch or inherited branch | `modes/walkthrough.md` |
+| walkthrough | understanding, ownership and an explicit verdict on a landed change or a pre-PR, inherited or delegated branch | `modes/walkthrough.md` |
 | ship | the accepted change safely landed, live and confirmed healthy in its real destination | `modes/ship.md` |
 
 ### Side-kicks
