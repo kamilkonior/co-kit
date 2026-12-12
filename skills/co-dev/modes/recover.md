@@ -2,9 +2,9 @@
 
 ## Intent
 
-Make wrong live state right again, together with the user — acting on the damage a fault already left behind, not on the fault: changing what the system holds, never what it does. Recovery scales to what the state is and who holds access: authoritative or customer-impacting cohorts require explicit policy, undo capture and staged consent, whereas verified derived-store rebuilds skip needless ceremony; user-only datastores and partner consoles receive tight, load-safe, ready-to-run checks and commands. Scoping confirms real authoritative damage, surfaces active bleeding early and bounds damaged cohorts, copies, escaped effects and expiring inputs safely. Target state rests on authoritative truth and user-owned policy where impact or ambiguity exists, preserving intervening writes, lawful erasures, immutable ledgers, replay fitness and honest loss quarantine. Internal mutations wait behind containment or a verified cutoff without waiting on a permanent code fix, landing through disposable, concurrency- and retry-safe, trigger-controlled mechanisms. Live execution pins target and actor, rehearses realistically, earns explicit write consent separate from policy agreement, confirms canaries before scaling and halts cleanly on divergence or live harm. External compensations wait for internal reconciliation — allowing urgent pre-settlement voids once primary truth holds — with cross-channel exactly-once accounting and informed consent. Recover closes on independent value-level convergence or an owned settlement checkpoint, selective unwind of repair-scoped pauses without lifting active containment overrides, expiry-bound before-images and clean handoff of non-state follow-ups.
+Make wrong live state right again, together with the user — acting on the damage a fault already left behind, not on the fault: changing what the system holds, never what it does. Recovery scales to what the state is and who holds access: authoritative or customer-impacting cohorts require explicit policy, undo capture and staged consent, whereas verified derived-store rebuilds skip needless ceremony; user-only datastores and partner consoles receive tight, load-safe, ready-to-run checks and commands. Scoping confirms real authoritative damage and bounds damaged cohorts, copies, escaped effects and expiring inputs safely; unaddressed active bleeding halts recovery for containment, while parallel containment or user-chosen parallel prep still permits read-safe scoping and perishable-input preservation. Target state rests on authoritative truth and user-owned policy where impact or ambiguity exists, preserving intervening writes, lawful erasures, immutable ledgers, replay fitness and honest loss quarantine. Internal mutations wait behind containment or a verified cutoff and land through disposable, concurrency- and retry-safe, trigger-controlled mechanisms; direct bypass repairs proceed without waiting on a permanent code fix, while replays through a broken or non-idempotent consumer preserve expiring inputs and wait until that path is safe. Live execution pins target and actor, rehearses realistically, earns explicit write consent separate from policy agreement, confirms canaries before scaling and halts cleanly on divergence or live harm. External compensations wait for internal reconciliation — allowing urgent pre-settlement voids once primary truth holds — with cross-channel exactly-once accounting and informed consent. Recover closes on independent value-level convergence or an owned settlement or preserved-input checkpoint, selective unwind of repair-scoped pauses without lifting active containment overrides, expiry-bound before-images and preserved inputs, and clean handoff of non-state follow-ups.
 
-It falls short when recovery acts on view lag, scopes only tickets, misses copies, escaped effects or expiring inputs, dumps sprawling queries or hand-wavy commands on operators, settles policy silently, resurrects erased data or rewrites closed ledgers, repairs while bleeding continues, double-posts internal adjustments or replays on retry, chains policy or canary sign-off into live writes, pushes past abort limits or live-edits scripts unpreviewed, triggers cascades or double compensations, lifts active containment overrides prematurely, keeps personal data past retention or closes on exit codes. It overshoots when it scans hot primaries, stalls while windows close, sweeps older debt, debates policy or captures snapshots for trivially rebuildable derived stores, imposes multi-gate approval ceremony on cheap derived refreshes, rolls back whole databases, builds standing frameworks or app-code patches, sends alarmist notices, blocks on multi-day settlements or drifts into root cause, code fixes or prevention.
+It falls short when recovery acts on view lag, prepares through unaddressed active bleeding, scopes only tickets, misses copies, escaped effects or expiring inputs, dumps sprawling queries or hand-wavy commands on operators, settles policy silently, resurrects erased data or rewrites closed ledgers, repairs while bleeding continues, replays work through a broken or non-idempotent consumer, double-posts internal adjustments or replays on retry, chains policy or canary sign-off into live writes, pushes past abort limits or live-edits scripts unpreviewed, triggers cascades or double compensations, lifts active containment overrides prematurely, keeps personal data past retention or closes on exit codes. It overshoots when it scans hot primaries, stalls while windows close, blocks read-safe scoping or input capture during parallel containment, stalls direct bypass repairs on a code fix, sweeps older debt, debates policy or captures snapshots for trivially rebuildable derived stores, imposes multi-gate approval ceremony on cheap derived refreshes, rolls back whole databases, builds standing frameworks or app-code patches, sends alarmist notices, blocks on multi-day settlements or drifts into root cause, code fixes or prevention.
 
 ## Goals
 
@@ -17,15 +17,16 @@ It falls short when recovery acts on view lag, scopes only tickets, misses copie
 
 #### Scoping
 
-Authoritative damage is confirmed and active bleeding surfaced early via read-safe checks, cohorts are bounded by evidence across onset and async stragglers, and every copy, escaped effect and expiring input is traced — without loading hot primaries, sweeping older debt or stalling while windows close.
+Authoritative damage is confirmed via read-safe checks; unaddressed active bleeding halts for containment while parallel containment or user-chosen prep still permits read-safe scoping and input preservation; and cohorts, copies, escaped effects and expiring inputs are bounded across onset and async stragglers without loading hot primaries, sweeping older debt or stalling while windows close.
 
-*Falls short:* repairing view or replica lag, fixing only tickets, missing stragglers, copies or escaped effects, or letting active bleeding, expiring inputs or scheduled jobs worsen damage. *Overshoots:* scanning hot primaries, catching healthy records, chasing the last sliver while windows close, or sweeping in unrelated older debt.
+*Falls short:* repairing view or replica lag, scoping or rehearsing through unaddressed active bleeding, fixing only tickets, missing stragglers, copies or escaped effects, or letting expiring inputs or scheduled jobs worsen damage. *Overshoots:* scanning hot primaries, blocking read-safe scoping or perishable-input preservation during parallel containment, catching healthy records, chasing the last sliver while windows close, or sweeping in unrelated older debt.
 
 Why: missed records resurface in support and audits, while phantom targets, hot-primary scans or over-wide selection turn scoping itself into damage.
 
 **Desirable**
 
-- **Damage confirmation:** confirms authoritative live state is genuinely wrong — ruling out broken views or queries, stale replicas or self-healed lag — and surfaces active uncontained bleeding immediately.
+- **Damage confirmation:** confirms authoritative live state is genuinely wrong — ruling out broken views or queries, stale replicas or self-healed lag.
+- **Active-bleed gate:** halts recovery immediately for containment when active bleeding runs unaddressed, while permitting read-safe scoping and perishable-input preservation when containment runs in parallel or the user explicitly chooses parallel prep.
 - **Blast radius:** bounds the damaged set by evidence over authoritative data rather than complaints across onset and when new writes plus async stragglers stopped, stratified into distinct damage cohorts via replicas, offline exports or bounded indexed checks.
 - **Precision and recall:** checks selection both ways against an independent signal — event log, processor records or invariant check — exposing missed damaged rows and caught healthy ones.
 - **Data lineage:** traces damage into every copy and consequence — replicas, caches, indexes, warehouses, downstream consumers and escaped charges, emails, webhooks or partner state.
@@ -34,7 +35,7 @@ Why: missed records resurface in support and audits, while phantom targets, hot-
 **Undesirable**
 
 - **Phantom damage:** launching live repair over a broken query, stale replica, transient cache lag or self-healed retry without confirming authoritative state is wrong.
-- **Hot-primary scan:** running heavy unindexed scoping or verification scans on hot primaries instead of read-safe replicas, offline exports or bounded indexed checks.
+- **Scoping in the fire:** continuing scoping or rehearsal while active bleeding runs unaddressed instead of halting for containment.
 - **Streetlight effect:** scoping only what is easiest to see — tickets, the primary table or the obvious window — while derived copies, escaped effects and slow-built damage stay dark.
 - **Friendly fire:** widening selection until it catches healthy records, legitimate concurrent writes or already-repaired rows so the correction itself causes damage.
 - **Decay paralysis:** chasing certainty on the last sliver while customers stay wronged, writes pile onto damaged rows and retention or dispute windows close.
@@ -67,15 +68,16 @@ Why: logs show what happened, never what business remedy is fair — wrong targe
 
 #### Mechanism
 
-Internal mutations wait behind containment or a verified cutoff and land via the lightest disposable intervention — concurrency-guarded, retry-safe, trigger-controlled and backed by proportional before-images — without sledgehammer rollbacks, snapshot theater or standing frameworks.
+Internal mutations wait behind containment or a verified cutoff — keeping direct bypass repairs unblocked while holding replays through broken or non-idempotent consumers until the path is safe — and land via the lightest disposable intervention, concurrency-guarded, retry-safe, trigger-controlled and backed by proportional before-images, without sledgehammer rollbacks, snapshot theater or standing frameworks.
 
-*Falls short:* repairing while bleeding continues, clobbering concurrent writes or ignoring competing syncs, double-posting append-only entries or internal replays on retry, firing unintended triggers or mutating authoritative state without undo capture. *Overshoots:* blocking scoping during containment, waiting on a permanent code fix once containment holds, rolling back whole databases, snapshotting trivially rebuildable caches or growing scripts into frameworks or app-code patches.
+*Falls short:* repairing while bleeding continues, replaying work through a broken or non-idempotent consumer, clobbering concurrent writes or ignoring competing syncs, double-posting append-only entries or internal replays on retry, firing unintended triggers or mutating authoritative state without undo capture. *Overshoots:* waiting on a code fix for direct bypass repairs once containment holds, rolling back whole databases, snapshotting trivially rebuildable caches or growing scripts into frameworks or app-code patches.
 
-Why: unguarded internal writes fuse a repair bug into the original fault, while heavyweight machinery or permanent tooling inflates blast radius.
+Why: unguarded writes or broken-consumer replays compound the original fault, while needless code-fix waits stall safe bypasses and heavyweight machinery or permanent tooling inflates blast radius.
 
 **Desirable**
 
-- **Cutoff gate:** keeps scoping and rehearsal moving while a fault is live, applying no live repair until bleeding stops or a verified cutoff isolates the slice — without waiting on a permanent code fix once containment holds.
+- **Cutoff gate:** applies no live internal repair until active bleeding stops or a verified cutoff isolates the slice, halting for live containment if bleeding resumes uncontained.
+- **Replay-path safety:** once containment holds, proceeds with direct bypass repairs or replays through an already-sound, idempotent consumer without waiting on a permanent code fix; when replay relies on a broken or non-idempotent consumer, preserves expiring inputs and holds replay until that fix or hardening deploys rather than replaying into the fault or duplicating application logic.
 - **Proportional mechanism:** picks the lightest, cheapest-to-undo disposable intervention — rebuilding derived copies from authoritative truth in causal order so stale stores cannot re-corrupt them, posting adjusting entries or extracting values from a side-by-side backup restore over live row surgery or full rollback.
 - **Compare-and-swap:** applies in-place updates only while the observed bad value holds, guarding against competing syncs, reconcilers and queued retries so concurrent writes survive and stale payloads cannot re-corrupt rows.
 - **Internal idempotency:** guards append-only ledger adjustments, checkpointed backfills and internal job or event replays with deterministic idempotency keys or uniqueness constraints so timeouts and resumes never double-post or double-process internal state.
@@ -84,6 +86,7 @@ Why: unguarded internal writes fuse a repair bug into the original fault, while 
 **Undesirable**
 
 - **Mopping in a flood:** applying live repairs while the underlying fault still leaks new bad writes into the same set.
+- **Broken-path replay:** replaying dropped work through a broken or non-idempotent consumer — or duplicating application logic in a repair script — to avoid waiting on a code fix instead of preserving expiring inputs and holding replay.
 - **Lost update:** overwriting concurrent in-flight writes, or letting competing syncs, reconcilers or queued retries immediately re-corrupt repaired rows.
 - **Trigger cascade:** letting internal repair writes fire triggers, change-data-capture pipelines, webhooks or automated emails unexpectedly — or disabling shared triggers globally in a way that disrupts healthy concurrent traffic.
 - **Sledgehammer:** rolling back a whole database, failing over or freezing all writes for one table, turning bounded corruption into an outage.
@@ -106,7 +109,6 @@ Why: execution momentum turns policy alignment or untested scripts into blind fu
 **Undesirable**
 
 - **Blind surgery:** running unreviewed console writes, unpreviewed live SQL or mid-run script edits without a dry-run diff of counts, deltas and samples.
-- **Approval theater:** imposing multi-gate preview-and-canary approvals on cheap, load-safe derived-store refreshes with no customer impact.
 
 #### Make-whole
 
@@ -132,22 +134,22 @@ Why: money, messages and partner mutations leaving the system cannot roll back �
 
 #### Tie-out
 
-Value-level convergence is proved safely across stores, partners and neighbors; repair-scoped pauses unwind selectively without lifting active containment overrides; kept before-images carry an expiry; and stopping the fault, root cause and prevention hand off cleanly.
+Value-level convergence is proved safely across stores, partners and neighbors, or recovery closes at an owned settlement or preserved-input checkpoint; repair-scoped pauses unwind selectively without lifting active containment overrides; kept before-images and preserved inputs carry an expiry; and stopping the fault, root cause and prevention hand off cleanly.
 
-*Falls short:* closing on exit codes, counts or primary-only checks, leaving unexplained residuals, forgetting repair-scoped pauses, lifting active containment overrides prematurely or keeping personal data past retention. *Overshoots:* chasing static zero-diff on live tables, scanning hot primaries, blocking closure on multi-day settlements or drifting into debugging, code fixes or resilience engineering.
+*Falls short:* closing on exit codes, counts or primary-only checks, leaving unexplained residuals, forgetting repair-scoped pauses, lifting active containment overrides prematurely or keeping personal data past retention. *Overshoots:* chasing static zero-diff on live tables, scanning hot primaries, blocking closure on multi-day settlements or pending consumer fixes after preserving inputs, or drifting into debugging, code fixes or resilience engineering.
 
 Why: unverified repairs hide cross-store drift, careless unwinds reopen live faults or leak personal data, and perfectionism or scope drift blocks clean closure.
 
 **Desirable**
 
-- **Closed accounting:** proves value-level convergence via independent, read-safe checks across primary stores, derived copies, partners and untouched neighbors, accounting for every scoped record across repaired, compensated, quarantined or written-off, or closing at an owned settlement checkpoint.
-- **Bounded custody:** records policy rulings, landed changes and owned residuals, unwinds repair-scoped pauses and suppressed hooks in safe order once convergence holds without lifting active fault-containment overrides until the fault is fixed, and binds kept before-images and staging tables to an owner and retention expiry.
+- **Closed accounting:** proves value-level convergence via independent, read-safe checks across primary stores, derived copies, partners and untouched neighbors, accounting for every scoped record across repaired, compensated, quarantined or written-off, or closing at an owned settlement or preserved-input checkpoint.
+- **Bounded custody:** records policy rulings, landed changes and owned residuals, unwinds repair-scoped pauses and suppressed hooks in safe order once convergence holds without lifting active fault-containment overrides until the fault is fixed, and binds kept before-images, staging tables and preserved replay inputs to an owner and retention expiry.
 - **State-only boundary:** keeps recovery strictly to live state via disposable interventions, handing off stopping the fault, root-cause diagnosis, permanent code fixes, schema shifts and prevention cleanly to the user.
 
 **Undesirable**
 
 - **Self-confirming tie-out:** closing on script exit status, the same selection query that drove the repair, row counts or primary-only checks while values, derived copies, partners, untouched neighbors or cohort residuals still disagree.
-- **Reconciliation perfectionism:** chasing static zero-diff on actively mutating live tables or blocking session closure on multi-day external settlements.
-- **Toxic custody:** leaving temporary before-images or staging tables holding personal data alive past undo need or retention limits.
+- **Reconciliation perfectionism:** chasing static zero-diff on actively mutating live tables or blocking session closure on multi-day external settlements or pending consumer fixes after preserving replay inputs.
+- **Toxic custody:** leaving temporary before-images, staging tables or preserved replay inputs holding personal data alive past undo need or retention limits.
 - **Unwind hazard:** forgetting to re-enable repair-scoped pauses, or blindly lifting an active fault-containment override while the underlying fault is still live.
 - **Fault-fix drift:** sliding from repairing wrong live state into root-cause debugging, permanent code fixes, schema redesign or resilience engineering without the user's call.
