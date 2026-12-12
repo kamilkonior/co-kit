@@ -1,6 +1,6 @@
 # Artifact Router
 
-Read the single matching artifact file in full before authoring, updating or evaluating that artifact. Leave non-matching files unread, and do not load an artifact file for informal in-mode working notes.
+Read each matching artifact file in full before substantively authoring, updating, consolidating or evaluating that artifact. Leave non-matching files unread, and do not load an artifact file for informal working notes or for artifacts that are merely linked, mentioned or mechanically link-patched.
 
 - `task.md` — authoring, refining, splitting, consolidating or evaluating a standalone engineering work item, issue, ticket or handoff brief
 - `prd.md` — authoring, refining, closing or evaluating a Product Requirements Document (PRD), product brief or one-pager

@@ -16,7 +16,7 @@ It falls short when documentation publishes unverified copy-paste traps, narrate
 
 **Conditional.** Read a file in full only when its condition holds:
 
-- `../artifacts/router.md` — when the work centers on a specific living technical doc or scoped product or engineering artifact (such as a README, runbook, API reference, ADR, RFC or roadmap); follow it to read the single matching artifact file in full
+- `../artifacts/router.md` — when the work centers on one or more living technical docs or scoped product or engineering artifacts (such as a README, runbook, API reference, ADR, RFC or roadmap); follow it to read each matching artifact file in full
 
 #### Reader fit
 

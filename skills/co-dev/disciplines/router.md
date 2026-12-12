@@ -1,6 +1,6 @@
 # Discipline Router
 
-Read every matching discipline file in full before acting on surfaces it governs (more than one may apply). Leave non-matching files unread, and do not load disciplines for pure local internals that touch none of these domains.
+Read each discipline file in full before acting when it governs the active surface or risk (more than one may apply). Leave non-matching or merely tangential files unread, and do not load disciplines for pure local internals that touch none of these domains.
 
 - `data-and-state.md` — persistent storage, schemas, domain state lifecycles, derived views or data retention and deletion
 - `contracts.md` — cross-boundary or public interfaces such as APIs, RPCs, CLIs, SDKs, webhooks, event schemas, wire formats or plugin SPIs

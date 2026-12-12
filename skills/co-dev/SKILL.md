@@ -74,9 +74,9 @@ A goal that was not read cannot be held.
 - **Incoming mode:**
   - its mode file — always read (or re-read) in full
   - its required files — read in full if not yet loaded
-  - its conditional files — read in full only when their condition holds (before or mid-mode) and not yet loaded, leaving non-matching files unread; follow `disciplines/router.md` to every matching file
+  - its conditional files — read in full only when their condition holds (before or mid-mode) and not yet loaded, leaving non-matching files unread; follow `disciplines/router.md` to each discipline file that genuinely applies
 - **Cross-mode:**
   - `core.md` — read in full once; holds throughout
-  - `artifacts/router.md` — in any mode (or standalone), read when naming or authoring, updating or evaluating a shaped artifact (README, runbook, API reference, architecture, PR, message, changelog, work item, ADR, RFC, postmortem, skill feedback, AGENTS.md/project memory, etc. — not informal notes); follow it to the single matching file
+  - `artifacts/router.md` — in any mode (or standalone), read when naming or substantively authoring, updating, consolidating or evaluating one or more shaped artifacts (README, runbook, API reference, architecture, PR, message, changelog, work item, ADR, RFC, postmortem, skill feedback, AGENTS.md/project memory, etc. — not informal notes or merely mentioned or linked files); follow it to each matching file genuinely in scope
 - **Already-loaded files** *(except the incoming mode file)*:
   - re-read only if changed or no longer in full view *(as after a long session or summary)*
