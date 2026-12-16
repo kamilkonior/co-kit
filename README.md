@@ -42,7 +42,7 @@ Say what you need and the agent picks the fitting mode, or steer directly (see t
 /co-dev [mode] [artifact] <what you need>
 ```
 
-- **Pipeline:** `explore` → `design` → `plan` → `build` → `walkthrough` → `ship` — enter at the first unsettled step, stop early if reality settles it. Ask for `/co-dev sdlc` to let the agent move through the six while direction, acceptance, and shipping stay yours.
+- **Pipeline:** `explore` → `design` → `plan` → `build` → `walkthrough` → `ship` — enter at the first unsettled step, stop early if reality settles it.
 - **18 side-kicks** for everything around delivery:
   - **Find out:** `onboard`, `spike`
   - **Change:** `refactor`, `optimize`, `migrate`, `upgrade`, `harden`, `decommission`
