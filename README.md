@@ -4,7 +4,7 @@
 
 Working with an agent on real software shouldn't bury you in plausible output dumps, erode your grip on the codebase, or turn engineering into sifting through changes you barely recognize. Demos optimize for spectacle; real engineering still leaves you accountable for what ships.
 
-**`co-dev`** turns the agent back into genuine leverage — one mode at a time, switching only when you agree — so the agent does the legwork while your understanding, confidence, and craft grow with the work.
+**`co-dev`** turns the agent back into genuine leverage, one mode at a time (switching only when you agree), so the agent does the legwork while your understanding, confidence, and craft grow with the work.
 
 ```bash
 npx skills add kamilkonior/co-kit --skill co-dev
@@ -19,10 +19,10 @@ You do not need to learn 24 modes on day one. Keep coding however you already do
 
 | Moment | Run | What feels different |
 |---|---|---|
-| **Before you decide** | `/co-dev onboard <area>` | Builds working footing in unfamiliar or drifted code — **spine first**, interactively, not a folder tour or file dump — so you hold the ground before deciding instead of letting the agent decide for you. |
-| **Before you build** | `/co-dev grill <plan or RFC>` | Checks the repo first, then pressure-tests assumptions, pitfalls, and unmade forks **one turn at a time** — no polite nodding, no 20-question walls. |
+| **Before you decide** | `/co-dev onboard <area>` | Builds working footing in unfamiliar or drifted code (**spine first**, interactively, not a folder tour or file dump), so you hold the ground before deciding instead of letting the agent decide for you. |
+| **Before you build** | `/co-dev grill <plan or RFC>` | Checks the repo first, then pressure-tests assumptions, pitfalls, and unmade forks **one turn at a time** (no polite nodding, no 20-question walls). |
 | **Before you open a PR** | `/co-dev walkthrough` | Cold-reads an agent-written (or inherited) branch against untouched callers and omissions, builds the mental model in *your* head, and stops until the verdict is genuinely yours. |
-| **When something breaks** | `/co-dev troubleshoot <symptom>` | Proves root cause from live evidence before editing a single line — stopping the agent's guesswork patch-loops. |
+| **When something breaks** | `/co-dev troubleshoot <symptom>` | Proves root cause from live evidence before editing a single line, stopping the agent's guesswork patch-loops. |
 
 ## What changes in practice
 
@@ -42,7 +42,7 @@ Say what you need and the agent picks the fitting mode, or steer directly (see t
 /co-dev [mode] [artifact] <what you need>
 ```
 
-- **Pipeline:** `explore` → `design` → `plan` → `build` → `walkthrough` → `ship` — enter at the first unsettled step, stop early if reality settles it.
+- **Pipeline:** `explore` → `design` → `plan` → `build` → `walkthrough` → `ship`. Enter at the first unsettled step; stop early if reality settles it.
 - **18 side-kicks** for everything around delivery:
   - **Find out:** `onboard`, `spike`
   - **Change:** `refactor`, `optimize`, `migrate`, `upgrade`, `harden`, `decommission`
@@ -78,6 +78,6 @@ Hit friction or saw something work well? Draft an anonymized, session-grounded f
 
 ## License
 
-[co-kit Source-Available License](LICENSE) — minimal MIT-based license. Free to use, fork and run with AI systems, personally or commercially, with attribution.
+[co-kit Source-Available License](LICENSE): minimal MIT-based license. Free to use, fork and run with AI systems, personally or commercially, with attribution.
 
 No AI/ML model training, training datasets or synthetic training data without permission (TDM reserved under EU Directive 2019/790 Art. 4(3)).

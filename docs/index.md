@@ -7,7 +7,7 @@ description: Stay sane working with coding agents.
 
 Working with an agent on real software shouldn't bury you in plausible output dumps, erode your grip on the codebase, or turn engineering into sifting through changes you barely recognize. Demos optimize for spectacle; real engineering still leaves you accountable for what ships.
 
-**`co-dev`** turns the agent back into genuine leverage — one mode at a time, switching only when you agree — so the agent does the legwork while your understanding, confidence, and craft grow with the work.
+**`co-dev`** turns the agent back into genuine leverage, one mode at a time (switching only when you agree), so the agent does the legwork while your understanding, confidence, and craft grow with the work.
 
 ```bash
 npx skills add kamilkonior/co-kit --skill co-dev
