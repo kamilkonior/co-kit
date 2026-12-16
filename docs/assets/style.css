@@ -232,6 +232,66 @@ th {
   white-space: nowrap;
 }
 
+/* Articles */
+
+.post-header {
+  margin-bottom: 28px;
+}
+
+.post-header h1 {
+  margin-top: 6px;
+}
+
+.post-meta {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 0;
+}
+
+.post-list {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0 28px;
+}
+
+.post-list li {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border);
+  margin: 0;
+}
+
+.post-list li:first-child {
+  border-top: 1px solid var(--border);
+}
+
+.post-link {
+  font-weight: 600;
+  font-size: 1.05rem;
+  margin-right: 10px;
+}
+
+.post-desc {
+  margin: 4px 0 0;
+  font-size: 0.9375rem;
+  color: var(--muted);
+}
+
+.post-nav {
+  margin-top: 48px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 14px;
+}
+
+.post-nav-siblings {
+  display: flex;
+  gap: 16px;
+}
+
 /* Footer */
 
 .site-footer {

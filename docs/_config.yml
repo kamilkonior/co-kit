@@ -2,6 +2,9 @@ title: co-dev
 description: Stay sane working with coding agents.
 github_url: https://github.com/kamilkonior/co-kit
 
+permalink: /articles/:title/
+future: true
+
 markdown: kramdown
 kramdown:
   input: GFM
@@ -16,6 +19,11 @@ relative_links:
   collections: true
 
 defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: post
   - scope:
       path: ""
     values:
