@@ -1,63 +1,57 @@
 # co-kit
 
-**Co**llaborative **Kit**, a.k.a. human in the loop.
+**Stay sane working with coding agents.**
 
-The agent does the legwork. You make the calls.
+Working with an agent on real software shouldn't leave you tired, lost in your own codebase, and signing off on changes you don't fully hold. Demos optimize for spectacle; real engineering still leaves you accountable for what ships.
 
-A small set of agent skills for working *with* an agent instead of handing work over to it. The agent reads the code, lays out the options, recommends one and does the work. Whatever shapes the result — and anything hard to undo — waits for you.
+**`co-dev`** turns the agent back into genuine leverage — one mode at a time, switching only when you agree — so the agent does the legwork while your understanding, confidence, and craft grow with the work.
 
-The split is deliberate. An agent is fast, doesn't tire, and can keep a whole codebase in view. You know what the thing is for, and you are the one who has to live with it. These skills try to put each of you where you are strongest.
-
+```bash
+npx skills add kamilkonior/co-kit --skill co-dev
+# or: npx skills add kamilkonior/co-kit
 ```
-npx skills add kamilkonior/co-kit
-```
 
-## `co-dev` — Develop software
+Works with Claude Code, Codex, Antigravity, Cursor, and any agent supporting `SKILL.md`. No extra runtime.
 
-Develops software with you, one mode at a time. Each mode sets what you are optimizing for, and changes only with your agreement. Works on its own with no extra runtime.
+## Start here
 
-Say what you need and the agent picks the mode, or steer directly:
+You do not need to learn 24 modes on day one. Keep coding however you already do, and try **`co-dev`** at the four moments where agents usually cost you the most:
+
+| Moment | Run | What feels different |
+|---|---|---|
+| **Before you decide** | `/co-dev onboard <area>` | Builds working footing in unfamiliar or drifted code — **spine first**, interactively, not a folder tour or file dump — so you hold the ground before deciding instead of letting the agent decide for you. |
+| **Before you build** | `/co-dev grill <plan or RFC>` | Checks the repo first, then pressure-tests assumptions, pitfalls, and unmade forks **one turn at a time** — no polite nodding, no 20-question walls. |
+| **Before you open a PR** | `/co-dev walkthrough` | Cold-reads an agent-written (or inherited) branch against untouched callers and omissions, builds the mental model in *your* head, and stops until the verdict is genuinely yours. |
+| **When something breaks** | `/co-dev troubleshoot <symptom>` | Proves root cause from live evidence before editing a single line — stopping the agent's guesswork patch-loops. |
+
+## What changes in practice
+
+Same code ([decision-tree-v2](skills/decision-tree-v2), a 17k-line single-file CLI), zero extra prompting:
+
+| | Vanilla `"i need to understand it"` | `/co-dev onboard` |
+|---|---|---|
+| **Pacing** | Reference dump of every type, op, and query at once | Calibrated first slice to act safely, plus concrete paths for deeper dives |
+| **Verification** | Parroted `SKILL.md` and handed you `--test` to run | Checked `SKILL.md` & `.ts`/`.js` parity live, ran 822 tests, mapped safe vs. mutating commands |
+| **Boundaries** | Sounded complete; left you lost in 17k lines | Named what stayed uninspected and gave a line-range map to navigate without the agent |
+
+## When you want the full workflow
+
+Say what you need and the agent picks the fitting mode, or steer directly (see the [co-dev guide](docs/co-dev.md)):
 
 ```
 /co-dev [mode] [artifact] <what you need>
 ```
 
-See the [co-dev guide](docs/co-dev.md) for how-tos, all 18 side-kicks, 24 artifacts and automatic domain lenses.
+- **Pipeline:** `explore` → `design` → `plan` → `build` → `walkthrough` → `ship` — enter at the first unsettled step, stop early if reality settles it. Ask for `/co-dev sdlc` to let the agent move through the six while direction, acceptance, and shipping stay yours.
+- **18 side-kicks** for everything around delivery:
+  - **Find out:** `onboard`, `spike`
+  - **Change:** `refactor`, `optimize`, `migrate`, `upgrade`, `harden`, `decommission`
+  - **Check:** `test`, `review`, `grill`, `audit`, `hunt`
+  - **Fix & recover:** `troubleshoot`, `triage`, `recover`
+  - **Capture:** `document`, `retro`
+- **24 [shaped artifacts](docs/co-dev.md#artifacts)** (`pr`, `rfc`, `adr`, `runbook`, `agents`, `message`, …) & **[automatic domain lenses](docs/co-dev.md#automatic-domain-lenses)**.
 
-### Pipeline
-
-`explore` → `design` → `plan` → `build` → `walkthrough` → `ship` — enter where you are, stop early if reality settles it.
-
-| Mode | Use it when | Example |
-|---|---|---|
-| `explore` | you need grounded reality — constraints, leverage and tested premises — before deciding, or a deep trace of one mechanism | `/co-dev explore how events are stored today and what changing them would touch` |
-| `design` | you need a shape for the change | `/co-dev design how we should store events` |
-| `plan` | you need safe, verifiable steps that will get there | `/co-dev plan` |
-| `build` | you want the change made and proven locally | `/co-dev build` |
-| `walkthrough` | you want fresh-eyes inspection, ownership and a verdict on your branch or an inherited one | `/co-dev walkthrough` |
-| `ship` | you want an accepted change landed, live and confirmed healthy | `/co-dev ship` |
-
-Ask for `/co-dev sdlc` to let the agent move through the six on its own while direction, acceptance and shipping stay yours.
-
-### Beyond the pipeline
-
-Eighteen [side-kicks](docs/co-dev.md#side-kicks) cover the work around delivery:
-
-- **Find out:** `onboard`, `spike`
-- **Change:** `refactor`, `optimize`, `migrate`, `upgrade`, `harden`, `decommission`
-- **Check:** `test`, `review`, `grill`, `audit`, `hunt`
-- **Fix & recover:** `troubleshoot`, `triage`, `recover`
-- **Capture:** `document`, `retro`
-
-Modes also pair with [24 shaped artifacts](docs/co-dev.md#artifacts) (`agents`, `pr`, `rfc`, `adr`, `runbook`, `message`, …):
-
-```
-/co-dev retro agents
-/co-dev document pr
-/co-dev grill rfc
-```
-
-### Feedback
+## Feedback
 
 Hit friction or saw something work well? Draft an anonymized, session-grounded field report you can review and share:
 
@@ -65,22 +59,22 @@ Hit friction or saw something work well? Draft an anonymized, session-grounded f
 /co-dev skill-feedback
 ```
 
-## Other skills
-
-| Skill | What it does | Usage |
-|---|---|---|
-| `co-design` | Designs something with you — an architecture, feature, process, strategy or document — producing a written design that stands on its own. Works standalone. | `/co-design <topic>` |
-| `grill-me` | Interviews you about a design, one question at a time, until it's settled. Saves each session to `.co-kit/grill-me/<topic>.jsonl` so you can pick it back up later. | `/grill-me <topic>` |
-| `decision-tree` | A CLI memory for decisions: questions, options, selections and follow-ups in an append-only log. Answers what to decide next and what's already settled. | Ask the agent to track decisions |
-| `decision-tree-v2` | Next version of `decision-tree`: adds statements, a reason on every judgment, multi-op calls and displacement reporting. Log format is not compatible with `decision-tree`. | Ask the agent to track decisions |
-
-`grill-me` runs on `decision-tree`, so install those two together (requires Node 20+). `decision-tree-v2` works on its own (requires Node 20+).
-
 ## Star history
 
 <p align="center">
   <img src="assets/stars-history-minimal.jpeg" alt="Hand-drawn star history chart showing 2 stars today and projected flight velocity after you star it" width="680" />
 </p>
+
+## Standalone utilities
+
+`co-dev` is the main skill in this repository and supersedes `co-design` and `grill-me` for full workflows. These smaller standalone skills remain available if you want a single-purpose tool on its own:
+
+| Skill | What it does | Usage |
+|---|---|---|
+| `co-design` | Designs an architecture, feature, process, strategy, or document into a self-standing written design. | `/co-design <topic>` |
+| `grill-me` | Interviews you about a design, one question at a time, saving each session to `.co-kit/grill-me/<topic>.jsonl`. | `/grill-me <topic>` |
+| `decision-tree` | Append-only CLI memory for decisions (`grill-me` runs on this; requires Node 20+). | Ask the agent to track decisions |
+| `decision-tree-v2` | Next version of `decision-tree`: adds statements, a reason on every judgment, multi-op calls, and displacement reporting (Node 20+; log format not compatible with `decision-tree`). | Ask the agent to track decisions |
 
 ## License
 
