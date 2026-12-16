@@ -13,7 +13,7 @@ Demos burn limitless tokens for spectacle. Real engineering still leaves you acc
 The problem isn't that models are weak — they don't come with real engineering collaboration out of the box:
 
 - **Knowledge & cooperation:** The agent throws prose over the wall instead of collaborating — dumping information while staying quiet on pitfalls unless asked.
-- **Transfer & output:** Fast generation produces plausible-but-wrong dumps. Unpacking them to spot a miss wastes time, triggers thrashing, and pushes teams toward rubber-stamping — moving faster in the wrong direction.
+- **Transfer & output:** Fast generation produces plausible-but-wrong dumps. Unpacking them to spot a miss wastes time, triggers thrashing, and pushes toward rubber-stamping — moving faster in the wrong direction.
 - **Understanding:** Output arrives in an agent-friendly format that is suboptimal for human comprehension, widening the gap between what was generated and what the team actually holds.
 - **Accountability:** The team is accountable, not the agent — yet moving faster without a real collaboration layer steadily erodes their grip on the codebase.
 
