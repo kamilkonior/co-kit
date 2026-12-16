@@ -1,6 +1,6 @@
 # `co-dev`
 
-Develop software with an agent, one mode at a time — knowing in each what you are optimizing for. *Part of [co-kit](../README.md).*
+Develop software with an agent, one mode at a time — knowing in each what you are optimizing for. *Part of [co-kit](https://github.com/kamilkonior/co-kit).*
 
 Say what you need and the agent picks the mode, or steer directly:
 
@@ -74,7 +74,7 @@ Eighteen modes outside the pipeline. Enter cold or mid-work; return when done.
 
 ## Artifacts
 
-Pair any of the 24 shaped artifacts with a mode (`document` to write or prune, `review`/`grill` to critique, `retro` for `agents`), or call `/co-dev <artifact>` directly. Full criteria live in [artifacts/router.md](../skills/co-dev/artifacts/router.md).
+Pair any of the 24 shaped artifacts with a mode (`document` to write or prune, `review`/`grill` to critique, `retro` for `agents`), or call `/co-dev <artifact>` directly. Full criteria live in [artifacts/router.md](https://github.com/kamilkonior/co-kit/blob/main/skills/co-dev/artifacts/router.md).
 
 | Area | Artifacts |
 |---|---|
@@ -85,7 +85,7 @@ Pair any of the 24 shaped artifacts with a mode (`document` to write or prune, `
 
 ## Automatic domain lenses
 
-You do not invoke these. When work touches **data & state**, **contracts**, **concurrency & distribution**, **security & privacy**, **interaction**, **scale & performance**, **operability** or **probabilistic/AI systems**, `co-dev` loads the matching discipline from [disciplines/router.md](../skills/co-dev/disciplines/router.md) automatically.
+You do not invoke these. When work touches **data & state**, **contracts**, **concurrency & distribution**, **security & privacy**, **interaction**, **scale & performance**, **operability** or **probabilistic/AI systems**, `co-dev` loads the matching discipline from [disciplines/router.md](https://github.com/kamilkonior/co-kit/blob/main/skills/co-dev/disciplines/router.md) automatically.
 
 ## Feedback
 

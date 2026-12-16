@@ -1,0 +1,22 @@
+title: co-dev
+description: Stay sane working with coding agents.
+github_url: https://github.com/kamilkonior/co-kit
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+plugins:
+  - jekyll-optional-front-matter
+  - jekyll-relative-links
+
+relative_links:
+  enabled: true
+  collections: true
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
