@@ -21,7 +21,7 @@ Generating plausible output got cheap. Untangling plausible-but-wrong work got h
 
 ## Why today's baselines miss
 
-- **Plain chat** mixes exploring, designing, editing, and self-reviewing into one loop. Without a 15-line reminder prompt on every turn, you get reference dumps and guesswork patch-loops.
+- **Plain chat** mixes exploring, designing, editing, and self-reviewing into one loop. You get reference dumps and guesswork patch-loops.
 - **Plan mode** jumps into sequencing on insufficient information and throws a large plan over the wall. One small correction from you triggers a massive rewrite and another round of re-reading. Good for demos.
 - **Spec-driven development (SDD)** works well for execution and persistence once a shape is settled, not for forming one: generated specs and artifacts are still an agent dump, and another agent reviewing them only lints consistency. You still spend real effort reading the dump just to catch where it missed the goal, rewrite it again, and accumulate markdown slop that drifts as fast as the agent edits it.
 
