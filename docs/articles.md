@@ -8,8 +8,9 @@ permalink: /articles/
 
 Short notes on working with coding agents on real software.
 
+{% assign ordered_posts = site.posts | reverse %}
 <ul class="post-list">
-{% for post in site.posts %}
+{% for post in ordered_posts %}
   <li>
     <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title }}</a>
     <span class="post-meta">{{ post.date | date: "%b %-d, %Y" }}</span>

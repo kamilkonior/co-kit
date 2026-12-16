@@ -1,14 +1,14 @@
 ---
-title: Stay sane working with coding agents
-description: Why plain chat, plan mode, and spec-driven development miss on real software — and what changes with co-dev.
-date: 2026-12-16
+title: "Agents: great at codegen, poor at collaboration"
+description: High codegen capability is not enough — drift and poor collaboration create friction that drowns the net advantage.
+date: 2026-12-16 10:00:00 +0100
 ---
 
 Coding agents were supposed to feel like a game changer. On real software, they too often bury you in plausible output dumps, erode your grip on the codebase, and turn engineering into sifting through changes you barely recognize.
 
 Demos burn limitless tokens for spectacle. Real engineering still leaves you accountable for what ships — in PR review, six months later, and at 3 AM.
 
-## Four asymmetries of working with agents
+## The four asymmetries
 
 The problem isn't that models are weak — they don't come with real engineering collaboration out of the box:
 
@@ -27,31 +27,6 @@ Generating plausible output got cheap. Untangling plausible-but-wrong work got h
 
 ## A different baseline: `co-dev`
 
-**`co-dev`** keeps the work interactive until it settles — **one mode at a time**, switching only when you agree.
+**`co-dev`** keeps the work interactive until it settles — **one mode at a time**, switching only when you agree. Instead of freezing big artifacts while ideas are still moving, it separates understanding from shaping, shaping from sequencing, and building from cold review.
 
-Same code ([decision-tree-v2](https://github.com/kamilkonior/co-kit/tree/main/skills/decision-tree-v2), a 17k-line single-file CLI), zero extra prompting:
-
-| | Vanilla `"i need to understand it"` | `/co-dev onboard` |
-|---|---|---|
-| **Pacing** | Reference dump of every type, op, and query at once | Calibrated first slice to act safely, plus concrete paths for deeper dives |
-| **Verification** | Parroted `SKILL.md` and handed you `--test` to run | Checked `SKILL.md` & `.ts`/`.js` parity live, ran 822 tests, mapped safe vs. mutating commands |
-| **Boundaries** | Sounded complete; left you lost in 17k lines | Named what stayed uninspected and gave a line-range map to navigate without the agent |
-
-## Start with four moments
-
-Keep coding however you already do, and try **`co-dev`** where agents usually cost you the most:
-
-| Moment | Run | What changes |
-|---|---|---|
-| **Before you decide** | `/co-dev onboard <area>` | Builds working footing — spine first, not a file dump — so you hold the ground before deciding. |
-| **Before you build** | `/co-dev grill <plan or RFC>` | Checks the repo first, then challenges assumptions and unmade forks one turn at a time. |
-| **Before you open a PR** | `/co-dev walkthrough` | Cold-reads an agent-written or inherited branch until the mental model and verdict are yours. |
-| **When something breaks** | `/co-dev troubleshoot <symptom>` | Proves root cause from live evidence before editing a line. |
-
-```bash
-npx skills add kamilkonior/co-kit --skill co-dev
-```
-
-Works with Claude Code, Codex, Antigravity, Cursor, and any agent supporting `SKILL.md`. No extra runtime.
-
-See the full **[co-dev guide]({{ '/co-dev.html' | relative_url }})** or browse the source on **[GitHub](https://github.com/kamilkonior/co-kit)**.
+Next: **[co-dev in practice: four everyday moments]({{ '/articles/co-dev-in-practice-four-everyday-moments/' | relative_url }})** — four low-risk ways to try `co-dev` on your existing codebase and what actually changes in practice.
