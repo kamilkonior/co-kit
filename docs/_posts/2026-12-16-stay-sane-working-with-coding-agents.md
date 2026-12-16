@@ -8,16 +8,16 @@ Coding agents were supposed to feel like a game changer. On real software, they 
 
 Demos burn limitless tokens for spectacle. Real engineering still leaves you accountable for what ships — in PR review, six months later, and at 3 AM.
 
-## The asymmetries in default agent sessions
+## Four asymmetries of working with agents
 
-Default sessions don't fail because models are weak — the ecosystem is still young, and raw agents aren't built for real engineering collaboration out of the box:
+The problem isn't that models are weak — they don't come with real engineering collaboration out of the box:
 
 - **Knowledge & cooperation:** The agent throws prose over the wall instead of collaborating — dumping information while staying quiet on pitfalls unless asked.
 - **Transfer & output:** Fast generation produces plausible-but-wrong dumps. Unpacking them to spot a miss wastes time, triggers thrashing, and pushes teams toward rubber-stamping — moving faster in the wrong direction.
 - **Understanding:** Output arrives in an agent-friendly format that is suboptimal for human comprehension, widening the gap between what was generated and what the team actually holds.
 - **Accountability:** The team is accountable, not the agent — yet moving faster without a real collaboration layer steadily erodes their grip on the codebase.
 
-Generating plausible output got cheap. Untangling plausible-but-wrong work didn't.
+Generating plausible output got cheap. Untangling plausible-but-wrong work got harder.
 
 ## Why today's baselines miss
 
@@ -39,7 +39,7 @@ Same code ([decision-tree-v2](https://github.com/kamilkonior/co-kit/tree/main/sk
 
 ## Start with four moments
 
-Keep coding however you already do, and try **`co-dev`** where default agents cost you the most:
+Keep coding however you already do, and try **`co-dev`** where agents usually cost you the most:
 
 | Moment | Run | What changes |
 |---|---|---|

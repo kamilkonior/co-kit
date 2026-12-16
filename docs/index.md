@@ -17,7 +17,7 @@ Works with Claude Code, Codex, Antigravity, Cursor, and any agent supporting `SK
 
 ## Start here
 
-Keep coding however you already do, and try **`co-dev`** at the four moments where default agents cost you the most:
+Keep coding however you already do, and try **`co-dev`** at the four moments where agents usually cost you the most:
 
 | Moment | Run | What feels different |
 |---|---|---|
