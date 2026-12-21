@@ -18,7 +18,8 @@ On mode entry or switch, the active mode and any unread or out-of-view required 
   - [core/grounding.md](core/grounding.md)
   - [core/communication.md](core/communication.md)
 - **Conditional:**
-  - [core/longevity.md](core/longevity.md) — when work produces, updates, or evaluates durable outputs, records, commits, or retained temporary state, or at pauses, transitions, and handoffs
+  - [core/craft.md](core/craft.md) — when designing, writing, modifying, refactoring, testing, or evaluating internal software structure, code, or automated tests
+  - [core/longevity.md](core/longevity.md) — when work creates, updates, retires, or evaluates durable outputs, records, commits, or temporary workspace state, or at pauses, transitions, and handoffs
   - [disciplines/router.md](disciplines/router.md) — when work touches persistent state, cross-boundary contracts, concurrency or distribution, security or privacy, interactive surfaces, scale or performance, operability, or probabilistic/LLM systems
   - [artifacts/router.md](artifacts/router.md) — when substantively authoring, updating, consolidating or evaluating a shaped engineering artifact or outbound engineering message (not informal working notes or merely linked files)
 
