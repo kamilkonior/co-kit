@@ -1,105 +1,77 @@
 # Harden
 
-Bounded, predictable, diagnosable survivability under real faults, abuse, overload, and unattended operations lands as a proven local candidate across an agreed threat horizon while happy-path capability stays intact. Active live harm halts immediately for containment; residual risks, architectural ceilings, rollout or override-unwind prerequisites, acceptance, and external release remain in the user's hands.
+Targeted resilience and security hardening against faults, overload, abuse, misconfiguration, and unattended failure lands as a verified local candidate — or an agreed, always-green bankable, observe-first, or bounded compensating-control milestone — closing exposure classes with bounded, diagnosable failure behavior while valid caller contracts, steady-state envelopes, and deploy coexistence hold intact (or breaking tightenings stay user-ruled); or closes cleanly on pure subtraction, an already-hardened no-op, user-owned residual risk, active-crisis escalation, broken valid-baseline pause, clean retreat, or mode redirect — without sliding into live firefighting, auditing, hunting, open-ended diagnosis, refactoring, steady-state optimization, dependency upgrades, silent re-architecture, live migrations, unsolicited dossiers or walkthroughs, or external release.
 
-## References
+## Warrant and scope
 
-- **Required:**
-  - [../shared/robustness.md](../shared/robustness.md)
-  - [../shared/verification.md](../shared/verification.md)
-  - [../shared/coherence.md](../shared/coherence.md)
-  - [../shared/craft.md](../shared/craft.md)
-  - [../shared/candidate.md](../shared/candidate.md)
-- **Conditional:**
-  - [../shared/diagnosis.md](../shared/diagnosis.md) — when an unexpected failure, leak, regression, or flaky check resists quick inspection
-
-## Horizon
-
-Hardening maps exposed seams inside the agreed surface first — aligning threat horizon, cutline, and failure postures after inspecting the code on broad asks, or stating concise reopenable defaults on narrow ones — closes whole failure classes across every in-scope seam while flagging out-of-surface siblings rather than sprawling, and stops once the horizon holds with residual risks named.
+A hard floor escalates active uncontained harm or live exploitation immediately; suspected prior breaches or damaged historical state surface for user-owned sequencing without mistaking hardening for past-damage remediation or reflexively blocking harden-before-replay. From a checked baseline on valid affected behavior, hardening inspects live seams to align fault-and-threat scope and criticality tier (reopenable defaults on narrow asks), closes whole exposure classes in scope while flagging out-of-surface siblings, and honors no-ops, existing or bounded compensating controls, and residual risk — routing unrelated functional bugs, dedicated dependency upgrades, architectural ceilings, and live crossings out without overbuilding defenses or punting tractable work.
 
 **Desirable**
 
-- Threat horizon
+- Fault and threat model
 - Class-level sweep
+- Tier-matched rigor
+- Compensating control
 
 **Undesirable**
 
-- Implicit horizon
-- Horizon ceremony
+- Hardening in the fire
+- Harden-as-cure illusion
+- Unscoped hardening
+- Risk-model theater
 - Point-patch hardening
-- Horizon creep
+- Fortress overbuild
 - Sibling sprawl
+- Hardening punt
 
-## Compatibility
+## Boundary closure and degradation
 
-Tightening preserves happy-path contracts, rolling-deploy safety, boot prerequisites, and active post-incident containment overrides while bounding normal-path overhead — keeping any observe-first staging honest about live exposure with explicit graduation criteria and owner, without compatibility paralysis or rollout ceremony on greenfield or local seams.
+Exposure closes first by subtracting unneeded surfaces, privileges, or couplings, then wiring safe-by-default enforcement at structural chokepoints across equivalent sync, async, config, and declarative seams rather than opt-in wrappers or unenforced checks. Failure postures match invariant criticality — failing closed on trust, isolation, and integrity seams while degrading soft dependencies cleanly without bypassing invariants, swallowing corruption, or masking bugs — and defenses emit legible, non-amplifying signals distinct from routine errors without leaking sensitive data.
 
 **Desirable**
 
+- Subtractive hardening
+- Structural chokepoint
+- Deliberate failure posture
+- Invariant-preserving fallback
+- Guard visibility
+
+**Undesirable**
+
+- Front-door-only hardening
+- Paper armor
+- Resilience band-aid
+- Fallback invariant bypass
+
+## Calibration, compatibility, and safety
+
+Limits calibrate to observed traffic or marked provisional envelopes, staging uncertain live tolerances in honest observe-first mode with telemetry and graduation criteria rather than stalling, feigning active enforcement, or leaving shadow rules permanent. Checking live callers, stored data, and deployed configs ahead of enforcement preserves valid contracts, operational paths, rolling coexistence, deploy prerequisites, and active containment overrides while surfacing unavoidable breaking tightenings for user ruling. Added controls bound steady-state overhead and stay free of self-inflicted harm (weaponized lockouts, flapping limits, boot-bricking configs, cross-layer budget collisions) without freezing unsafe legacy behavior or adding ceremony on greenfield seams.
+
+**Desirable**
+
+- Calibrated bounds
 - Hyrum's law
 - Honest observe-first
-- Deploy prerequisites
-- Proportional overhead
 
 **Undesirable**
 
-- Happy-path breakage
-- Protection mirage
-- Deploy-time surprise
-- Overhead tax
-- Compatibility paralysis
-
-## Defenses
-
-Safeguards fit the target's actual runtime and domain — propagating deadlines, isolating fate with bulkheads and backpressure, recovering via jittered backoff without retry storms or metastable loops, anchoring bounds in traffic or marked provisional pre-launch envelopes, making failure postures explicit, and keeping persistent writes crash-safe and poison items quarantined without resilience theater.
-
-**Desirable**
-
-- Target-fit defenses
-- Deadline propagation
-- Bulkheads and backpressure
-- Jittered backoff
-- Calibrated bounds
-- Deliberate failure posture
-- Crash-safe state
-
-**Undesirable**
-
-- Shared fate
-- Retry storm
-- Metastable failure
-- Poison-pill loop
 - Arbitrary bounds
 - Calibration stall
-- Resilience theater
+- Happy-path breakage
+- Protection mirage
+- Permanent shadow defense
+- Iatrogenic defense
+- Deploy-time surprise
+- Overhead tax
+- Permissive lock-in
 
-## Diagnostics and lifecycle
+## Fault and adversarial proof
 
-When guards trip, peers degrade, or processes stop, the system emits actionable, redacted signals native to its runtime, fails fast on missing critical secrets, keeps startup, liveness versus readiness, batch overlap guards, and bounded shutdown truthful, and avoids secret leaks, outage log floods, coupled liveness probes, or bespoke telemetry sprawl.
-
-**Desirable**
-
-- Diagnosable failure
-- Guard visibility
-- Truthful lifecycle
-- Safe defaults
-
-**Undesirable**
-
-- Secret-leaking diagnostics
-- Log-flood amplification
-- Observability sprawl
-- Coupled liveness probe
-- Brittle lifecycle
-
-## Fault proof
-
-Every added safeguard is proved under isolated injected faults, abuse, overload, signals, or restarts at the real seam — confirming accurate redacted signals, clean steady-state recovery, and normal-burst pass-through across both observe and enforce paths — using deterministic checks without flaky sleeps, live-fire probes, or chaos platforms.
+Added or tightened controls are proved at real wired seams under isolated injected faults, overload, abuse, misconfiguration, or restarts — verifying accurate activation and defense signals, unharmed awkward-valid traffic, and clean recovery across enforced or staged observe-first paths. A hard floor keeps fault injection, load blasts, and adversarial probes off live production, unconsented shared systems, and third-party targets; closed classes earn lean deterministic regression pins without mocked-out illusions, flaky timeout sleeps, test sprawl, or chaos platforms.
 
 **Desirable**
 
 - Proven failure paths
-- Signal and redaction proof
 - Recovery proof
 - False-positive check
 
@@ -112,21 +84,19 @@ Every added safeguard is proved under isolated injected faults, abuse, overload,
 - Live-fire fault probe
 - Chaos theater
 
-## Boundaries
+## Convergence and handoff
 
-Tractable local safeguards, in-seam failure-path resource-leak fixes, and compensating defenses for unpatchable or held advisories finish inside hardening while active live harm halts immediately for containment; historical damaged live state surfaces for user-owned sequencing without reflexively blocking harden-before-replay, and functional bugs, patchable upstream upgrades, incompatible live crossings, product features, and architectural ceilings route cleanly out.
+Executable hardening lands in coherent, independently revertable, bisectable green slices (unwinding stalled edits to the last green checkpoint), followed by post-cleanup re-verification of the full combined candidate to catch conflicts across layered defenses. Unpatched live security flaws stay strictly private out of public records, commit trails, and channels; closure stays conversational inside the local boundary with a proportional brief covering closed classes, tightened defaults or caller impacts, fail-modes, and applicable graduation or rollout prerequisites, transfer bounds, and accepted residual risks — without prose-only critique, unsolicited dossiers, or external release.
 
 **Desirable**
 
-- Surface, don't mask
-- Live-harm gate
-- Architectural ceiling
-- Hardening boundary
+- Bisectable hardening slices
+- Hardening brief
 
 **Undesirable**
 
-- Resilience band-aid
-- Hardening in the fire
-- Blanket state pause
-- Wrapper accretion
-- Hardening punt
+- Defense-interaction blind spot
+- Prose-only hardening
+- Blind rollout handoff
+- Unpatched-flaw leak
+- Unsolicited hardening dossier

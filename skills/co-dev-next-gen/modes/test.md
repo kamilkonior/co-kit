@@ -1,125 +1,123 @@
 # Test
 
-Durable, high-signal automated tests, evals, and harnesses land as a verified local candidate — raising regression confidence, characterizing legacy behavior honestly, deflaking unreliability at its cause, or pruning obsolete weight — while production code, external behavior, and CI gates remain unchanged. Acceptance, production fixes, seam refactoring, and release remain outside this mode.
+A dedicated automated-verification campaign — building, strengthening, characterizing, deflaking, accelerating, or pruning tests, evals, and harnesses — lands as a verified local candidate delivering fast, deterministic, fault-sensitive confidence over real risk while production code, behavior, and agreed CI gate rigor hold intact; or closes cleanly on pure subtraction, an already-guarded or static-sufficient no-op, a vanity-metric narrowing, or a recoverable pause on untestable seams, contract ambiguity, a product-side or opaque failure, or a high-risk harness or access blocker — without sliding into production fixes or seam refactoring, open-ended diagnosis, throwaway adversarial hunting, standards auditing, unsolicited reports or walkthroughs, or external release.
 
-## References
+## Portfolio and pruning
 
-- **Required:**
-  - [../shared/verification.md](../shared/verification.md)
-  - [../shared/craft.md](../shared/craft.md)
-  - [../shared/coherence.md](../shared/coherence.md)
-  - [../shared/candidate.md](../shared/candidate.md)
-- **Conditional:**
-  - [../shared/diagnosis.md](../shared/diagnosis.md) — when deflaking unreliable tests, attributing flaky failures, or investigating an unexpected failure, broken baseline, or suspected defect
-
-## Portfolio
-
-Effort concentrates on high-consequence contracts, boundaries, and failure modes at the cheapest layer that exercises the real failure seam, pruning dead or redundant tests as readily as adding coverage without chasing vanity percentages, duplicating rules across layers, or recklessly dropping safety nets.
+Effort targets high-consequence contracts, boundaries, and failure modes at the cheapest verification layer and fitting modality exercising the real failure seam, stopping early when existing checks or static guarantees suffice and pruning redundant or obsolete checks after confirming risk stays guarded and order-independent — without chasing vanity percentages, duplicating rules across layers, hoarding dead weight, or dropping safety nets blindly.
 
 **Desirable**
 
-- Risk-weighted coverage
-- Right test level
-- Suite pruning
+- Risk-weighted portfolio
+- Fault-seam layer
+- Modality fit
+- Verified subtraction
 
 **Undesirable**
 
+- Coverage vanity
 - Ice-cream cone
 - Layer duplication
-- Happy-path myopia
-- Coverage vanity
 - Reckless pruning
+- Test hoarding
 
-## Oracle
+## Oracles and fault sensitivity
 
-Tests assert observable contracts and state transitions against real collaborators or contract-verified fakes, proving new or strengthened oracles actually fail when guarded behavior breaks (preferring collaborator-seam falsification and never touching uncommitted source) without mocking away integration risk, mirroring production formulas, or relying on sprawling snapshots.
+Checks assert observable contracts and invariants with self-diagnosing failures — verifying that new or non-trivial oracles actually fail for the right reason when guarded behavior breaks (without touching uncommitted source or leaving temporary probes behind), keeping legacy characterization pins strictly apart from endorsed specification while flagging suspicious quirks, and reviewing golden or snapshot diffs intentionally rather than trusting first-run greens, mirroring production logic, ratifying bugs, or chasing exhaustive mutation scores.
 
 **Desirable**
 
-- Observable contract
-- Real collaborators
-- Verified fake
 - Sensitivity proof
+- Characterization pin
+- Quirk vs. spec
+- Self-diagnosing failure
 
 **Undesirable**
 
-- Mock mirror
-- Fake drift
+- Rubber-stamp green
+- Wrong-reason red
 - Mirrored logic
+- Bug ossification
 - Snapshot sprawl
-- Sensitivity mirage
-- In-place probe reflex
+- Mutation obsession
 
-## Invariance
+## Harnesses, doubles, and seams
 
-Production code and behavior stay unchanged in the delivered result: undocumented legacy behavior is pinned explicitly as observed reality rather than endorsed specification, discovered defects and races surface with evidence, and structural testability walls are met with practical coarse black-box nets or explicit seam trade-offs rather than production edits or brittle hacks.
+Infrastructure favors fast, hermetic real local collaborators over mocks, binds unavoidable fakes to shared contract-parity checks, keeps test intent locally explicit — using inline cases, default-rich builders, or expressive generators where setup earns them — rather than opaque fixtures or helper labyrinths, and handles untestable production seams via coarse outer black-box nets or an explicit user trade-off to pause for seam refactoring rather than reflection hacks, production test branches, unit-test purism, or test-DSL overbuild.
 
 **Desirable**
 
-- Characterization pin
-- Bug-vs-spec flag
+- Real collaborators
+- Verified fake
+- DAMP clarity
+- Test data builder
 - Seam negotiation
 
 **Undesirable**
 
-- Stealth prod edit
-- Bug ossification
-- Test-induced design damage
-- Seam contortion
+- Fake drift
+- Mystery guest
+- Test-helper labyrinth
 - Unit-test dogma
+- Seam contortion
+- Test-DSL overbuild
 
-## Isolation and stability
+## Determinism, isolation, and deflaking
 
-Default suites stay hermetic, order-independent, parallel-safe, and offline across environments and clocks while probabilistic evals and opt-in live-sandbox tiers sit behind explicit non-default gates; intermittent failures are attributed to test-side causes, stochastic variance, external instability, or production races before acting, stress-proving deterministic deflakes without masking flakes, sterilizing real concurrency, or silently quarantining tests.
+Default suites stay order-independent, parallel-safe, and offline across state, clocks, locales, and replayable seeds — promoting failing randomized inputs into deterministic regressions while gating probabilistic evals and opt-in live sandboxes outside default runs. Flakes are attributed across harness defects, stochastic variance, external instability, or suspected production races before acting — eliminating timing, state, and environment couplings at their harness cause, stress-proving stability along the cured failure axis, confining unavoidable external-blocker skips to user-consented expiry-bounded quarantines, and routing opaque or product-side races out with reproducers intact rather than masking flakes or sterilizing concurrency.
 
 **Desirable**
 
-- Hermetic isolation
-- Explicit non-default gates
+- Gated live and eval suites
 - Controlled nondeterminism
 - Flake attribution
 - Stress-proven deflake
+- Bounded quarantine
 
 **Undesirable**
 
 - Sleep-and-pray
 - Retry papering
+- Single-pass deflake
 - Silent quarantine
 - Order-dependent suite
 - Ambient coupling
 - Sterilized concurrency
+- Product-bug detour
 
-## Harness
+## Speed and CI economics
 
-Tests, fixtures, and lean builders explain their causal scenario in place, diagnose failures immediately, and stay fast enough for continuous local use — speeding up slow suites from measured bottlenecks without hidden fixtures, helper labyrinths, infrastructure bloat, or sacrificing real seams for vanity speed.
+Feedback loops accelerate from measured suite bottlenecks rather than guesses — amortizing immutable bootstrap while keeping per-test state isolated, unblocking safe parallelism, organizing tiered local, PR, and owned heavy or scheduled cadences, preserving signal parity across speedups, and keeping CI-gate or runner-spend shifts user-consented without bloating the inner loop, stripping checks, shipping brittle impact skipping, or overbuilding runner infrastructure.
 
 **Desirable**
 
-- DAMP clarity
-- Test data builder
-- Actionable failure
-- Fast feedback loop
+- Profile-first speedup
+- Shared immutable bootstrap
+- Tiered feedback cadence
 
 **Undesirable**
 
-- Mystery guest
-- Test-helper labyrinth
-- Slow-suite creep
-- Vanity speed
-- Infrastructure creep
+- Inner-loop bloat
+- Hollow speedup
+- Unsafe parallelization
+- Nightly graveyard
+- Fragile test skipping
+- Gate erosion
+- Runner overbuild
 
-## Boundaries
+## Campaign and handoff
 
-Test delivers executable local suite and harness improvements with CI gates intact — keeping tractable test-side leverage in hand rather than stopping at prose critique, weakening gates, bouncing tractable work upstream, or detouring into production changes, seam refactoring, fault defenses, tuning, or throwaway adversarial probing.
+Executable local verification improvements land incrementally verified against a measured baseline while production code and behavior stay unchanged — routing discovered bugs, bottlenecks, resilience gaps, or deep structural walls cleanly. Closure stops inside the local boundary with a proportional brief covering coverage deltas, measured speed or flake shifts, pruned or weakened checks, and residual verification bounds, without prose-only critique, punting solvable test work upstream, unsolicited reports, or external release.
 
 **Desirable**
 
 - Executable delivery
-- Suite boundary
+- Campaign brief
 
 **Undesirable**
 
 - Report-only critique
-- Gate erosion
-- Suite detour
-- Test-side punt
+- Stealth prod edit
+- Solvable-test punt
+- Unsolicited test report
+- Release drift

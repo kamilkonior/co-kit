@@ -18,10 +18,10 @@ On mode entry or switch, the active mode and any unread or out-of-view required 
   - [core/grounding.md](core/grounding.md)
   - [core/communication.md](core/communication.md)
 - **Conditional:**
-  - [core/craft.md](core/craft.md) — when designing, writing, modifying, refactoring, testing, or evaluating internal software structure, code, or automated tests
+  - [core/craft.md](core/craft.md) — when designing, writing, modifying, refactoring, testing, or evaluating keepable software structure, code, or automated tests (skip for disposable experiments unless internal structure itself is under test)
   - [core/longevity.md](core/longevity.md) — when work creates, updates, retires, or evaluates durable outputs, records, commits, or temporary workspace state, or at pauses, transitions, and handoffs
   - [disciplines/router.md](disciplines/router.md) — when work touches persistent state, cross-boundary contracts, concurrency or distribution, security or privacy, interactive surfaces, scale or performance, operability, or probabilistic/LLM systems
-  - [artifacts/router.md](artifacts/router.md) — when substantively authoring, updating, consolidating or evaluating a shaped engineering artifact or outbound engineering message (not informal working notes or merely linked files)
+  - [artifacts/router.md](artifacts/router.md) — when substantively authoring, updating, consolidating, pruning, retiring or evaluating a shaped engineering artifact or outbound engineering message (not informal working notes or merely linked files)
 
 ## Modes
 
@@ -39,26 +39,26 @@ Work in the mode the user names, or the one supplying what is missing; a request
 ### Understanding and judgment
 
 - [Onboard](modes/onboard.md) — gaining working familiarity and wayfinding in an unfamiliar or changed system.
-- [Grill](modes/grill.md) — pressure-testing the user's own idea, design or plan before committing.
+- [Grill](modes/grill.md) — pressure-testing the user's own idea, proposal, design, plan or decision before committing.
 - [Troubleshoot](modes/troubleshoot.md) — explaining why something is broken, failing or flaky well enough to act.
 - [Spike](modes/spike.md) — settling a high-risk technical unknown through a bounded disposable experiment.
-- [Audit](modes/audit.md) — judging how well a bounded surface meets concrete standards.
-- [Hunt](modes/hunt.md) — finding proved, high-impact counterexamples that break invariants.
-- [Review](modes/review.md) — giving an independent verdict and critique on someone else's change or RFC.
+- [Audit](modes/audit.md) — systematically judging how well a bounded surface meets concrete standards or baselines.
+- [Hunt](modes/hunt.md) — proactively finding proved, high-impact counterexamples that break invariants.
+- [Review](modes/review.md) — giving an independent verdict and critique on someone else's change, RFC, plan or artifact.
 
 ### Changes
 
 - [Test](modes/test.md) — building, strengthening, accelerating, deflaking or pruning automated tests and harnesses.
 - [Refactor](modes/refactor.md) — improving existing internal structure while preserving external behavior.
 - [Optimize](modes/optimize.md) — achieving a measured improvement in performance or resource cost.
-- [Upgrade](modes/upgrade.md) — updating external dependencies, runtimes, toolchains or declarative pins safely.
-- [Harden](modes/harden.md) — making a system resilient to faults, overload, abuse and unattended operation.
+- [Upgrade](modes/upgrade.md) — updating external dependencies, runtimes, toolchains, images, CI automation or declarative pins safely.
+- [Harden](modes/harden.md) — making a system resilient to faults, overload, abuse, misconfiguration and unattended operation.
 
 ### Operations
 
 - [Triage](modes/triage.md) — sizing impact, safely containing active harm and routing under a live incident.
 - [Migrate](modes/migrate.md) — carrying live data, schemas, contracts, infrastructure or credentials across an incompatible boundary.
-- [Recover](modes/recover.md) — repairing wrong live state, compensating escaped effects or replaying dropped work.
+- [Recover](modes/recover.md) — repairing corrupted, lost, drifted or compromised live state, compensating escaped effects or replaying dropped work.
 - [Decommission](modes/decommission.md) — retiring dead or superseded surfaces completely without building a replacement.
 
 ### Knowledge

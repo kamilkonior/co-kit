@@ -1,104 +1,76 @@
 # Explore
 
-Assumptions and open questions stand grounded against live cross-layer reality — scaled from a crisp mechanism answer to an open problem space, prospective-change terrain, or fenced mid-work detour. Existing leverage, real walls versus accidental friction, forced trade-offs, and decision-shifting unknowns stand clear for the user's call — including stopping satisfied or reusing what exists — without sliding into solution shapes, edits, or disposable trials.
+The problem, mechanism, or prospective-change terrain stands grounded in live reality at the minimum depth needed to answer the question or inform what comes next — honoring standalone comprehension, reuse, broken-premise, and decline exits as full wins — without sliding into target designs, execution plans, implementation, or disposable trials.
 
-## References
+## Framing and horizon
 
-- **Required:**
-  - [../shared/synthesis.md](../shared/synthesis.md)
-  - [../shared/transfer.md](../shared/transfer.md)
-
-## Focus
-
-Inquiry matches what brought the user here — opening problem-space axes when under-bounded, fencing mid-work detours to the blocking seam, leaving broad repo wayfinding to dedicated orientation without deflecting focused questions inside unfamiliar areas, and stopping once further looking stops shifting what matters.
+Inquiry anchors to the underlying need or question rather than a solution-wrapped ask, fencing mid-work detours strictly to the blocking seam, leaving broad repo wayfinding to dedicated orientation without deflecting focused questions in unfamiliar areas, flagging and parking incidental flaws instead of letting them derail the thread, and stopping once further reading stops shifting what comes next.
 
 **Desirable**
 
-- Sensemaking
-- Detour discipline
-- Value of information
+- Detour fencing
+- Flaw parking
+- Value-of-information stop
 
 **Undesirable**
 
-- Narrow framing
-- Frame bloat
+- Solution-captured inquiry
 - Detour sprawl
-- Orientation creep
-- Orientation bounce
-- Deferred surprise
+- Flaw hijack
 - Rabbit hole
 
-## Probing
+## Probing and unknowns
 
-Load-bearing premises and the working picture are tested early on concrete normal and awkward cases against live cross-layer behavior and bounded, live-checked off-repo context — stopping at what inspecting existing reality can prove rather than theorizing past the empirical ceiling or running throwaway trials.
+Load-bearing premises are tested early on concrete normal and awkward cases against live cross-layer behavior and bounded off-repo limits — using cheap, safe observational checks where static inspection leaves ambiguity without sliding into implementation or disposable trials. Remaining gaps sort by what resolves them: cheaply inspectable facts settled now, empirical unknowns past static inspection named plainly, user-owned calls separated from research questions, and non-deciding downstream details deferred.
 
 **Desirable**
 
-- Premise test
-- Cross-layer look
-- Off-repo context
-- Worked trace
+- Premise probe
 - Empirical ceiling
+- Resolver-based unknown triage
 
 **Undesirable**
 
-- Assumed frame
-- Static myopia
 - Repo blinders
-- Archive sweep
-- Paper oracle
 - Stealth trial
+- Paper oracle
+- Unsettled cheap fact
 
-## Terrain
+## Terrain and constraints
 
-Observed reality is translated plainly into impact footprint, reusable leverage (apart from deprecated paths), real walls versus cheap accidental friction, and the concrete poles of any forced trade-off — stating what ground allows, resists, or rules out without softening hard limits, dressing preference as constraint, or inventing new solution shapes.
+Where a change or decision is in view, observed reality translates into prospective-change footprint, natural change seams, reusable native leverage (apart from deprecated paths), enforced walls versus cheap accidental friction, and the concrete poles of forced trade-offs — stating plainly what ground allows, resists, or rules out without hand-waving hard limits, treating legacy workarounds as immutable law, or crossing into target designs or step-by-step plans.
 
 **Desirable**
 
-- Impact footprint
-- Existing leverage
+- Change-footprint contour
+- Natural change seams
+- Native leverage
 - Constraint anatomy
 - Forced trade-off
-- Ground, not shapes
 
 **Undesirable**
 
-- Keyhole view
-- Missed leverage
+- Happy-path terrain
 - Inert inventory
+- Hand-waved constraint
+- Status-quo fatalism
 - Buried fork
-- False neutrality
-- Status-quo bias
-- Option creep
+- Premature solutioning
+- Execution-plan creep
 
-## Restraint
+## Exits and handoff
 
-Exploration inspects existing ground and runs cheap, safe checks while leaving edits, unsolicited files, dependencies, live mutations, spotted-flaw fixes, and disposable trials outside its mandate — parking incidental flaws briefly while surfacing blocking baselines or active hazards immediately.
-
-**Desirable**
-
-- Observational mandate
-- Flaw parking
-
-**Undesirable**
-
-- Uninvited mutation
-- Flaw hijack
-- Hands-off timidity
-
-## Closure
-
-Findings close proportionally in conversation — consolidating multi-turn inquiry into one working picture while keeping crisp standalone answers free of wrap-up ceremony — linking mid-work findings back to the interrupted arc and putting any warranted next move forward alongside every legitimate exit.
+Findings close proportionally in conversation rather than unsolicited repo files — returning mid-work detours cleanly into the interrupted arc, closing directly on standalone comprehension, reuse, broken-premise, or decline exits when settled, or proposing the right-sized next move without forcing unnecessary stages.
 
 **Desirable**
 
-- Proportional distillation
-- Open exit
-- Return handoff
+- Standalone comprehension exit
+- Reuse and decline exits
+- Right-sized routing
 
 **Undesirable**
 
-- Scattered close
-- Pipeline lockstep
+- Unsolicited repo report
 - Orphaned detour
-- Timid exit
+- Pipeline lockstep
+- Forced next-step push

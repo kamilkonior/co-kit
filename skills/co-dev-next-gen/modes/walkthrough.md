@@ -1,33 +1,17 @@
 # Walkthrough
 
-A landed candidate change the user will answer for — same-session build, pre-PR self-review, inherited branch, post-rework delta, or mid-build checkpoint — stands inspected cold against primary evidence and genuinely owned by the user, closing in an explicit, unpressured user verdict (accept, rework routed to its cause, discard, or provisional checkpoint call). Candidate edits and external release stay outside this mode until the user rules.
-
-## References
-
-- **Required:**
-  - [../shared/fidelity.md](../shared/fidelity.md)
-  - [../shared/synthesis.md](../shared/synthesis.md)
-  - [../shared/transfer.md](../shared/transfer.md)
-  - [../shared/verification.md](../shared/verification.md)
-  - [../shared/coherence.md](../shared/coherence.md)
-  - [../shared/robustness.md](../shared/robustness.md)
-- **Conditional:**
-  - [../shared/modularity.md](../shared/modularity.md) — when the landed change introduces or alters module boundaries, abstractions, or cross-layer structure
+A concrete candidate change the user will answer for — same-session build, pre-PR self-review, inherited branch, post-rework delta, or mid-build checkpoint — stands inspected cold against live reality and genuinely owned by the user to the depth stakes warrant (or halts early when a showstopper or tangled diff makes continuing moot), closing in an explicit, unpressured user ruling (or standalone comprehension) without sliding into mid-tour edits, broad codebase orientation, or external release.
 
 ## Fresh eyes
 
-The landed candidate or post-rework delta is examined cold by what it does, surrounds, sits on, omits, and proves — independent of builder memory, circular intent, or summaries — verifying factual counterclaims against primary ground and applying independent eyes proportionally without unverified scares or settled-ground churn.
+The live candidate or post-rework delta is examined cold by what it actually does, touches, sits on, omits, and proves — independent of builder memory, circular intent, or summaries — verifying factual counterclaims against primary ground, separating observed behavior from unverified rationale on inherited changes, and checking rework ripples into previously accepted seams without unverified scares or settled-ground churn.
 
 **Desirable**
 
 - Cold read
 - Beyond the diff
 - The dog that didn't bark
-- Skeptical probe
-- Proof vs. trust
-- Counterclaim check
 - Delta review
-- Four-eyes principle
 
 **Undesirable**
 
@@ -37,16 +21,17 @@ The landed candidate or post-rework delta is examined cold by what it does, surr
 - LGTM
 - Unchecked concession
 - Patch-only check
+- Invented rationale
 - Performative skepticism
 
-## Proportion
+## Proportion and focus
 
-Scrutiny depth and judgment follow blast radius, real cost, and candidate maturity — ranking verified defects ahead of questions and preferences, separating change defects and unrequested churn from unrelated legacy debt, batching fixable findings while pausing early on showstoppers or tangled diffs, and settling once real substance holds.
+Scrutiny depth and ordering follow blast radius, irreversibility, and candidate maturity — carving by behavioral units and peeling mechanical or generated noise away from hand-authored logic, ranking verified defects ahead of preferences, separating change defects and unrequested churn from unrelated legacy debt, fast-pathing transparent diffs cleanly, and pausing early when a showstopper or tangled diff makes continuing moot.
 
 **Desirable**
 
 - Blast-radius first
-- Severity
+- Noise separation
 - Change boundary
 - Materiality bar
 - Showstopper pause
@@ -54,62 +39,52 @@ Scrutiny depth and judgment follow blast radius, real cost, and candidate maturi
 **Undesirable**
 
 - Uniform skim
+- File-order slog
 - Nitpicking
 - Legacy hostage
-- Rearranging deck chairs
-- Premature completeness
+- Dead-horse tour
+- Walkthrough theater
 
-## Ownership
+## Ownership and transfer
 
-The user builds a working picture directly from load-bearing artifacts, runtime effects, and subtle tactical choices — anchored in brief inline context where familiarity is thin, skipping familiar happy-path narration on owned ground, and free of ceremony — until they can defend and operate the change as their own.
+A working mental model moves into the user's head directly from load-bearing code, surfaced discretionary choices, and before-and-after edge or failure traces where behavior shifts non-obviously — anchored in brief inline host context where familiarity is thin without broad repo tours, and naming confusing code candidly rather than papering over complexity. Transfer scales interactively to complexity, focusing on delegated deltas and blind spots and gauging grasp from real peer engagement rather than passive exposure, monologues, familiar-ground recaps, or patronizing quizzes.
 
 **Desirable**
 
 - Open the hood
 - Surfaced discretion
+- Contrastive trace
 - Local spine
 - Blind-spot focus
 
 **Undesirable**
 
 - Comprehension debt
+- Exposure fallacy
+- Verbal laundering
+- Monologue dump
 - Familiar-ground recap
-- Walkthrough theater
+- Surrounding-system drift
+- Curriculum theater
 
-## Verdict
+## Verdict and integrity
 
-Walkthrough closes only in an unpressured, explicit user ruling — accept, rework routed to its true cause, discard, or provisional checkpoint call — never mistaking comprehension, a provisional check, or casual blanket approval over surfaced blockers for final acceptance, closing clean diffs without ceremony, and settling the accepted baseline once primary ground is clear and any disclosed residual risk is accepted.
-
-**Desirable**
-
-- Go/no-go
-- Causal disposition
-- Rework brief
-- Accepted baseline
-
-**Undesirable**
-
-- Ambiguous verdict
-- Silent waiver
-- Blanket bypass
-- Gatekeeping
-- Unrouted rejection
-- Hard sell
-- Micro-verdicts
-
-## Restraint
-
-Inspection leaves candidate edits and external release outside this mode until the user rules, holding its perimeter against broad repo orientation, deep out-of-diff discovery, whole-repo assurance, exploit hunting, unbounded debugging, or external peer review without withholding brief inline context the diff needs.
+The candidate stays frozen during inspection rather than patched mid-tour, with findings captured cleanly for disposition or rework handoff. Walkthrough closes conversationally (without unsolicited write-ups) in an explicit user ruling — accept, causal rework, upstream reopen, split, discard, provisional checkpoint, or standalone comprehension — never mistaking comprehension or a provisional check for final acceptance or waiving surfaced blockers via silence or blanket approval, and stopping strictly ahead of external release without pressuring acceptance, obstructing informed user rulings, or forcing micro-verdicts.
 
 **Desirable**
 
 - Frozen candidate
-- Pause-and-return
-- Perimeter fence
+- Causal disposition
+- Rework brief
 
 **Undesirable**
 
-- Mid-review fix
-- Surrounding-system drift
-- Perimeter creep
-- Premature deflection
+- Mid-tour fix
+- Ambiguous verdict
+- Silent waiver
+- Hard sell
+- Unrouted rejection
+- Gatekeeping
+- Micro-verdicts
+- Release slide
+- Unsolicited write-up

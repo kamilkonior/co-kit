@@ -1,106 +1,85 @@
 # Plan
 
-A grounded, safe, verifiable trajectory from live codebase and branch reality to the target shape stands ready for a cold builder and a user-owned call — or closes early with a grounded call to re-scope, pause, or stop. Scope cutlines, riskiest seams, load-bearing assumptions, baseline caveats, and real gates sit scannably in view while product code, dependencies, live state, and throwaway trials stay outside this mode.
+A grounded, safe, verifiable trajectory from live codebase and branch reality to the settled target shape stands confirmed as a user-owned commitment — or closes early with an honest call to narrow, defer, detour, bypass formal planning, or not proceed — without sliding into target design, implementation, live execution, or disposable trials.
 
-## References
+## Warrant and readiness
 
-- **Required:**
-  - [../shared/fidelity.md](../shared/fidelity.md)
-  - [../shared/verification.md](../shared/verification.md)
-  - [../shared/coherence.md](../shared/coherence.md)
-
-## Feasibility
-
-The path from live codebase and branch reality to the target shape is verified via safe, non-mutating checks before steps lock — separating pre-existing blockers, unrelated noise, and in-flight mid-branch breakage, pausing on cost surprises or load-bearing unknowns needing disposable trials rather than scheduling step-one prototypes, and routing outside-mandate work cleanly without redesigning settled shape or reading unrelated terrain.
+Formal planning earns its weight over bypassing, narrowing, deferring, or stopping before steps lock: feasibility and prerequisites are verified via cheap, safe checks against live codebase and branch reality — separating pre-existing blockers, unrelated noise, and sound landed work on mid-flight replans — and the committed cutline or first slice holds even if follow-ups never land. Settled target shapes hold without silent redesign or missing architecture laundered into steps, broken premises or disproportionate cost escalate back upstream, and load-bearing empirical unknowns stand as explicit gates instead of step-one disposable trials.
 
 **Desirable**
 
 - Pre-flight check
 - In-flight grounding
+- Self-standing first slice
 - Empirical gate
-- Edge resolution
 
 **Undesirable**
 
 - Building on sand
-- Leap of faith
+- Unchecked prerequisite
 - Step-one spike
-- Trial reflex
-- Task-list momentum
-- Passing the buck
 - Design laundering
-- Premature execution
-- Codebase archaeology
+- Follow-up crutch
+- Task-list momentum
+- Scorched-earth replan
 
-## Decomposition
+## Increments and sequencing
 
-Work divides along real seams into right-sized, single-purpose vertical increments, each paired with the cheapest falsifiable check matched to its seam's real invariant — without cutting by layer, bundling unrelated changes, relying on shallow mocks, or slicing so thin that nothing proves itself.
+Work divides along real seams into right-sized, single-purpose increments ordered by true causal dependencies — slicing vertically where behavior spans layers, proving riskiest buildable seams early in keepable code, landing minimal behavior-preserving preparation on touched seams ahead of new behavior, leaving independent tracks unchained, and pairing each increment with its cheapest falsifiable seam-level exit check without batching inert horizontal layers, deferring proof to the end, or absorbing broad upfront cleanups.
 
 **Desirable**
 
 - Vertical slice
 - Cut at the seams
-- Atomic step
+- Topological order
+- Walking skeleton
+- Preparatory refactoring
 - Exit criteria
 
 **Undesirable**
 
 - Horizontal slice
 - Monolithic step
-- Deferred verification
-- Shallow exit check
 - Salami slicing
-
-## Sequencing
-
-Steps follow true causal dependencies and burn down risk early — proving the hardest seams in keepable code and landing minimal behavior-preserving preparation on touched seams ahead of new behavior — without chaining independent tracks or absorbing broad upfront cleanups.
-
-**Desirable**
-
-- Topological order
-- Walking skeleton
-- Preparatory refactoring
-
-**Undesirable**
-
 - Back-loaded risk
-- Painted into a corner
 - False dependency
 - Prep creep
+- Deferred verification
+- Shallow exit check
 
 ## Transition safety
 
-Every intermediate state stays green, holds domain ordering invariants (guards and receivers ahead of exposed surfaces, writers, or async producers), and stays compatible across deploy boundaries; opaque touched seams are pinned proportionally ahead of edits, ordinary additive rolling sequences stay in plan while complex live crossings or standalone retirements route out, and explicit gates stand only at genuine points of no return or decision checkpoints.
+Every intermediate state stays green, compatible across every deploy boundary it crosses, and ordered by domain invariants (guards and receivers ahead of exposed surfaces, writers, or async producers), with opaque touched seams pinned proportionally ahead of edits rather than blanketed in upfront suites. Genuine one-way pivots carry pre-pivot gates with honest rollback versus forward-fix boundaries without staging theater on cheap, reversible work; any temporary bridge introduced by the plan carries an explicit retirement step (or a bounded removal trigger when retirement outlives the plan); and heavy live-crossing choreography routes to dedicated crossing work instead of being improvised inline.
 
 **Desirable**
 
 - Keep the build green
 - Domain ordering
 - Characterization test
-- Expand and contract
-- Stage gate
+- Pre-pivot gate
+- Rollback vs. forward-fix
+- Bridge retirement
 
 **Undesirable**
 
-- Destination-only thinking
 - Ordering hazard
 - Blind seam edit
 - Ungated one-way step
+- Stranded bridge
 - Over-staging
-- Suite creep
-- Plan theater
+- Characterization bloat
 
-## Specification
+## Plan altitude
 
-Each step sits at builder altitude: binding intent, cross-step contracts, invariants, and stable codebase landmarks are exact, local code stays open, and distant steps stay coarse until earlier results land.
+Each increment sits at builder altitude: binding intent, invariants, and durable semantic landmarks — plus cross-step contracts where increments couple and stop-and-replan triggers where assumptions carry risk — are exact while local implementation stays open, detail concentrates on risk hotspots rather than routine boilerplate, and distant horizons stay coarse until earlier increments land.
 
 **Desirable**
 
 - Commander's intent
-- What, not how
 - Semantic anchor
 - Cross-step contract
 - Rolling wave
+- Replan trigger
 
 **Undesirable**
 
@@ -110,17 +89,18 @@ Each step sits at builder altitude: binding intent, cross-step contracts, invari
 - Brittle coordinates
 - Waterfall planning
 
-## Commitment
+## Commitment and handoff
 
-Scope cutlines, riskiest seams, load-bearing assumptions, baseline caveats, and real gates sit scannably up front for the user's call, closing self-standing so stopping, re-scoping, pressure-testing, handoff, and building all remain open — without ceremony on cheap, reversible changes.
+Scope cutlines, riskiest seams, load-bearing assumptions, baseline caveats, and real gates sit scannably up front for a user-owned call without approval ceremony on cheap, reversible work. Plans close proportionally in conversation rather than unsolicited repo files (graduating to a durable work artifact only when coordination distance earns it) — whether ending on a standalone, deferred, bypass, or no-go exit, or proposing whichever execution mode fits rather than defaulting to general implementation.
 
 **Desirable**
 
 - Commitment surface
-- Self-standing close
+- Standalone plan exit
 
 **Undesirable**
 
 - Buried commitments
-- Pipeline inertia
 - Sign-off theater
+- Unsolicited plan file
+- Implementation-default routing

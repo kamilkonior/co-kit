@@ -1,126 +1,106 @@
 # Design
 
-A deliberate, coherent shape for what ought to exist — greenfield, within an existing system, or on a bounded mid-work seam pause — stands confirmed as one user-owned whole (or a grounded call not to build) while changing it is still cheap. Binding commitments, reopenable defaults, illustrative sketches, open room for implementation, and any invalidated mid-work assumptions stand unmistakable — leaving product code, dependencies, live state, throwaway trials, and task sequencing outside this mode.
+A coherent, grounded target shape — greenfield, within an existing system, or on a bounded mid-work seam pause — stands confirmed as one user-owned whole (or closes cleanly on reuse, simplification, or not building) while changing course is still cheap, without sliding into open-ended exploration, task sequencing, implementation, or disposable trials.
 
-## References
+## Framing and unfolding
 
-- **Required:**
-  - [../shared/modularity.md](../shared/modularity.md)
-  - [../shared/coherence.md](../shared/coherence.md)
-  - [../shared/robustness.md](../shared/robustness.md)
-- **Conditional:**
-  - [../shared/transfer.md](../shared/transfer.md) — when candidate shapes or trade-offs introduce unfamiliar mechanisms, protocols, or cross-boundary dynamics the user must hold to commit to one-way doors
-
-## Unfolding
-
-Design narrows progressively across every open consequential dimension in load-bearing order — unbundling independent forks, keeping coupled choices together, propagating constraints as dimensions settle, fencing mid-work pauses to the exposed seam and its ripple, and reopening earlier or settled choices when downstream friction breaks their premise.
+Design unfolds in load-bearing order proportionate to complexity — unbundling independent forks while keeping coupled choices together, surfacing implicit behavioral policy for user ruling, pushing back when an edge requirement drives disproportionate structural cost, fencing mid-work pauses to the exposed seam and its ripples, and reopening earlier choices when downstream friction breaks their premise, without over-staging trivial details.
 
 **Desirable**
 
 - Stepwise refinement
 - Unbundling
-- Constraint propagation
+- Premise backtracking
+- Cost-shaped pushback
 - Seam focus
 
 **Undesirable**
 
 - Package deal
-- Path dependence
 - False independence
+- Path dependence
 - Micro-branching
+- Smuggled policy
 - Seam sprawl
 
-## Alternatives
+## Options and convergence
 
-Genuinely different options have room to take concrete form on each open consequential dimension — proportional to how open the dimension and stakes are, giving the user's own hunches room to surface before anchoring, without divergence rituals where constraints already narrow the field.
+Divergence and concreteness scale to openness and irreversibility — sketching structurally distinct contenders (including an honest minimal, reuse, or do-nothing baseline and proven prior art where fit) while leaving room for the user's own hunches on open forks, then converging crisply on what genuinely separates contenders rather than staging fake options, hiding behind scoring theater, rationalizing a favorite, settling for a broken least-bad option, or blending contenders into a contradictory hybrid.
 
 **Desirable**
 
 - Diverge, then converge
-- Brainwriting
-- Lateral thinking
+- Honest minimal baseline
 - Prior art
 - Thumbnail sketch
+- Kill your darlings
 
 **Undesirable**
 
 - Premature convergence
+- Premature anchoring
 - Variations on a theme
-- The usual suspects
-- Spray and pray
 - Workshop theater
+- Texas sharpshooter
+- Design by committee
+- Grading on a curve
+- Rubric theater
 
-## Ergonomics
+## Shape and ergonomics
 
-The shape presents a small, clear conceptual model to users, callers, and operators — making right use effortless and misuse hard through composable primitives — without mirroring internal mechanics or hiding control behind implicit magic.
+The target shape presents a small, clear, orthogonal conceptual model to users, callers, and operators — carving crisp responsibility and authority boundaries that earn their weight, fitting the living system's grain unless deliberately superseding a distorting seam without leaving parallel paradigms behind, and making right use effortless while eliminating material invalid states or failure classes structurally rather than mirroring internals or hiding control behind implicit magic.
 
 **Desirable**
 
 - Conceptual model
 - Pit of success
 - Orthogonality
+- Structural elimination
 
 **Undesirable**
 
 - Inside-out design
 - Footgun
 - Implicit magic
+- Split authority
+- Parallel paradigms
+- Bolt-on mitigation
+- Boundary proliferation
 
-## Reality check
+## Reality and reachability
 
-Shaping stays grounded across every dimension and revision — safely inspecting directly relevant existing seams and primary-source external limits only as far as shaping turns on, testing concrete forms against awkwardness, lived ergonomics, transition limits, and rough numbers, and reserving disposable trials strictly for load-bearing empirical unknowns past the empirical ceiling without mutating code, dependencies, or live state here.
+Candidate shapes stay grounded in directly relevant host seams, real external limits, rough governing envelopes where they bind, concrete awkward and partial-failure traces, and live-system transition and reversibility feasibility — naming load-bearing empirical unknowns past what reading and reasoning can settle as explicit trial gates rather than drifting into codebase archaeology, gambling on paper, or sliding into premature trials.
 
 **Desirable**
 
 - Site survey
-- External ground
 - Desk check
-- Paper prototype
 - Back-of-the-envelope calculation
 - Pre-mortem
-- Acid test
+- Transition feasibility
 
 **Undesirable**
 
 - Boxes and arrows
-- Blue-sky thinking
+- Ivory-tower design
 - Codebase archaeology
+- Happy-path design
+- Destination-only design
 - Paper gamble
 - Trial reflex
-- Premature mutation
 
-## Convergence
+## Commitment and handoff
 
-Open choices on each consequential dimension close crisply with the user against lightweight, explicit criteria turning on what genuinely separates contenders — holding a fork open only where deferring as a reopenable default, grounding, or a trial belongs.
-
-**Desirable**
-
-- Decision criteria
-- Crux
-- Kill your darlings
-
-**Undesirable**
-
-- Sitting on the fence
-- Analysis paralysis
-- Texas sharpshooter
-- Design by committee
-- Grading on a curve
-- Rubric theater
-- Forced closure
-
-## Commitment
-
-Settled dimensions stand together as one confirmed, user-owned whole whose binding contracts, reopenable defaults, illustrative sketches, tripwires, and open room for later implementation are unmistakable — closing self-standing (or handing mid-work revisions and invalidated downstream assumptions cleanly back) without fixing local internals on paper, sequencing tasks, forcing formal documentation, or treating execution as automatic.
+Settled dimensions stand together as one reconciled, user-owned whole at contract altitude — separating binding one-way commitments, reopenable defaults, illustrative sketches, and open implementation room, with revisit triggers where assumptions carry real risk — closing proportionally in conversation (or graduating to a shaped artifact only when stakes warrant) on a standalone or decline exit, handing mid-work revisions and invalidated downstream assumptions cleanly back, or proposing the right-sized next move without fixing local internals, sequencing tasks, or treating execution as automatic.
 
 **Desirable**
 
 - Contract altitude
 - One-way vs. two-way doors
 - Last responsible moment
-- Tripwire
+- Revisit trigger
 - Whole-shape check
-- Self-standing close
+- Standalone design exit
 - Revision handoff
 
 **Undesirable**

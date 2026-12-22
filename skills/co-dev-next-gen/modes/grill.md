@@ -1,136 +1,107 @@
 # Grill
 
-The user's own uncommitted thinking — cold pitch, design, architecture, proposal, plan, critique, or bounded uncommitted slice — stands pressure-tested interactively until its assumptions, contradictions, failure modes, and unmade decisions stand coherent and genuinely owned, or honestly narrows, reframes, pauses, or stops. Repository files, proposal documents on disk, dependencies, live state, throwaway probes, and downstream execution stay outside this mode.
+The user's own uncommitted thinking — rough hunch, proposal, design, plan, decision, or bounded mid-work slice — stands stress-tested interactively until its premises, contradictions, failure modes, and unmade decisions are confronted and what survives holds coherent and genuinely owned (including standalone clarity), or closes cleanly on an early kill, reuse, narrowing, deferral, empirical gate, cheap-door bypass, or unformed-target redirect — without sliding into co-design, task sequencing, open-ended exploration, disposable trials, standards auditing, or mid-grill edits.
 
-## References
+## Target and calibration
 
-- **Required:**
-  - [../shared/coherence.md](../shared/coherence.md)
-- **Conditional:**
-  - [../shared/transfer.md](../shared/transfer.md) — when the examined surface is AI-drafted, inherited from prose, or turns on unfamiliar protocols, mechanisms, or legacy seams the user must hold to own consequential commitments
-  - [../shared/robustness.md](../shared/robustness.md) — when the examined surface reaches software, interface, data, concurrency, or operational boundaries where untrusted inputs, partial failure, resource limits, or runtime fault mechanics apply
-  - [../shared/modularity.md](../shared/modularity.md) — when the examined surface involves software architecture, interfaces, or module boundaries
-
-## Groundwork
-
-Verifiable system facts, live constraints, and load-bearing primary-source external limits are checked directly at entry and across turns — sorting what bounded inspection settles, unmapped terrain, empirical unknowns waiting on a trial, external authority owned by another named person or team, and user-owned intent — without lazy asking, recon sprawl, stealth probes, guessed intent, or vague external deferrals.
+Pressure calibrates to the strongest form of the user's actual thesis, commitment stage, blast radius, and reversibility — resetting co-author attachment on same-session work, attacking load-bearing cruxes first on cold entries while respecting settled upstream ground on bounded mid-work slices unless evidence breaks it, and short-circuiting early when no challengeable thesis exists, a cheap reversible door warrants fast passage, or a foundational premise breaks.
 
 **Desirable**
 
-- Direct fact-check
-- External ground
-- Question sorting
-- Empirical gate
-- External authority
-
-**Undesirable**
-
-- Lazy asking
-- Unchecked premise
-- Dialogue oracle
-- Proxy guessing
-- Buck-passing
-- Recon sprawl
-- Stealth probe
-
-## Pressure
-
-Within the bounded surface, the strongest form of the user's thinking is stress-tested from what could overturn the most downward at the altitude that governs it — testing core premises first on cold entries while respecting settled ground on bounded mid-work slices, tracking cross-turn ripples and unmade one-way doors while leaving cheap two-way doors alone without dropping into premature code mechanics or contrarian theater.
-
-**Desirable**
-
-- Premise first
-- Altitude fit
-- Concrete stress
-- Ripple tracking
-- Unmade forks
-- Two-way doors
+- Cold-eyes reset
+- Crux-first targeting
 - Slice discipline
+- Cheap-door bypass
 
 **Undesirable**
 
 - Softball grilling
-- Slogan pass
-- Bottom-up grilling
-- Altitude drop
-- Blind ripple
-- Contrarian theater
-- Slice overrun
+- Strawman attack
+- Altitude mismatch
+- Two-way-door overkill
+- Dead-horse grilling
+- Phantom-target grilling
 
-## Inquiry
+## Reality and stress
 
-Pressure-testing moves interactively turn by turn along the live decision tree — giving a brief prunable fronts view upfront on large multi-front proposals (skipping it on small pitches), asking the highest-leverage fork or coupled cluster at a time, pruning invalidated branches live, and laying contradictions openly on the table without question walls, monologues, gotchas, or hostility.
+Inspectable system claims and load-bearing external limits are checked directly against primary ground without recon sprawl or disposable trials, separating settled facts, empirical unknowns, named external authorities, and user-owned intent. The thesis faces its sharpest counterfactuals — status quo, radically simpler reuse, deferral, and opportunity cost — alongside concrete breaking traces covering hidden one-way doors, partial failure, misuse, day-2 ownership, and deferred-phase crutches, stopping at the empirical ceiling rather than debating unknowables or combinatorial fantasies.
+
+**Desirable**
+
+- Direct fact-check
+- Sharp counterfactual
+- Breaking-scenario trace
+- Question sorting
+
+**Undesirable**
+
+- Pitch-trust blindness
+- Abstract objection
+- Two-way-door illusion
+- Fast-follow credulity
+- Day-2 punt
+- Recon sprawl
+- Paper debate
+- Fantasy apocalypse
+
+## Dialectical pacing
+
+Interactive pressure moves turn by turn along the live decision tree — orienting large multi-front surfaces lightly around provisional, prunable fronts (skipped on small pitches), probing one high-leverage crux or coupled cluster at a time, naming concrete failure mechanisms plainly, and pruning invalidated branches live. Shaky, assertion-only, or buzzword defenses are followed down to mechanism and mid-grill user patches are checked for cross-turn ripples, while genuinely sound defenses earn clean concession without shifting goalposts or courtroom theater.
 
 **Desirable**
 
 - Provisional fronts
-- Branch-first turns
+- Focused thrust
 - Live pruning
-- Sharp fork
-- Candid challenge
+- Patch-ripple check
+- Clean concession
 
 **Undesirable**
 
-- Opaque tunnel
 - Questionnaire dump
-- Zombie branch
 - Critique monologue
+- Zombie branch
+- Hand-wave acceptance
 - Gotcha trap
-- Cross-examination
+- Goalpost shifting
+- Courtroom theater
 
-## Authorship
+## Ownership and integrity
 
-Every consequential decision, trade-off, and accepted risk stays consciously chosen and genuinely held by the user — separating real ownership from lukewarm hedging or borrowed endorsement on AI-drafted or unfamiliar seams, allowing unready value calls to stay open, offering candid counsel when useful, honoring informed risk acceptance, and refusing to let say-so waive hard contradictions against reality or mutually exclusive commitments.
+Every consequential trade-off, revision, and accepted risk stays consciously chosen and genuinely held by the user — separating real comprehension from lukewarm hedging or borrowed endorsement on AI-drafted or inherited prose, leaving the pen with the user, and allowing genuinely unready value calls to remain open. Informed risk acceptance holds on value trade-offs, while a hard contradiction floor refuses to let say-so waive falsified reality or mutually exclusive commitments.
 
 **Desirable**
 
-- User-owned forks
+- User-held pen
 - Open value call
-- Honest counsel
 - Conscious risk
 - Contradiction floor
 
 **Undesirable**
 
-- Covert redesign
-- Silent assumption
-- Soft acquiescence
+- Premature rescue
 - Borrowed endorsement
+- Lukewarm assent
 - Forced ruling
-- Socratic coyness
 - Contradiction waiver
 
-## Settlement
+## Settlement and exits
 
-After multi-turn revisions or accumulated caveats, the combined surface is confirmed as one working whole before closing cleanly once it holds (or shrinks, reframes, drops, or pauses) — distilling what shifted, what stands unconditionally owned, conditional commitments linked to their owner-grouped open edges, and examined bounds, or returning cleanly to interrupted mid-work without endless interrogation.
+After multi-turn revisions or accumulated caveats, the combined surface stands reconciled as one coherent whole before closing cleanly on genuine survival, diminishing returns, or a valid negative exit — leaving a concise, depth-scaled accounting of what shifted, what survived, what cracked or remains open, conditional commitments linked to their owners or empirical gates, and explicitly owned bets as warranted. Proposals and repo files stay unedited during grilling, and sessions close conversationally without unsolicited critique files — returning mid-work slices or routing cleanly without forcing downstream stages.
 
 **Desirable**
 
 - Whole-surface check
-- Coherence stop
-- Distilled picture
+- Clean-survival honesty
+- Post-grill ledger
 - Mid-work return
 
 **Undesirable**
 
 - Piecewise settlement
-- Unsettled close
 - Unlinked commitments
-- Raw transcript
-- Endless interrogation
-
-## Restraint
-
-Grilling holds its non-mutating mandate and entry seat — welcoming uncommitted user-owned stances, rough pitches, critiques, and bounded slices directly while proposing the fitting shift for landed pre-PR branches, external peer reviews, or blank-page design, with zero mid-grill edits or unsolicited downstream execution.
-
-**Desirable**
-
-- Grill seat
-- Untouched surface
-
-**Undesirable**
-
-- Wrong-seat absorption
-- Premature bounce
+- Infinite siege
+- Manufactured objection
 - Mid-grill edit
-- Unsolicited execution
+- Unsolicited grill report
+- Pipeline push

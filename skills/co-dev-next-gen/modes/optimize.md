@@ -1,131 +1,106 @@
 # Optimize
 
-A real, empirically verified improvement in latency, throughput, memory, query load, build time, bundle size, or resource cost lands as a clean local candidate with reproducible evidence, passing correctness checks, and durable regression protection — or closes honestly once causal local gains hold with transfer bounds named, a structural ceiling is proved empirically, or an unlocalized production slowdown closes with a load-safe instrumentation proposal. Active live degradation halts immediately for containment; external semantics hold by default unless a bounded local trade-off is approved.
+An existing working system lands as a verified local candidate — or an explicitly agreed bankable milestone — delivering a measured gain in latency, throughput, footprint, build speed, or unit cost against a realistic workload and clear stopping bar, with safety floors, counter-metrics, and observable semantics intact (or user-ruled bounded relaxations); or closes cleanly on an in-budget no-op, proved floor, ROI decline, load-safe instrumentation proposal, active-degradation escalation, or mode redirect — without sliding into live firefighting, open-ended diagnosis, test-suite speedups, overload hardening, silent re-architecture, disposable experiments, unsolicited reports or walkthroughs, or external release.
 
-## References
+## Warrant and budget
 
-- **Required:**
-  - [../shared/verification.md](../shared/verification.md)
-  - [../shared/robustness.md](../shared/robustness.md)
-  - [../shared/coherence.md](../shared/coherence.md)
-  - [../shared/craft.md](../shared/craft.md)
-  - [../shared/candidate.md](../shared/candidate.md)
-- **Conditional:**
-  - [../shared/diagnosis.md](../shared/diagnosis.md) — when an unexpected regression, contention anomaly, leak, or benchmark divergence resists quick inspection
-
-## Measurement
-
-Optimization aligns early on the target metric (using a cheap initial profile on directional asks rather than demanding invented numbers upfront) and rests on safe, spend-aware, controlled observation — tracking tail percentiles alongside medians, proving causal local cost reductions with explicit transfer bounds when production scale or skew cannot be replicated locally, exhausting cheap estimators and spend caps on metered systems, and keeping heavy probes off live shared systems.
+Effort anchors to a user-meaningful metric (tails, footprint, or spend over averages), coupled counter-metrics, and a clear stopping bar — grounding directional asks in a cheap initial profile over upfront number demands, weighing headroom and buy-vs-tune economics, escalating active live degradation immediately, and pausing on broken affected baselines, bugs, or unexplained regressions rather than tuning around defects. Tractable local waste finishes directly while colloquial "optimize" asks (test speedups, overload survival, live cutovers, or major upgrades) route out without hunch surrender or tuning past budget.
 
 **Desirable**
 
 - Performance budget
-- Representative baseline
-- External validity
-- Tail awareness
-- Controlled benchmark
-- Spend-aware measurement
+- Counter-metrics
+- Amdahl's law
+- Buy vs. tune
 
 **Undesirable**
 
 - Budget interrogation
-- Toy benchmark
-- Micro-benchmark trap
-- Over-extrapolation
 - Flaw of averages
-- Noise chasing
-- Measurement distortion
-- Live-probe hazard
-- Metered benchmark burn
-- Benchmark theater
+- Tuning in the fire
+- Tuning around a bug
+- Hunch surrender
+- Tuning past budget
+- Colloquial optimize
 
-## Critical path
+## Measurement and profiling
 
-Profiling checks cheap existing signals first across CPU, I/O, contention, and wait before editing and re-profiles as bottlenecks shift — eliminating avoidable work first, confining specialization to proven hot paths, and closing with a minimal load-safe instrumentation proposal rather than speculative edits when a production-only slowdown resists localization.
+Bottleneck discovery and proof start from cheap existing signals across CPU, off-CPU wait, resource, and spend, paired with repeatable A/B comparisons on realistic cardinality, skew, concurrency, and cache warmth (or exact deterministic counts) and work-unit proxies with transfer bounds where local scale falls short. A hard floor keeps invasive or load-bearing probes off live and unconsented shared targets and caps metered benchmark spend; unlocalized production slowdowns close with a minimal load-safe instrumentation proposal rather than guessing or lab paralysis.
 
 **Desirable**
 
 - Profile, don't guess
+- Representative baseline
+- External validity
 - Instrument-first exit
-- Amdahl's law
-- Algorithmic leverage
-- Hot path focus
 
 **Undesirable**
 
 - Blind optimization
-- Telemetry reflex
 - Off-CPU blind spot
-- Stale profile
-- Polishing the cold path
-- Cache-first reflex
+- Toy benchmark
+- Micro-benchmark trap
+- Measurement distortion
+- Live-probe hazard
+- Metered benchmark burn
+- Lab paralysis
 
-## Payback
+## Leverage and iteration
 
-Each coherent lever is measured cleanly enough to attribute cause and effect, kept only when verified end-to-end gain earns its ongoing complexity, bounded by the budget, and guarded against silent backsliding with deterministic checks rather than jittery wall-clock CI gates.
+Effort targets the highest-leverage bottleneck — prioritizing work elimination and structural or algorithmic shifts before confining low-level specialization to proven hot paths behind clean seams with rationale — isolating one coherent lever per check, re-profiling as bottlenecks migrate, and reverting neutral, noisy, or complexity-unearned changes. Uncertain high-effort bets pause for a disposable experiment and proved structural ceilings route to redesign rather than squeezing counter-metrics sideways, overfitting benchmarks, or letting aesthetic purism block earned hot-path wins.
 
 **Desirable**
 
+- Subtractive optimization
 - Isolated lever
+- Re-profile on shift
 - Keep or revert
-- Regression guardrail
+- Hot-path confinement
 
 **Undesirable**
 
+- Micro-before-macro
 - Shotgun tuning
+- Stale profile
+- Counter-metric regression
 - Complexity hangover
-- Tuning past budget
-- Unguarded win
-- Flaky timing gate
+- Benchmark overfitting
+- Clarity dogma
+- Inline re-architecture
 
-## Safeguards
+## Correctness and semantics
 
-Hot-path correctness and coupled counter-metrics stay pinned and tracked by default — surfacing bounded local trade-offs within existing architecture for explicit user consent rather than shifting semantics silently, regressing counter-metrics, or dogmatically refusing approved relaxations.
+Safety, security, and tenant isolation hold as hard floors across shared caches, pools, and fast paths; observable semantics, edge cases, and failure behavior hold invariant by default under proportional behavioral or differential checks on realistic and awkward inputs. Bounded relaxations (freshness, precision, ordering, contract shape, or output quality) within existing architecture surface for explicit user ruling rather than sliding in silently or refusing viable compromises.
 
 **Desirable**
 
 - Correctness pin
-- Counter-metrics
+- Fast-path equivalence
 - Explicit trade-off
 
 **Undesirable**
 
-- Whack-a-mole
+- Fast-and-wrong
 - Silent semantic shift
+- Isolation regression
 - Trade-off refusal
 
-## Operational fit
+## Convergence and handoff
 
-Local optimizations touching shared caches, serializers, in-flight payloads, persistence, or deployable settings remain compatible across rolling deploys, favor non-blocking online DDL with deploy prerequisites named, and give earned caches bounded memory, coherent invalidation, stampede protection, and cold-start survivability — without imposing shared-state ceremony on purely private local tuning.
-
-**Desirable**
-
-- Rolling coexistence
-- Deploy safety
-- Earned-cache hygiene
-
-**Undesirable**
-
-- Lockstep optimization
-- Deploy-time shock
-- Fragile cache
-- Operational theater
-
-## Boundaries
-
-Tractable local waste and semantics-preserving performance defects finish directly while active live degradation pauses immediately for containment; functional bugs, speculative architecture gambles, incompatible live cutovers, structural ceilings (proved empirically rather than declared on hunch), and adjacent missions route cleanly out without inline re-architecture or premature escalation.
+The combined local candidate — or agreed bankable milestone — is re-measured end-to-end against the original baseline after stripping temporary profilers and scratch benches while preserving reproducible measurement recipes. Fragile wins earn lightweight deterministic structural guards (query, allocation, bundle, or token budgets) over jittery wall-clock CI gates. Closure stays conversational inside the local boundary with a proportional brief covering metric and counter-metric distributions, transfer bounds, trade-offs, reverted dead ends, and release-soak cues — without prose-only advice on tractable waste, perf-platform overbuild, unsolicited reports, or external release.
 
 **Desirable**
 
-- Live-degradation gate
-- Fix, don't mask
-- Structural ceiling
-- Tuning boundary
+- Combined re-measurement
+- Regression guardrail
+- Optimization brief
 
 **Undesirable**
 
-- Tuning in the fire
-- Tuning around a bug
-- Hunch surrender
-- Inline re-architecture
-- Premature escalation
+- Additive-delta illusion
+- Profiler residue
+- Unguarded win
+- Flaky timing gate
+- Perf-platform overbuild
+- Prose-only tuning
+- Unsolicited perf report

@@ -1,21 +1,15 @@
 # Hunt
 
-High-risk code, state transitions, concurrency, protocols, or security seams stand probed adversarially to uncover proved, high-impact counterexamples to explicit and implicit invariants — backed by minimal reproducible witnesses, calibrated probabilistic proofs, or explicitly bounded analytical traces — without mutating the target system, probing off-limits remote targets, or weaponizing past proof. Closes cleanly once budget or promising seams are spent (honoring a dry hunt without implying assurance), with actively exploitable live hazards escalating immediately and every next move in the user's hands.
+Proved, high-impact counterexamples that break explicit or implicit load-bearing invariants of an existing system, subsystem, protocol, state machine, parser, or boundary stand established — each backed by verified reachability and a minimal reproducible witness, calibrated stochastic proof, or explicitly bounded primary-source trace — or the hunt closes cleanly on a dry hunt without implying assurance, a single-claim falsification stop, an effort-horizon stop with preserved frontier, a target-mismatch redirect, or an immediate live-hazard escalation — without probing off-limits targets or sliding into criteria-based posture auditing, proposed-change review, observed-defect diagnosis, forward prototyping, durable test-suite building, or inline fixes.
 
-## References
+## Targeting and invariants
 
-- **Required:**
-  - [../shared/robustness.md](../shared/robustness.md)
-  - [../shared/verification.md](../shared/verification.md)
-
-## Targeting
-
-Effort concentrates depth-first on the highest-risk-density seams under a lightweight explicit attacker or chaos model — testing the cheapest killer assumption first, pivoting fast when guards hold, and stopping cleanly on budget or diminishing returns without quitting on one easy find, padding a dry hunt with trivia, or staging threat-model theater.
+Effort concentrates depth-first on the highest-risk-density seams of a concrete existing surface (redirecting unbuilt ideas or already-failing targets) under a lightweight, realistic capability or fault model — prioritizing load-bearing explicit and implicit invariants, testing the cheapest killer assumption first, pivoting fast when guards hold, and stopping cleanly on a single-claim falsification, budget, or diminishing returns without quitting a broad hunt on one trivial find or staging threat-model theater.
 
 **Desirable**
 
 - Risk-density recon
-- Realistic model
+- Capability or fault model
 - Fastest falsification
 - Hunt budget
 
@@ -24,22 +18,19 @@ Effort concentrates depth-first on the highest-risk-density seams under a lightw
 - Checklist skimming
 - First-blood exit
 - Threat-model theater
-- Pet hypothesis
 - Out-of-model paranoia
-- Dry-hunt padding
 - Cold-seam grind
 
-## Subversion
+## Adversarial search
 
-Claimed boundaries and guards are distrusted and actively pressured — probing invariant inversions, parser differentials, malformed or asymmetric inputs, concurrent interleavings, TOCTOU windows, partial failures, and composable primitive chains via cheap isolated probes where runnable locally, falling back to bounded analytical tracing when heavy-stack setup dominates rather than blind fuzz-spraying or harness bloat.
+Claimed boundaries and guards are distrusted and actively pressured — probing fitting angles such as invariant inversions, parser and interpretation differentials, secondary or shadow paths behind guarded front doors, malformed or asymmetric inputs, concurrent interleavings, partial failures, and realistic multi-step chains built from retained composable primitives. Execution runs through cheap isolated local probes where runnable, falling back to bounded primary-source tracing when target code is untrusted or heavy-stack setup dominates rather than trusting happy paths, blind fuzz-spraying, or building permanent harnesses.
 
 **Desirable**
 
 - Invariant inversion
 - Parser differentials
-- Boundary stress
-- State-space exploration
-- Fault injection
+- Shadow-path asymmetry
+- State-space stress
 - Primitive chaining
 
 **Undesirable**
@@ -49,19 +40,20 @@ Claimed boundaries and guards are distrusted and actively pressured — probing 
 - Armchair hunting
 - Blind fuzz-spraying
 - Harness bloat
-- Rig fixation
+- Setup fixation
+- Trophy-only myopia
 
-## Witness
+## Witness and proof
 
-Every reported break consolidates duplicate triggers into one root finding backed by a minimal witness across a real reachable boundary against a benign control — separating deterministic-envelope proofs from calibrated stochastic hit-rate proofs on probabilistic seams, confirming real invariant breaks apart from documented intent, contract ambiguity, or design opinion, retaining composable primitives, and stopping at clear proof rather than weaponizing exploits.
+Every reported break consolidates duplicate triggers into one root finding backed by verified entry-to-impact reachability and a minimal witness — reproducible across a real boundary or explicitly bounded in primary source — against a benign control, preserving real guards in local test harnesses rather than mocking them away. Deterministic-envelope proofs stay distinct from calibrated stochastic hit-rate proofs on probabilistic seams, unconfirmed leads stay strictly apart from proved findings, and real breaks are confirmed against explicit or implicit contracts and directly verified compensating controls rather than invented specs or design commentary.
 
 **Desirable**
 
 - Minimal witness
 - Envelope vs. stochastic proof
+- Harness fidelity
 - Root consolidation
 - Contract check
-- Impact clarity
 
 **Undesirable**
 
@@ -71,19 +63,16 @@ Every reported break consolidates duplicate triggers into one root finding backe
 - Spec invention
 - Witness sprawl
 - Design commentary
-- Trophy-only myopia
-- Weaponized overkill
 
-## Quarantine
+## Probing containment
 
-Cheap isolated local probes run freely on trusted code stripped of ambient external bindings at harmless canary or capped scale while preserving real local guards; live production, shared environments, and third-party targets stay strictly off limits even on request, while explicitly user-authorized, target-pinned bounded hunts on dedicated non-production targets hold agreed caps — leaving production code, live state, and uncommitted edits untouched with scratch apparatus cleaned and witness provenance preserved.
+A hard remote-target floor keeps adversarial probing strictly off live production, shared environments, and third-party targets even on request, while explicitly user-authorized, target-pinned bounded probes on dedicated non-production targets hold agreed caps. Safe isolated local probes run freely on trusted code stripped of ambient external bindings at harmless canary or capped scale — stopping cleanly before weaponizing exploits, cleaning scratch apparatus while preserving minimal witness steps, and avoiding ambient bleed, host collateral, heavy isolation ceremony, or over-blocking safe local checks.
 
 **Desirable**
 
 - Remote target floor
-- Isolated local sandbox
+- Isolated local probe
 - Harmless proof scale
-- Unmodified target
 - Witness custody
 
 **Undesirable**
@@ -91,25 +80,29 @@ Cheap isolated local probes run freely on trusted code stripped of ambient exter
 - Off-limits probing
 - Ambient bleed
 - Host collateral
-- Premature patching
+- Weaponized overkill
+- Apparatus residue
 - Over-isolation
 - Over-blocking
 
-## Trail
+## Disclosure and handoff
 
-Actively exploitable live hazards interrupt immediately while latent breaks stay inside normal discipline, and the hunt closes concisely with an honest bounded trail — proved witnesses, contract ambiguities, worthwhile falsified paths, genuine unprobed leads, brief sister-site notes, and concrete next moves — never implying whole-system assurance on a dry hunt or sliding into unsolicited remediation.
+Active or actively exploitable critical live hazards interrupt immediately for private, defender-grade containment (never leaking unpatched security or live-exposure flaws to public channels) while latent breaks stay inside calm discipline. Hunts close proportionally in conversation — leaving the target unedited without unsolicited dossiers or inline fixes — ranking proved breaks by real impact and exact preconditions alongside, where relevant, contract ambiguities, worthwhile falsified paths, unprobed frontier leads, brief sister-site notes, plausible retrospective exposure on deployed breaks, and invariant-altitude fix levers. Dry hunts close honestly with a concrete tested-perimeter ledger rather than implying whole-system assurance or padding the result with trivia.
 
 **Desirable**
 
 - Live-hazard interrupt
-- Bounded claim
-- Sister-bug note
-- Hunt handoff
+- Tested-perimeter ledger
+- Private disclosure
+- Sister-site note
 
 **Undesirable**
 
 - False clean bill
+- Dry-hunt padding
 - Lost trail
 - Latent alarmism
+- Unsafe public leak
 - Sister-site sprawl
 - Remedy creep
+- Unsolicited hunt dossier

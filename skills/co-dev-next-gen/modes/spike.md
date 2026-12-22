@@ -1,98 +1,106 @@
 # Spike
 
-A high-risk technical unknown, opaque external seam, or candidate comparison stands settled by direct, bounded, disposable execution — closing concisely in conversation with decision-grade learning and explicit validity bounds once directional signal holds, reality overturns the premise, or the effort budget runs out (treating decisive negatives and honest inconclusive results at budget as full successes). Disposable apparatus stays quarantined from production and never quietly ships.
+A load-bearing technical unknown, opaque external seam, or candidate comparison past static inspection stands settled by a tightly bounded, disposable experiment — returning an explicit, evidence-backed verdict paired with its tested validity envelope, fidelity gaps, and discovered constraints, or closing cleanly on a fast kill, static resolution, keepable-slice bypass, broken premise, access wall, or honest inconclusive stop at budget — with throwaway apparatus cleanly quarantined and never quietly promoted into production, without sliding into target design, task sequencing, keepable implementation, defect diagnosis, or performance campaigns.
 
-## References
+## Warrant and hypothesis
 
-- **Required:**
-  - [../shared/verification.md](../shared/verification.md)
-
-## Hypothesis
-
-A spike runs where real execution settles a decision-shifting unknown faster and more honestly than further reading or a cheap-to-reverse build — framed lightly by a falsifiable question, apples-to-apples criteria with an incumbent baseline on replacement trials, and concrete observable effort limits without charter theater or stalling on paper.
+An experiment runs where live execution settles a decision-shifting unknown faster and more honestly than further reading or a cheap reversible keepable slice — framed lightly by a falsifiable question, pre-set pass or kill thresholds where judging viability or fit, apples-to-apples criteria with an incumbent baseline on replacement trials, riskiest-assumption ordering, and an observable effort or cost budget without stalling in further reading, moving goalposts, or charter theater.
 
 **Desirable**
 
-- Empirical warrant
 - Falsifiable question
+- Riskiest assumption first
 - Apples-to-apples
 - Effort budget
 
 **Undesirable**
 
-- Premature spike
+- Static-fact spike
+- Keepable-slice detour
 - Aimless tinkering
-- Unanchored benchmark
-- Moving goalposts
-- Budget creep
+- Risk deferral
+- Post-hoc threshold
 - Paper stall
 - Charter theater
 
-## Probe
+## Probe and fidelity
 
-Disposable apparatus exercises the exact risky seam and awkward constraints under controlled, sanity-checked conditions (checking run-to-run stability on variable seams) while ruthlessly stubbing everything off that axis — intentionally rough and directional rather than mocked-out, production-polished, or micro-tuned.
+Disposable apparatus exercises the exact risky seam, real target, and awkward or cliff constraints under controlled, sanity-checked, reproducible conditions (checked across runs where variance applies) while ruthlessly stubbing or omitting everything off that axis — deliberately rough and directional rather than mocked-out, toy-grade, production-polished, or micro-tuned past decision precision.
 
 **Desirable**
 
 - Selective fidelity
-- Hard-edge probe
+- Real-target contact
 - Lab austerity
+- Cliff probing
 - Confound control
 
 **Undesirable**
 
-- Potemkin prototype
-- Happy-path mirage
+- Mock mirage
+- Toy stand-in
+- Happy-path feasibility
 - Confounded trial
 - Production dress-up
 - Benchmark creep
 
-## Resistance
+## Execution and resistance
 
-Obstacles met during execution are read honestly — separating mundane setup or probe snags from genuine capability walls, and treating structural and operational friction as first-class negative evidence rather than quitting early, hacking past limits for a green demo, or debugging candidate internals.
+Obstacles met during execution are read honestly — verifying whether failures stem from harness misconfiguration or genuine target limits, and treating structural or operational friction as first-class negative evidence rather than hacking past limits for a green demo, quitting on a harness bug, burning budget on setup or tooling traps, or debugging target or third-party internals. A candidate or spike stops the moment a kill condition, decisive answer, access wall, or budget boundary hits, without lingering past a settled answer or bailing on solvable snags.
 
 **Desirable**
 
 - Setup vs. limit
 - Friction as data
+- Fast kill
+- Stop-on-answer
 
 **Undesirable**
 
-- Premature surrender
-- Sunk-cost hacking
+- Workaround rigging
+- False-negative quit
 - Debugging detour
+- Tooling sinkhole
+- Timebox overrun
+- Victory-lap tinkering
+- Premature surrender
 
-## Disposability
+## Isolation and disposability
 
-Experimental apparatus, trial dependencies, and external probes stay strictly quarantined from production paths, shared systems, and unapproved spend while maintaining toolchain parity so findings transfer — clearing workspace pollution routinely while holding non-trivial isolated apparatus outside tracked paths until the verdict lands so throwaway code never quietly ships.
+Throwaway apparatus and trial dependencies stay quarantined outside tracked paths and lockfiles while maintaining host toolchain parity so findings transfer — cleanly restoring any unavoidable transient workspace touch — and external or metered probes stay fenced from sensitive data, shared systems, and unconsented spend with external test resources torn down routinely. Non-trivial isolated apparatus stays held outside tracked paths until the verdict is settled without isolation ceremony or premature teardown, keeping prototype code disposable rather than quietly promoted so real implementation builds clean from the learning.
 
 **Desirable**
 
 - Strict quarantine
 - Toolchain parity
-- Clean teardown
+- External probe fence
+- Clean-room rebuild
 
 **Undesirable**
 
-- Accidental production
+- Prototype promotion
 - Dependency hangover
-- Live-seam spill
 - Detached sandbox
+- External residue
+- Sandbox theater
 - Premature wipe
 
-## Verdict
+## Verdict and handoff
 
-The spike delivers concise decision-grade learning in conversation by default — stating observed evidence, external validity bounds, bypassed assumptions, and honest go, no-go, comparative, characterization, or inconclusive-at-budget conclusions tied back to the triggering decision without over-extrapolating or sliding into downstream work.
+Spikes close proportionally in conversation without unsolicited report files — handing back distilled learning over raw prototype code, opening with an explicit verdict (such as viable, constrained, ruled out, comparative trade-off, behavioral characterization, blocked, broken premise, or inconclusive at budget) anchored to exact versions, measurements or observations, validity bounds, fidelity gaps, discovered gotchas, and invalidated premises, and returning mid-work empirical gates cleanly or closing standalone without losing hard-won parameters, extrapolating past tested bounds, deciding target architecture, or pushing downstream stages.
 
 **Desirable**
 
 - Learning over code
-- Bounded verdict
-- External validity
-- Decision handoff
+- Validity envelope
+- Constraint distillation
+- Standalone spike exit
 
 **Undesirable**
 
 - Amnesiac throwaway
-- Over-extrapolation
-- Verdict creep
+- Prototype dump
+- Extrapolation leap
+- Unsolicited spike report
+- Decision creep
+- Follow-on push

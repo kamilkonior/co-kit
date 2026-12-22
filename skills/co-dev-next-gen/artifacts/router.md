@@ -1,6 +1,6 @@
 # Artifact Router
 
-Read each matching artifact lens in full before substantively authoring, updating, consolidating, or evaluating that artifact. Leave non-matching files unread, and skip artifact lenses for informal working notes or files merely linked, mentioned, or mechanically link-patched.
+Read each matching artifact lens in full before substantively authoring, updating, consolidating, pruning, retiring, or evaluating that artifact. Leave non-matching files unread, and skip artifact lenses for informal working notes or files merely linked, mentioned, or mechanically link-patched.
 
 - [task.md](task.md) — authoring, updating, refining, splitting, consolidating, closing, or evaluating a standalone engineering work item, issue, ticket, bug report, or handoff brief
 - [prd.md](prd.md) — authoring, refining, reconciling, closing, or evaluating a Product Requirements Document (PRD), product spec, product brief, or product one-pager

@@ -1,108 +1,121 @@
 # Decommission
 
-An unused or already-superseded surface with no replacement in scope — from private dead code to stale flags, live services, data stores, or vendors — stands completely subtracted across every exclusive footprint through declarative sources, with obligations settled before destruction and absence plus surviving neighbor health confirmed to the agreed boundary (or honestly at a verified pre-deploy boundary or owned milestone when waits outlast the session). Active abuse or compromise halts immediately for containment; callers still needing a successor or migration pause to hand off.
+An unused, dead, or already-superseded surface with no replacement in scope — from stale feature flags, endpoints, jobs, stores, credentials, domains, or packages to whole legacy services, vendors, or estates — stands completely retired (or placed into owned defensive-archive or tombstone custody) under verified disuse, settled retention and compliance disposition, fresh stage-gated authorization, causal takeover-safe teardown, and direct proof that targets, zombies, and recurring spend are closed while surviving systems hold intact; or closes cleanly on an already-retired no-op, active-usage abort, legal or retention hold, cold-resumable staged or sunset pause, confirmed re-enablement, active-harm or compromise escalation, or redirect — without sliding into building a replacement, carrying active consumers or data forward, restructuring live internals, routine release landings, active incident containment, live state repair, standalone doc overhauls, or unsolicited dossiers.
 
-## References
+## Warrant, perimeter, and disuse
 
-- **Required:**
-  - [../shared/verification.md](../shared/verification.md)
-  - [../shared/fidelity.md](../shared/fidelity.md)
-  - [../shared/crossing.md](../shared/crossing.md)
-  - [../shared/retreat.md](../shared/retreat.md)
-
-## Obsolescence
-
-Disuse, actual live serving state (never guessed from flag code defaults), and remaining callers are established from trustworthy passive evidence scaled to blast radius and reversal cost — covering dormant break-glass and seasonal paths while filtering synthetic probes — surfacing residual doubt rather than running unconsented live disruption, chasing zero-usage perfection, or forcing telemetry theater on private dead code.
+A hard floor halts planned retirement immediately on active uncontained harm, abuse, or exploitation for containment — and pauses before destruction on suspected unpreserved compromise or corrupted, unreconciled live state — without bouncing already-contained post-incident retirements. Subtraction stays strict, mapping the full cross-layer perimeter and shared substrates upfront while handing off live consumers needing migration or a successor and routing pure internal dead-code cleanups, routine release landings, or standalone doc pruning out without punting tractable retirements. Disuse and actual live serving state across environments and overrides (never guessed from code defaults) are proved from passive evidence across periodic, seasonal, failover, and fallback cycles with synthetic probes and benign bots filtered out — surfacing uninstrumented blind spots rather than trusting grep, running stealth disruption, or staging telemetry theater on provably dead internal leaves.
 
 **Desirable**
 
-- Usage proof
-- Dormant-path check
+- Estate inventory
+- Shared-substrate map
 - Confirmed serving state
-
-**Undesirable**
-
-- Grep-only confidence
-- Telemetry blind spot
-- Default-assumed state
-- Unconsented probe
-- Phantom traffic
-- Zero-usage perfectionism
-- Telemetry theater
-
-## Disposition
-
-Intentional capability loss and consumer notice, vendor offboarding and record exports (before revoking admin access), verified portable archives versus complete purge across copies, and fail-closed tombstones or reservations for public names and credentials settle deliberately before destruction — without just-in-case hoarding or disposition theater on internal removals.
-
-**Desirable**
-
-- Sunset contract
-- Data fate
-- Namespace and identity fate
-- Vendor offboarding
-
-**Undesirable**
-
-- Blindsided cutoff
-- Data incineration
-- Orphaned PII
-- Dangling takeover
-- Just-in-case hoarding
-- Disposition theater
-
-## Severance
-
-Irreversible drops of live, shared, stateful, or uncertain targets sit behind a bounded, owned reversible stage where viable (with consented, watched scream tests when residual doubt remains), cuts land in reverse dependency order without teardown blast, and clean restore during reversible staging returns surfaced callers to the user without treating a clean revert as a destructive incident or forcing staging onto cheap-to-restore dead code.
-
-**Desirable**
-
-- Reversible-first gate
-- Scream test
-- Reverse-order cut
-- Reversible restore
-
-**Undesirable**
-
-- Cold-turkey deletion
-- Unheard scream
-- Deletion skew
-- Teardown blast
-- Reversible limbo
-- Ceremonial staging
-
-## Teardown
-
-Every exclusive footprint clears cleanly through declarative IaC/config sources while stopping at shared seams and leaving immutable history intact; retired flags collapse cleanly to confirmed live serving behavior; and absence plus surviving neighbor health confirm honestly to the agreed boundary without paper claims, spring-cleaning sprawl, or stalling on future deploys or billing lag.
-
-**Desirable**
-
-- Full-stack sweep
-- Declarative teardown
-- Shared-seam check
-- Flag-branch collapse
-- Verified absence
-
-**Undesirable**
-
-- Ghost residue
-- Declarative resurrection
-- Collateral amputation
-- Commented-out corpse
-- Paper decommission
-- Spring-cleaning sprawl
-- Boundary stall
-
-## Boundaries
-
-Active abuse, runaway harm, or compromise halts planned retirement immediately for containment and forensic capture without bouncing already-contained post-incident retirements; strict subtraction keeps unused and already-superseded targets inline while pausing to hand off whenever live callers still need a successor or migration.
-
-**Desirable**
-
-- Active-harm gate
+- Dormant-path check
 - Strict subtraction
 
 **Undesirable**
 
 - Decommissioning in the fire
+- Grep-only confidence
+- Default-assumed state
+- Cadence blindness
+- Stealth scream test
+- Phantom-traffic paralysis
 - Replacement creep
+- Telemetry theater
 - Retirement punt
+
+## Disposition, retention, and namespaces
+
+A hard floor honors active legal, regulatory, forensic, and contractual holds before any destruction, keeping exports and archives inside authorized PII and confidentiality boundaries. Promised external deprecation horizons, vendor offboarding (exporting records and audit logs before revoking admin access), and self-describing readable owned archives with expiry and verified encryption-key custody (preventing crypto-shredding of retained backups or surviving siblings) settle upfront alongside cross-sink erasure across snapshots, replicas, caches, warehouses, and DLQs where mandated. Public domains, packages, repos, and identities receive defensive archival, tombstones, or reservations before irreversible drops — without hoarder retention, orphaned holds, or disposition theater on empty or ephemeral internal removals.
+
+**Desirable**
+
+- Sunset horizon
+- Vendor offboarding
+- Self-describing archive
+- Key-custody check
+- Defensive namespace hold
+
+**Undesirable**
+
+- Hold-blind deletion
+- Blindsided cutoff
+- Key-shredded archive
+- Unreadable cold dump
+- Partial-sink purge
+- Archive custody leak
+- Namespace squatting release
+- Just-in-case hoarding
+- Orphaned hold
+- Disposition theater
+
+## Reversible staging, consent, and abort
+
+Where reversible controls exist, live, shared, stateful, or uncertain targets pass through a bounded, owned reversible stage — traffic drain, scale-to-zero, key disablement, or a consented watched scream test with active detection and a verified rollback path accounting for ephemeral state, IPs, quotas, or certs — ahead of irreversible drops, flagging structural one-way drops explicitly and skipping ceremonial staging on cheap-to-restore isolated leaves. A hard floor requires fresh, unchained user authorization on pinned targets grounded in audited plan or count previews (re-verifying uninterrupted dark validity and active holds on resumed waits), strictly separating disablement from irreversible destruction (store drops, key deletion schedules, destroy-protection lifts, namespace releases, or outbound notices) and supplying ready-to-run blast-annotated commands with verify and re-enable steps when access is user-only. Pre-agreed abort red lines halt immediately on corroborated impact; live re-enablement runs on fresh consent or a still-valid abort trigger and is verified live before routing surfaced callers, while uncontained harm or destructive loss escalates to containment or state repair.
+
+**Desirable**
+
+- Reversible-first stage
+- Scream test
+- Disable-to-destroy consent
+- Verified re-enablement
+
+**Undesirable**
+
+- Cold-turkey deletion
+- Unheard scream
+- Rollback illusion
+- Approval chaining
+- Sunk-cost teardown
+- Unconfirmed rollback
+- Reversible limbo
+- Ceremonial staging
+
+## Causal teardown and takeover defense
+
+Dismantling holds reverse-dependency and takeover-safe order: inbound routes, webhooks, and DNS pointers sever before backing targets or IPs release; producers stop and queues drain ahead of compute and stores; live fleet and client reads or writes drop before remote flags, env vars, secrets, or columns; target credentials, IAM roles, and OIDC trusts revoke once drain and archival finish without severing teardown access or leaving federated takeover trusts; and liveness alerts, SLOs, and probes retire immediately after dark confirmation. Exclusive footprints clear through declarative IaC, config, and code sources — auditing destroy plans, avoiding unowned state-removal orphaning, stopping cleanly at shared substrates, collapsing retired flag branches to confirmed live behavior, and removing rather than commenting out dead definitions — without reconciler resurrection or sequencing theater on isolated leaves.
+
+**Desirable**
+
+- Pointer-before-target order
+- Coexistent drop order
+- Declarative teardown
+- Flag-branch collapse
+- Synchronized alert retirement
+
+**Undesirable**
+
+- Dangling DNS takeover
+- Orphaned OIDC trust
+- Live-fleet drop cliff
+- Premature credential cut
+- Reconciler resurrection
+- State orphaning
+- Collateral amputation
+- Zombie paging
+- Commented-out corpse
+- Sequencing theater
+
+## Retirement proof, de-zombification, and closure
+
+A hard proof floor confirms retirement directly on final live state — verified absence or owned defensive custody, clean declarative state, non-resurrection across reconciler cycles, and live surviving-neighbor health (naming any unelapsed TTL or batch horizons honestly) — never declaring completion from command or PR exit codes. Complete estate closure sweeps leftover brownout shims, lingering credentials, secrets, broken stubs, CI jobs, SaaS seats, and recurring billing ghosts to the agreed boundary without stalling on billing lag or out-of-access vendor portals, sprawling into live-neighbor refactoring or doc overhauls, or babysitting past steady state. Completions close conversationally with a retirement ledger naming destroyed targets, archive or defensive custody owners and expiries, and billing or notice cues, while multi-session holds, sunset windows, brownouts, or waves close on a cold-resumable frontier naming pinned targets, stage, window bounds, re-enable handle, owner, and teardown trigger.
+
+**Desirable**
+
+- Absence and neighbor proof
+- Zombie and billing sweep
+- Owned custody handoff
+- Retirement frontier
+
+**Undesirable**
+
+- Paper decommission
+- Credential fossils
+- Billing ghost
+- Broken-stub aftermath
+- Leftover brownout shim
+- Spring-cleaning sprawl
+- External-lag stall
+- Perpetual teardown watch

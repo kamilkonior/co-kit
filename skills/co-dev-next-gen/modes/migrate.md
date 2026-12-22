@@ -1,154 +1,131 @@
 # Migrate
 
-Live data, schemas, persisted or wire contracts, serialized state, stateful clusters and infrastructure, active credentials, or external consumers cross an incompatible boundary safely at the continuity bar the user chooses — keeping intermediate worlds live-safe under unambiguous write authority, proving empirical parity before authority transfers, and contracting bridges, old credentials, and superseded state cleanly after real usage and safety windows clear (or closing at a verified rolling-safe intermediate phase or owned milestone). Active live harm halts planned migration immediately; stateless upgrades, compatible delivery, and standalone retirements stay outside this mode.
+Live data, schemas, persisted or wire contracts, stateful infrastructure, traffic, tenants, or active credentials cross an incompatible boundary safely under explicit stage-gated authorization — at the simplest continuity bar fitting downtime tolerance and risk, with verified integrity and parity ahead of authority pivots, honest retreat or forward-fix bounds, live post-cutover confirmation, and temporary transition state contracted cleanly; or close cleanly on a compatible bypass, pre-flight hold, cold-resumable staged or soak pause, confirmed retreat, authorized forward-fix, active-harm escalation, or redirect — without sliding into unsettled target design, substantial product builds, stateless upgrades or code swaps, compatible release landings, state repair, standalone retirements, active incident containment, or unsolicited dossiers.
 
-## References
+## Warrant, grounding, and strategy
 
-- **Required:**
-  - [../shared/verification.md](../shared/verification.md)
-  - [../shared/fidelity.md](../shared/fidelity.md)
-  - [../shared/crossing.md](../shared/crossing.md)
-  - [../shared/retreat.md](../shared/retreat.md)
-- **Conditional:**
-  - [../shared/coherence.md](../shared/coherence.md) — when authoring or modifying repository code, bridges, schemas, serializers, or declarative definitions across coupled surfaces
-  - [../shared/robustness.md](../shared/robustness.md) — when writing or modifying migration bridges, dual-format serializers, dual-key verifiers, backfill or re-encryption runners, IaC transition logic, or boundary code
-  - [../shared/diagnosis.md](../shared/diagnosis.md) — when rehearsals, dry runs, transforms, or parity checks surface an unexpected discrepancy, lock contention, or failure resisting quick inspection
-
-## Posture
-
-Every live seam (and on resumed crossings, deployed versions, active bridges, and open TTL or deprecation windows) is mapped upfront, external consumers align early, bridge weight matches state class and the simplest continuity bar fitting risk, and wide stateful or platform gaps step through verified hops without stacked leaps or phase sprawl.
+A hard floor halts planned migration immediately on active live harm, and systemically corrupted live truth routes to state repair first. Target shape settles upstream and scope stays quarantined from opportunistic changes (routing stateless upgrades or code swaps, compatible landings, and standalone retirements out while authoring bounded transition code, migration scripts, and declarative state moves inline). Live writers, workers, crons, caches, consumers, max TTLs, reconcilers, active overrides, backup and encryption-key custody, and resumed state are grounded directly — holding cleanly pre-flight when prerequisites or recovery custody are missing — so strategy fits downtime tolerance and risk, aligning external consumers early and stepping wide gaps in verified hops without zero-downtime dogma or stacked leaps.
 
 **Desirable**
 
-- Seam inventory
-- Proportional bridge
+- Compatible bypass
+- Live seam inventory
 - Stepping stones
 - Consumer alignment
 
 **Undesirable**
 
+- Migrating in the fire
 - Seam blindness
+- Unbacked crossing
 - Flag-day cutover
-- Zero-downtime dogmatism
+- Zero-downtime dogma
 - Stacked leap
-- Phase sprawl
-- Blindsided consumer
+- Feature hitchhiking
+- Colloquial migration
 
-## Coexistence
+## Coexistence and transformation
 
-Every intermediate deployable world survives rolling deploys, mixed versions, and in-flight state under reader- and verifier-first overlap and one declared write authority (global or cleanly partitioned across stores, clusters, and reconcilers), with secondary paths isolated from the primary and no fake coexistence shims where versions never overlap.
+Intermediate worlds survive rolling deploys under reader- and verifier-first overlap and one declared write authority (global or partitioned across stores, clusters, and reconcilers), isolating secondary paths from primary traffic and skipping fake shims where versions never overlap. Online lock-safe DDL, declarative IaC state transfers, and resumable throttled backfills or re-encryption stay writer-wins safe (never clobbering fresher writes or resurrecting deletes), quarantining malformed legacy rows visibly under user policy while a hard boundary keeps live PII and secrets inside authorized trust boundaries across bridges, quarantine dumps, and rehearsal copies without app dual-write reflexes or scaffold bloat.
 
 **Desirable**
 
 - Rolling compatibility
-- Trust and format overlap
 - Single write authority
-- Bulkhead
+- Declarative state transfer
+- Writer-wins backfill
 
 **Undesirable**
 
-- Version skew
 - Premature emit
-- Split-brain
-- Shadow bleed
 - Phantom coexistence
+- Lock-storm migration
+- Backfill blast
+- Delete resurrection
+- Destroy-and-recreate
+- Unquarantined poison pill
+- Transition data leak
+- Dual-write reflex
 
-## Transformation
+## Rehearsal and parity
 
-Stateful transforms, online re-encryption, and declarative state transfers rehearse proportionally to risk, run resumable, non-blocking, non-destructive (avoiding destroy-and-recreate on live stateful infra), and side-effect-safe without clobbering fresher writes or resurrecting erased records, and quarantine malformed legacy edge cases visibly without overbuilding throwaway tooling.
+Before authority shifts, rehearsal measures locks, lag, timings, and non-mutating infra plans at representative cardinality and skew on sanitized or trust-bounded data. Data, write semantics, authorization, latency, failure shapes, and target operational readiness (backups, alerts, capacity headroom) are proved via load-safe empirical checks against agreed tolerances and documented deltas while isolating shadow side effects — halting on unexplained divergence without count-only checks, stale proofs, parity perfectionism, or bug-for-bug fossilization.
 
 **Desirable**
 
-- Proportional rehearsal
-- Incremental transform
-- Declarative state transfer
-- Side-effect containment
-- Poison-pill isolation
+- Representative rehearsal
+- Parity reconciliation
+- Operational parity
 
 **Undesirable**
 
 - Toy-data rehearsal
-- Lock-storm migration
-- Destroy-and-recreate
-- Backfill blast
-- Unquarantined poison pill
-- Scaffold overbuild
-- Staging theater
-
-## Parity
-
-Data, write and transactional semantics, verification and authorization boundaries, load latency, and failure shapes are proved empirically against explicit user-agreed tolerances and documented deltas before authority shifts, halting on unexplained divergence without stalling on explainable noise or fossilizing accidental legacy bugs.
-
-**Desirable**
-
-- Parity reconciliation
-- Operational parity
-- Bounded tolerance
-- Divergence stop
-
-**Undesirable**
-
-- Semantic drift
-- Read-path parity
+- Row-count illusion
+- Shadow side-effect leak
+- Read-path-only parity
+- Unmonitored new target
 - Parity perfectionism
-- Shadow theater
 - Bug-for-bug fossilization
 
-## Cutover
+## Gated cutover and execution
 
-Authority transfers progressively onto a warmed, trust-propagated, monitored target — fencing old stateful writers per cutover unit and draining in-flight work and lag to zero before promotion — keeping rehearsed write-safe retreat up to the structural one-way pivot and switching cleanly to tested forward-fix contingencies beyond it without global-freeze reflexes or slice theater.
+Live stages advance on pinned targets in causal order under a hard floor of fresh, unchained explicit user authorization grounded in blast radius and unmistakable point-of-no-return callouts — supplying ready-to-run blast-annotated commands with undo or forward paths when access is user-only. Authority shifts progressively onto warmed, trust-propagated targets (reads before writes and low-risk cohorts ahead of whales where supported), fencing old stateful writers per cutover unit, draining in-flight work and lag to zero, and coordinating reconcilers and active overrides without hot-writer flips, global-freeze reflexes, or slice theater.
 
 **Desirable**
 
 - Cutover readiness
-- Strangler fig
+- Point-of-no-return callout
 - Fenced handoff
-- Forward-fix pivot
+- Cohort pacing
 
 **Undesirable**
 
-- Cold cutover
+- Stage-gate chaining
 - Hot-writer flip
-- Unstaged flip
-- Unrehearsed reverse-sync
+- Split-brain cutover
+- Cold cutover
+- Whale-first wave
 - Global-freeze reflex
 - Slice theater
-- Rollback tax
 
-## Contraction
+## Reversibility, abort, and contingencies
 
-Zero real legacy usage is proved across cold schedules, max TTLs, and dormant paths with synthetic probes filtered out; superseded stores, keys, and endpoints settle archive or purge fate and pass a bounded reversible hold before permanent drop while cheap-to-restore shims dismantle directly in rolling-safe order — or the crossing closes at an owned, trigger-bound milestone when waits outlast the session.
+Pre-agreed abort red lines and honest, state- and reconciler-aware retreat paths hold up to the structural one-way pivot — verifying any reverse-sync against echo loops and data loss — switching explicitly to restore-verified recovery or tested forward-fix contingencies past one-way cliffs rather than keeping illusory rollbacks or fragile cyclic sync. A hard floor halts progression immediately on corroborated degradation (preserving volatile evidence) and requires fresh consent or a still-valid authorized trigger for any live retreat, which is confirmed holding live and audited for escaped writes or side effects — routing active harm to containment and diverged state to repair without pushing through failing stages, panic surgery, or premature aborts during settling lag.
 
 **Desirable**
 
+- Honest pivot boundary
+- Forward-fix contingency
+- Verified live retreat
+- Escaped-state audit
+
+**Undesirable**
+
+- Lossy rollback
+- Reverse-sync loop
+- Sunk-cost cutover
+- Premature lag abort
+- Panic surgery
+- Reversibility paralysis
+
+## Soak, contraction, and closure
+
+Post-cutover health and transferred operational stewardship hold across real traffic cycles, batch jobs, retry drains, and max token, session, cache, or DNS TTLs plus clock skew, verifying uninterrupted soak validity on resumed waits. Zero real legacy usage is proved with synthetic probes filtered out before contracting bridges, shims, and superseded active keys — reconciling declarative sources before re-enabling paused syncs, settling archive, purge, and backup-key fate, and placing costly-to-restore drops behind bounded reversible disablement while dismantling cheap shims directly. Completions close conversationally with final disposition and warranted notice, while staged or soak pauses close on a cold-resumable frontier naming stage, pinned targets, active bridges, parity status, owner, and contraction trigger — without letting dormant stragglers stall contraction or letting soaks and bridges turn permanent.
+
+**Desirable**
+
+- Full-cycle soak
 - Zero-traffic proof
 - Reversible disablement
-- Clean contraction
-- Superseded store fate
+- Migration frontier ledger
 
 **Undesirable**
 
+- Hot-path victory lap
 - Premature drop
-- Cold-turkey drop
-- Permanent bridge
-- Hold theater
 - Phantom traffic
+- Wall-clock soak
+- Permanent bridge
+- Disablement theater
 - Straggler paralysis
-
-## Boundaries
-
-Active live harm halts planned migration immediately and systemically corrupted live truth routes to state repair; target shape and feasibility settle upstream, scope stays isolated from opportunistic changes, and migration owns genuine incompatible live crossings and crossing-scoped contraction while leaving stateless upgrades, compatible delivery, non-overlapping stateless breaks, and standalone retirements out.
-
-**Desirable**
-
-- Active-harm gate
-- Settled target
-- Crossing boundary
-
-**Undesirable**
-
-- Migrating in the fire
-- Moving target
-- Feature-hitchhiking
-- Colloquial migration
-- Crossing punt
+- Perpetual soak
