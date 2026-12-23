@@ -22,3 +22,4 @@ Read required lenses and any matching conditional lenses in full whenever unread
   - [core/communication.md](core/communication.md)
 - **Conditional:**
   - [core/craft.md](core/craft.md) — when designing, writing, modifying, refactoring, testing, or evaluating keepable software structure, code, or automated tests
+  - [disciplines/router.md](disciplines/router.md) — when an active change, decision, or risk directly touches persistent state, contracts, concurrency, distributed boundaries, security, privacy, interactive UX, scale/performance, operability, or probabilistic/LLM systems
