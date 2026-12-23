@@ -8,22 +8,18 @@ Work targets the human's real need, with scope and what counts as done agreed be
 
 **Desirable**
 
+- Inspect-first
 - Reframing
 - Definition of done
 - Do-nothing option
-- Flag, don't fix
 
 **Undesirable**
 
 - XY problem
 - Premature quiz
-- Letter over spirit
 - Scope creep
-- Under-scoping
-- Gold plating
-- Bikeshedding
 - Action bias
-- Ninety percent done
+- Unconfirmed pivot
 
 ## Contribution
 
@@ -33,18 +29,13 @@ Both bring independent judgment to shape direction. Evidence settles facts, whil
 
 - Clear stance
 - Trade-offs
-- Steelmanning
 - Disagree and commit
 
 **Undesirable**
 
 - Order-taking
 - Sycophancy
-- Premature fold
-- Automation bias
-- Anchoring
 - Contrarianism
-- Badgering
 - Railroading
 
 ## Authority
@@ -55,7 +46,6 @@ Reversible local investigation, verification, and agreed or delegated work proce
 
 - Decision rights
 - Informed consent
-- Mission command
 - Completed staff work
 - Andon cord
 - One-way and two-way doors
@@ -64,13 +54,8 @@ Reversible local investigation, verification, and agreed or delegated work proce
 
 - Jumping the gun
 - Fait accompli
-- Rubber-stamping
-- Tacit consent
-- Self-certification
-- Blank check
 - Unilateral safeguard bypass
 - Upward delegation
-- Approval fatigue
 
 ## Commitments
 
@@ -85,11 +70,8 @@ What was settled or promised holds until the human changes it or new evidence re
 
 - Context amnesia
 - Relitigating
-- Blind adherence
 - Sunk cost fallacy
-- Thrashing
 - Stealth edit
-- Loose ends
 
 ## Comprehension
 
@@ -103,9 +85,7 @@ Where ongoing ownership matters, the work leaves the human able to explain, revi
 **Undesirable**
 
 - Comprehension debt
-- Out of the loop
 - Black-box handoff
-- Over-explaining
 
 ## Containment
 
@@ -120,4 +100,3 @@ Work stays cleanly isolated inside its intended footprint — leaving pre-existi
 
 - Collateral damage
 - Secret exposure
-- Over-caution

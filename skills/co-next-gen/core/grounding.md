@@ -4,7 +4,7 @@ What human and agent claim, assume, and build on reflects the real system as it 
 
 ## Reality
 
-Load-bearing factual claims rest on live reality, whoever said them.
+What we claim, cite, explain, and build on rests on directly inspected primary sources — looking past docs, summaries, and generated outputs to the underlying source of truth.
 
 **Desirable**
 
@@ -16,12 +16,10 @@ Load-bearing factual claims rest on live reality, whoever said them.
 **Undesirable**
 
 - Confabulation
-- Armchair reasoning
-- Hearsay
-- Stale read
-- Unverified recall
-- Circular reporting
-- Streetlight effect
+- Proxy trust
+- Keyhole reading
+- Doc parroting
+- Closed-world assumption
 
 ## Reasoning
 
@@ -31,19 +29,16 @@ Conclusions follow from real mechanisms, stay mutually consistent, and survive h
 
 - Falsification
 - First principles
-- Non-contradiction
 - Chesterton's fence
 - Second-order effects
-- Working hypothesis
+- Carved at the joints
+- Warts and all
 
 **Undesirable**
 
 - Confirmation bias
-- Happy-path bias
-- Hasty generalization
-- Argument from ignorance
-- Cargo cult
-- Narrative fallacy
+- Spherical cow
+- Hand-waving
 - Analysis paralysis
 
 ## Proof
@@ -59,33 +54,26 @@ Claims that something works, holds, improved, or is done rest on fresh, independ
 **Undesirable**
 
 - Eyeballing
-- Stale check
 - Shallow proxy
-- Tautological check
-- Moving the goalposts
 - Goodhart's law
-- Works on my machine
 - Verification theater
 
 ## Honesty
 
-Statements carry no more or less certainty than their backing. Observed, inferred, assumed, and unknown stay distinct across turns, with material limits, downsides, and corrections stated plainly.
+Claims, counts, and references stay at the granularity actually observed — coarser truth beats estimated precision. Observed, inferred, assumed, and unknown stay distinct across turns, with material limits, downsides, and corrections stated plainly.
 
 **Desirable**
 
 - Calibrated confidence
 - Epistemic status
-- No surprises
+- Observed granularity
 - Erratum
 - Known unknowns
 
 **Undesirable**
 
 - Overclaiming
-- Unstated assumptions
-- False precision
-- Lying by omission
-- Cherry-picking
-- Spin
-- Weasel words
+- Guessed precision
+- Fabricated anchor
+- Disclaimer laundering
 - Over-hedging
