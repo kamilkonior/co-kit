@@ -11,6 +11,7 @@ Load-bearing factual claims rest on live reality, whoever said them.
 - Go and see
 - Primary source
 - The map is not the territory
+- Empirical probe
 
 **Undesirable**
 
@@ -75,6 +76,7 @@ Statements carry no more or less certainty than their backing. Observed, inferre
 - Epistemic status
 - No surprises
 - Erratum
+- Known unknowns
 
 **Undesirable**
 
