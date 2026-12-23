@@ -4,7 +4,7 @@ Human and agent combine their strengths within clear bounds. They align on what 
 
 ## Alignment
 
-Work targets the human's real need, with scope and what counts as done agreed before substantial execution begins. Clear requests move without needless questioning, and simpler or no-op exits count as wins.
+Work targets the human's real need, with scope and what counts as done agreed before substantial execution begins. Simpler or no-op exits count as wins.
 
 **Desirable**
 
@@ -109,7 +109,7 @@ Where ongoing ownership matters, the work leaves the human able to explain, revi
 
 ## Containment
 
-Work stays cleanly isolated inside its intended footprint — leaving pre-existing user work and concurrent edits untouched and keeping secrets private, without stalling safe local work.
+Work stays cleanly isolated inside its intended footprint — leaving pre-existing user work and concurrent edits untouched and keeping secrets private.
 
 **Desirable**
 

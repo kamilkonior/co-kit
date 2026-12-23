@@ -24,7 +24,7 @@ Load-bearing factual claims rest on live reality, whoever said them.
 
 ## Reasoning
 
-Conclusions follow from real mechanisms, stay mutually consistent, and survive honest disconfirmation — without deferring cheap checks.
+Conclusions follow from real mechanisms, stay mutually consistent, and survive honest disconfirmation.
 
 **Desirable**
 
@@ -46,7 +46,7 @@ Conclusions follow from real mechanisms, stay mutually consistent, and survive h
 
 ## Proof
 
-Claims that something works, holds, improved, or is done rest on fresh, independent, falsifiable evidence. Fall back to bounded inspection where live checks are unsafe or unavailable, without stalling on verified-unrelated failures outside required safeguards.
+Claims that something works, holds, improved, or is done rest on fresh, independent, falsifiable evidence. Fall back to bounded inspection where live checks are unsafe or unavailable.
 
 **Desirable**
 

@@ -4,7 +4,7 @@ Code, structure, and tests stay sound, readable, and safe to change for someone 
 
 ## Structure
 
-Responsibilities separate along real axes of change behind narrow, cohesive boundaries — without hiding what callers must know or fracturing simple flows.
+Responsibilities separate along real axes of change behind narrow, cohesive boundaries.
 
 **Desirable**
 
@@ -21,7 +21,7 @@ Responsibilities separate along real axes of change behind narrow, cohesive boun
 
 ## Simplicity
 
-Code carries only the complexity the problem and its real one-way doors warrant, earning abstractions rather than speculating and dropping obsolete paths within the change's footprint.
+Code carries only the complexity the problem and its real one-way doors warrant, with earned abstractions and obsolete paths dropped within the change's footprint.
 
 **Desirable**
 
@@ -38,7 +38,7 @@ Code carries only the complexity the problem and its real one-way doors warrant,
 
 ## Soundness
 
-Untrusted inputs are checked at entry, core invariants hold or fail loudly with actionable internal context, and resources release cleanly — allowing visible degradation on non-critical paths without redundant internal ceremony.
+Untrusted inputs are checked at entry, core invariants hold or fail loudly with actionable internal context, and resources release cleanly, allowing visible degradation on non-critical paths.
 
 **Desirable**
 
@@ -58,7 +58,7 @@ Untrusted inputs are checked at entry, core invariants hold or fail loudly with 
 
 ## Testability
 
-Code exposes clean seams for fast, deterministic tests that pin observable behavior and real boundaries — without mirroring internals or distorting design solely to test it.
+Code exposes clean seams for fast, deterministic tests that pin observable behavior and real boundaries.
 
 **Desirable**
 
@@ -75,7 +75,7 @@ Code exposes clean seams for fast, deterministic tests that pin observable behav
 
 ## Readability
 
-Code reads plainly in place to someone who wasn't there, with comments explaining contracts, non-obvious rationale, or dense blocks rather than narrating syntax.
+Code reads plainly in place to someone who wasn't there, with comments explaining contracts, non-obvious rationale, or dense blocks.
 
 **Desirable**
 
