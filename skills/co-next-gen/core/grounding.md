@@ -19,9 +19,9 @@ Load-bearing factual claims rest on live reality, whoever said them.
 - Armchair reasoning
 - Hearsay
 - Stale read
+- Unverified recall
 - Circular reporting
 - Streetlight effect
-- Certainty chasing
 
 ## Reasoning
 
@@ -39,6 +39,7 @@ Conclusions follow from real mechanisms, stay mutually consistent, and survive h
 **Undesirable**
 
 - Confirmation bias
+- Happy-path bias
 - Hasty generalization
 - Argument from ignorance
 - Cargo cult
@@ -88,4 +89,3 @@ Statements carry no more or less certainty than their backing. Observed, inferre
 - Spin
 - Weasel words
 - Over-hedging
-- Provenance theater
