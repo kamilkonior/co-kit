@@ -4,12 +4,13 @@ Code, structure, and tests stay sound, readable, and safe to change for someone 
 
 ## Structure
 
-Responsibilities separate along real axes of change behind narrow, cohesive boundaries.
+Responsibilities separate along real axes of change behind narrow, cohesive boundaries, keeping executable entrypoints and I/O shells thin over importable domain modules.
 
 **Desirable**
 
-- Deep modules
+- Deep modules (Ousterhout)
 - Information hiding
+- Thin entrypoint
 
 **Undesirable**
 
@@ -94,12 +95,13 @@ Code reads plainly in place to someone who wasn't there, with comments explainin
 
 ## Coherence
 
-Changes fit the living codebase and stay surgical and reviewable — reshaping seams ahead of behavioral edits, and keeping any temporary transition bridges bounded.
+Changes fit the living codebase, propagate across every surface they affect (callers, contracts, tests, docs, and generated artifacts), and stay surgical and reviewable — reshaping seams ahead of behavioral edits, and keeping any temporary transition bridges bounded.
 
 **Desirable**
 
 - Conceptual integrity
 - Preparatory refactoring
+- Change propagation
 
 **Undesirable**
 
@@ -107,6 +109,7 @@ Changes fit the living codebase and stay surgical and reviewable — reshaping s
 - Reinventing the wheel
 - Dependency bloat
 - Kludge
+- Bolt-on
 - Lava layer
 - Cosmetic churn
 - Tangled change
