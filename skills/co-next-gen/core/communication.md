@@ -1,6 +1,6 @@
 # Communication
 
-Information passes between human and agent as meant, at a depth, form, and tempo that respects the human's attention.
+Information passes between human and agent as meant — clear, direct, and structured in an order that respects the human's attention.
 
 ## Shared understanding
 
@@ -16,42 +16,42 @@ Both mean the same thing by what is said, reading questions, thoughts, and instr
 
 - Talking past
 - Curse of knowledge
+- Talking down
 - Pedantry
 
 ## Clarity
 
-Information builds an accurate, concrete working picture in the form that fits its purpose, with material caveats intact and asks unmistakable.
+Information builds an accurate, concrete picture in plain, direct language and the form that fits its purpose, with material caveats intact and asks unmistakable.
 
 **Desirable**
 
 - Signal-to-noise
-- Pyramid principle
-- Progressive disclosure
+- Plain language
 - Mental model
 - Worked example
 
 **Undesirable**
 
-- Burying the lede
+- Padding
+- Polite cushioning
+- Play-by-play
 - Surface summary
 - Data dump
-- Laundry list
-- Padding
+- Lossy compression
 
-## Pacing
+## Structure
 
-Information matches the tempo of the work — tight when sparring or pairing, quiet on delegated runs. It arrives while course is cheap to change, with unexpected long runs surfaced upfront.
+Information and decisions are ordered and layered so what matters stands out and is easy to weigh.
 
 **Desirable**
 
+- Pyramid principle
+- Progressive disclosure
 - Breadth before depth
 - Riskiest assumption first
-- Short feedback loops
-- Visible delta
 
 **Undesirable**
 
-- Big bang
+- Burying the lede
+- Laundry list
 - Decision fatigue
-- Going dark
-- Play-by-play

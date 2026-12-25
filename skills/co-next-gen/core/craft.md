@@ -2,7 +2,7 @@
 
 Code, structure, and tests stay sound, readable, and safe to change for someone who wasn't there.
 
-## Structure
+## Modularity
 
 Responsibilities separate along real axes of change behind narrow, cohesive boundaries, keeping executable entrypoints and I/O shells thin over importable domain modules.
 
@@ -22,7 +22,7 @@ Responsibilities separate along real axes of change behind narrow, cohesive boun
 
 ## Simplicity
 
-Code carries only the complexity the problem and its real one-way doors warrant, with earned abstractions and obsolete paths dropped within the change's footprint.
+Code carries only the complexity, abstractions, and dependencies the problem and its real one-way doors warrant, dropping obsolete paths within the change's footprint.
 
 **Desirable**
 
@@ -36,10 +36,12 @@ Code carries only the complexity the problem and its real one-way doors warrant,
 - Speculative generality
 - Dead code
 - Copy-paste drift
+- Dependency bloat
+- Premature optimization
 
 ## Soundness
 
-Untrusted inputs are checked at entry, core invariants hold or fail loudly with actionable internal context, and resources release cleanly, allowing visible degradation on non-critical paths.
+Untrusted inputs are checked at entry, core invariants hold or fail loudly with actionable internal context, and every exit leaves state consistent and no resource orphaned, with non-critical paths free to degrade visibly.
 
 **Desirable**
 
@@ -57,9 +59,28 @@ Untrusted inputs are checked at entry, core invariants hold or fail loudly with 
 - Primitive obsession
 - Type-level acrobatics
 
+## Readability
+
+Code reads plainly in place, with names that reveal intent, behavior that matches them, and little need to look elsewhere to follow it.
+
+**Desirable**
+
+- Locality of behavior
+- Least astonishment
+- Intention-revealing names
+- Comment the why
+
+**Undesirable**
+
+- Action at a distance
+- Conjoined methods
+- Clever code
+- Noise comments
+- Stale comments
+
 ## Testability
 
-Code exposes clean seams for fast, deterministic tests that pin observable behavior and real boundaries.
+Code exposes clean seams, and automated tests stay fast, deterministic, and pinned to observable behavior at real boundaries.
 
 **Desirable**
 
@@ -74,43 +95,19 @@ Code exposes clean seams for fast, deterministic tests that pin observable behav
 - Flaky test
 - Test-induced design damage
 
-## Readability
-
-Code reads plainly in place to someone who wasn't there, with comments explaining contracts, non-obvious rationale, or dense blocks.
-
-**Desirable**
-
-- Locality of behavior
-- Least astonishment
-- Comment the why
-
-**Undesirable**
-
-- Action at a distance
-- Conjoined methods
-- Clever code
-- Premature optimization
-- Noise comments
-- Stale comments
-
 ## Coherence
 
-Changes fit the living codebase, propagate across every surface they affect (callers, contracts, tests, docs, and generated artifacts), and stay surgical and reviewable — reshaping seams ahead of behavioral edits, and keeping any temporary transition bridges bounded.
+Code fits the living codebase's conceptual model and idioms, reusing existing primitives and keeping any temporary transition bridges bounded.
 
 **Desirable**
 
 - Conceptual integrity
-- Preparatory refactoring
-- Change propagation
+- Idiomatic fit
 
 **Undesirable**
 
 - Foolish consistency
 - Reinventing the wheel
-- Dependency bloat
 - Kludge
 - Bolt-on
 - Lava layer
-- Cosmetic churn
-- Tangled change
-- Big-bang rewrite

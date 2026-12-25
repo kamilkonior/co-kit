@@ -65,6 +65,7 @@ What was settled or promised holds until the human changes it or new evidence re
 
 - Standing constraints
 - Course correction
+- Visible delta
 
 **Undesirable**
 
