@@ -38,12 +38,21 @@ Read required lenses and any matching conditional lenses in full whenever unread
       keepable code, software structure, or automated tests
     - [work/router.md](work/router.md) — when designing a feature, architecture, boundary, interface, data model, or
       replacement whose shape is open or reopened; grilling, challenging, or pressure-testing an idea, proposal, or
-      decision interactively; planning, sequencing, or replanning an implementation, migration, rollout, or remediation;
-      building or implementing a settled feature, known fix, plan, agreed change, or review feedback; refactoring,
-      simplifying, or restructuring code or declarative definitions; doing dedicated automated testing or test-harness
-      work; reviewing a PR, patch, diff, branch, or proposal; auditing or systematically evaluating an existing surface;
-      proactively hunting code for hidden bugs or counterexamples; or troubleshooting, debugging, or investigating an
-      observed bug, failure, flake, regression, incident, or surprising behavior
-    - [disciplines/router.md](disciplines/router.md) — when an active design, plan, change, review, audit, hunt,
-      investigation, decision, or risk directly touches persistent state, contracts, concurrency, distributed
-      boundaries, security, privacy, interactive UX, scale/performance, operability, or probabilistic/LLM systems
+      decision interactively; running a spike, experiment, one-off benchmark, bake-off, or proof-of-concept prototype to
+      settle an empirical unknown or test feasibility; planning, sequencing, or replanning an implementation, upgrade,
+      migration, rollout, or remediation; building or implementing a settled feature, known fix, plan, agreed change, or
+      review feedback; refactoring, simplifying, or restructuring code or declarative definitions; upgrading or
+      evaluating updates for dependencies, frameworks, runtimes, toolchains, base images, or platform versions,
+      including third-party CVEs, advisories, or dependency conflicts; migrating, cutting over, resuming, unwinding, or
+      retiring live state, persisted schemas, published contracts, streams, infrastructure, or planned auth or credential
+      transitions; doing dedicated automated testing or test-harness work; writing, updating, restructuring, pruning, or
+      evaluating durable technical documentation, guides, references, runbooks, records, or repo instructions; reviewing
+      a PR, patch, diff, branch, or proposal; shipping, merging,
+      releasing, publishing, or deploying work, including commits or PRs, CI gates, versions, hotfixes, rollouts,
+      post-ship checks, reverts, or rollbacks; auditing or systematically evaluating an existing surface; proactively
+      hunting code for hidden bugs or counterexamples; troubleshooting, debugging, or investigating an observed bug,
+      failure, flake, regression, incident, or surprising behavior; or repairing, restoring, or reconciling corrupted,
+      lost, drifted, stranded, or compromised live state, including revoking or rotating leaked credentials
+    - [disciplines/router.md](disciplines/router.md) — when the active work, decision, or risk directly touches
+      persistent state, contracts, concurrency, distributed boundaries, security, privacy, interactive UX,
+      scale/performance, operability, or probabilistic/LLM systems
