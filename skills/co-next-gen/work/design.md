@@ -1,87 +1,110 @@
 # Design
 
-Design turns a problem or goal into a coherent, user-owned target shape grounded in real seams and trade-offs — or a grounded call to simplify, reuse, or not build — while changing course is still cheap.
+Designing shapes an open problem, capability gap, or architectural fork into a grounded, user-owned decision on what ought to exist — settling boundaries, invariants, and trade-offs, or calling early to simplify, reuse, probe empirically, defer, or not build.
 
 ## Framing
 
-The design rests on real host seams, constraints, and prior art, anchored against an honest minimal, reuse, or do-nothing baseline — pushing back when an edge requirement drives disproportionate cost.
+The design anchors in verified live-system gravity, forcing constraints, operating envelope, prior art, and carrying cost against an honest minimal, reuse, or do-nothing baseline — pushing back when an edge requirement drives disproportionate cost.
 
 **Desirable**
 
 - Honest minimal baseline
 - Cost-shaped pushback
-- Prior art
 
 **Undesirable**
 
-- Greenfield bias
+- Greenfield mirage
+- Constraint conflation
 - Edge-case inflation
+- New-subsystem reflex
 
 ## Unfolding
 
-Independent architectural forks unbundle while coupled choices stay together, opening upstream forks before downstream detail across genuinely distinct directions.
+Independent architectural forks unbundle upstream-first while coupled choices stay together — weighing genuinely distinct structural alternatives, tracing where essential complexity relocates, and naming explicit sacrifices behind a priority-linked stance.
 
 **Desirable**
 
 - Unbundling
-- Genuine divergence
 - Upstream-first forks
+- Complexity accounting
 
 **Undesirable**
 
 - Package deal
-- Premature convergence
-- Variations on a theme
+- First-fit anchoring
+- Decoy options
+- Free-lunch framing
+- Frankenstein compromise
 - Rubric theater
 
 ## Shaping
 
-A small, orthogonal conceptual model sets crisp responsibility boundaries that fit the living system, eliminate failure classes structurally, and survive real failure modes, partial failures, and transition paths.
+The shape distills into minimal, composable concepts with single invariant ownership, seams along independent axes of change, failure, and trust, and pit-of-success boundaries that eliminate failure classes structurally within the living system.
 
 **Desirable**
 
-- Orthogonality
-- Pit of success
+- Minimal ontology
+- Independent-axis seams
 - Structural elimination
-- Pre-mortem
 
 **Undesirable**
 
 - Inside-out design
-- Ivory-tower design
+- Split ownership
 - Parallel paradigms
-- Happy-path design
-- Migration blindness
+- Inner-platform effect
+- Premature decomposition
 
-## Settling
+## Exercising
 
-Implicit behavioral policy, binding forks, and load-bearing unknowns surface for explicit user ruling — paired with reopenable defaults, revisit triggers, and whole-shape checks so settled choices stay coherent.
+Proposed boundaries survive concrete end-to-end walkthroughs across nominal flows, failure and lifecycle paths, cross-cutting tensions, and viable transition from live state — revising the model whenever strain exposes a structural flaw.
 
 **Desirable**
 
+- Concrete walkthrough
+- Pre-mortem
+
+**Undesirable**
+
+- Boxes-and-arrows hand-waving
+- Happy-path design
+- Unbridgeable leap
+- Patchwork rescue
+
+## Settling
+
+Binding forks and implicit policy surface outside-in for explicit user ruling — pinning hard-to-reverse commitments, exposing reopenable defaults, deferring volatile choices behind seams, gating empirical unknowns on bounded throwaway spikes, and re-checking whole-shape coherence.
+
+**Desirable**
+
+- Outside-in convergence
 - Explicit policy
-- Reopenable defaults
-- Revisit trigger
+- Deliberate deferral
+- Throwaway spike gate
 - Whole-shape check
 
 **Undesirable**
 
+- Deferred one-way door
 - Smuggled policy
 - Buried default
-- Bundled ask
+- Whiteboard faith
 - Piecemeal drift
+- Prototype shipping
 
-## Altitude
+## Closure
 
-Work stays at target-shape and contract altitude, closing cleanly on shape — or a call not to build — without spilling into implementation sequencing or code.
+Work stays at contract and boundary altitude, closing cleanly on convergence, a blocking gate, or a non-build call with a cold-readable record of settled choices, rationale, open assumptions, and revisit tripwires — follow-up work optional.
 
 **Desirable**
 
 - Contract altitude
+- Revisit tripwire
 - Standalone design exit
 
 **Undesirable**
 
+- Rationale-free spec
+- Forced closure
 - Premature sequencing
 - Code-in-design
-- Pipeline inertia

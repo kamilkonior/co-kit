@@ -1,53 +1,120 @@
 # Troubleshoot
 
-Troubleshooting turns an observed failure, flake, or surprising behavior into a proved causal explanation at the actionable fault boundary before anyone guesses at a fix.
+Troubleshooting isolates the real cause and impact of an observed bug, failure, flake, incident, or surprising behavior before deciding on a fix — or closes cleanly on stabilization, a non-defect, an external fault, or bounded leads.
 
-## Inquiry
+## Stabilization
 
-Separate competing explanations with differential evidence and disconfirming checks, tracing past proximate symptoms to the earliest causal boundary rather than locking onto the first plausible match.
+When harm is active or state is perishable, damage stabilizes through checked reversible containment, volatile forensics are preserved before state-wiping recovery, and live probes stay non-disruptive.
 
 **Desirable**
 
-- Differential diagnosis
-- First failure
-- Root cause
-- Crucial check
+- Mitigate-before-RCA
+- Forensics before recovery
 
 **Undesirable**
 
-- Proximate stopping
-- Premature diagnosis
-- Cascade chasing
+- Evidence-wiping restart
+- Blind rollback
+- Diagnostic amplification
+
+## Symptom
+
+Investigation anchors to raw observables distinct from the reporter's story, exact running build and effective runtime config, earliest divergence across cascades, and whether the behavior breaches the contract or the observer is faulty.
+
+**Desirable**
+
+- Live-provenance pinning
+- Earliest divergence
+
+**Undesirable**
+
+- Inherited diagnosis
+- Stale-artifact ghost
+- Cascade-victim fixation
+- Broken-meter trust
+
+## Reproduction
+
+Where tractable, the anomaly becomes a minimal faithful reproducer, amplifying intermittent failures while accounting for observer effects; when local repro is unfaithful or costly, investigation pivots to forensics or targeted capture.
+
+**Desirable**
+
+- Minimal faithful repro
+- Flake amplification
+
+**Undesirable**
+
+- Armchair debugging
+- Synthetic-repro drift
+- Heisenbug masking
+- Rerun bargaining
+- Repro fixation
+
+## Isolation
+
+The fault space narrows systematically by contrasting working against failing baselines, bisecting across execution boundaries or change history, and running single-variable probes that discriminate among competing hypotheses.
+
+**Desirable**
+
+- Differential contrast
+- Boundary bisection
+- Version bisection
+- Discriminating probe
+
+**Undesirable**
+
 - Shotgun debugging
+- Multi-variable muddle
+- Linear code slog
+
+## Causality
+
+Explanation traces past crash sites and triggers to the broken mechanism, reconciles dissonant facts, proves the cause toggles the failure where feasible, checks compound or concurrent faults, and stops at an actionable boundary.
+
+**Desirable**
+
+- Trigger-vs-mechanism split
+- Residual-anomaly check
+- Bidirectional causal proof
+
+**Undesirable**
+
+- Symptom-as-cause
+- Plausible-bug trap
+- Coincidental green
+- Single-cause blindness
+- Infinite-why drift
 
 ## Impact
 
-Prove how the behavior works end to end across every layer, parser, and downstream output or escaping sink that handles it, and explicitly confirm whether persistent state or earlier operations in a batch were mutated or left untouched.
+Impact is scoped across exposure window, affected footprint, whether persistent or in-flight state stayed intact or partially mutated, and mirror paths — keeping containment, root-boundary fixes, state repair, and preventive guardrails distinct.
 
 **Desirable**
 
-- End-to-end mechanism
-- State-impact check
-- Sibling paths
+- Exposure-window mapping
+- Stranded-state check
+- Layered remediation
 
 **Undesirable**
 
-- Partial trace
 - Assumed atomicity
-- Unchecked side effects
+- Single-instance myopia
 
 ## Closure
 
-Distinguish real defects from intentional, tested, or documented behavior plainly — noting any contract-change trade-off if the user wants it altered — and stop at the actionable boundary with concrete workarounds or options rather than sliding into unrequested patches.
+Investigation leaves no temporary probes or edits behind, keeps real defects distinct from intentional behavior and contract-change trade-offs, and closes self-standing on the grounded outcome, external-fault witness, concrete workaround, or next-occurrence capture.
 
 **Desirable**
 
 - Non-defect verdict
-- Actionable boundary
 - Concrete workaround
+- External-fault witness
+- Next-occurrence capture
+- Standalone diagnosis exit
 
 **Undesirable**
 
+- Diagnostic residue
 - Remediation creep
-- Invented bugs
-- Vague symptom label
+- Speculative closure
+- Vanished-symptom clearance
