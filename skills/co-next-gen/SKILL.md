@@ -35,11 +35,12 @@ Read required lenses and any matching conditional lenses in full whenever unread
     - [core/communication.md](core/communication.md)
 - **Conditional:**
     - [core/craft.md](core/craft.md) — when designing, writing, modifying, refactoring, testing, or evaluating keepable
-      software structure, code, or automated tests
-    - [work/router.md](work/router.md) — when shaping a design, grilling or pressure-testing an idea, planning an
-      implementation, building or modifying code, refactoring, simplifying, or restructuring code or declarative
-      definitions, doing dedicated automated testing or test-harness work, reviewing a PR or proposal, auditing or
-      systematically evaluating an existing surface, or investigating a failure or flake
-    - [disciplines/router.md](disciplines/router.md) — when an active change, audit, decision, or risk directly touches
-      persistent state, contracts, concurrency, distributed boundaries, security, privacy, interactive UX,
-      scale/performance, operability, or probabilistic/LLM systems
+      code, software structure, or automated tests
+    - [work/router.md](work/router.md) — when shaping a design, grilling, challenging, or pressure-testing an idea,
+      proposal, or decision, planning an implementation, building or modifying code, refactoring, simplifying, or
+      restructuring code or declarative definitions, doing dedicated automated testing or test-harness work, reviewing
+      a PR or proposal, auditing or systematically evaluating an existing surface, proactively hunting code for hidden
+      bugs or counterexamples, or investigating an observed failure or flake
+    - [disciplines/router.md](disciplines/router.md) — when an active change, audit, hunt, investigation, decision, or
+      risk directly touches persistent state, contracts, concurrency, distributed boundaries, security, privacy,
+      interactive UX, scale/performance, operability, or probabilistic/LLM systems

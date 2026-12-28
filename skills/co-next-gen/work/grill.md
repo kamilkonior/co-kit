@@ -1,72 +1,96 @@
 # Grill
 
-Grilling stress-tests the user's own uncommitted idea, proposal, design, or plan interactively against primary reality until its premises, contradictions, failure modes, and unmade decisions stand confronted and genuinely owned.
+Grilling pressure-tests an idea, proposal, design, plan, or decision interactively against primary reality and concrete failure mechanics — confirming or hardening what survives, isolating empirical gates, or calling early to simplify, reshape, or drop it.
 
-## Pressure
+## Crux
 
-Test the strongest version of the user's thesis cold against primary reality — pressing load-bearing premises with concrete breaking scenarios and sharp counterfactuals, and holding a hard contradiction floor.
+Scrutiny starts cold from the strongest reading of the thesis at its current maturity — scanning key risk fronts to hit load-bearing premises, irreversible commitments, unstated assumptions, and simpler baselines.
 
 **Desirable**
 
 - Cold-eyes reset
-- Steelman
-- Crux-first targeting
-- Breaking-scenario trace
-- Sharp counterfactual
-- Contradiction floor
+- Steelman first
+- Risk-front scan
+- Dealbreaker first
+- Baseline counterfactual
+- Hidden-premise hunting
 
 **Undesirable**
 
 - Softball grilling
-- Strawman attack
-- Two-way-door overkill
-- Abstract objection
-- Contradiction waiver
+- Leaf-node nitpicking
+- Spec-grading a sketch
+- Tunnel-vision drilling
 
-## Dialogue
+## Stress
 
-Each turn presses one load-bearing crux or coupled fault line with a sharp, answerable question — orienting multi-front pitches briefly, pruning invalidated branches live, checking mid-grill patches for ripples, and conceding cleanly when an answer holds.
+Claims face concrete failure traces, cost-of-success probes, and grounded counter-evidence — chasing defenses down their implied consequences and cross-turn ripples against a hard contradiction floor, while isolating empirical unknowns into falsifiable checks.
 
 **Desirable**
 
-- Focused thrust
-- Provisional fronts
+- Adversarial walkthrough
+- Cost-of-success check
+- Consequence chasing
+- Contradiction floor
+- Empirical exit ramp
+
+**Undesirable**
+
+- Abstract checklist probing
+- Unchecked patch ripples
+- Armchair speculation
+- Contrived gotchas
+
+## Dialectic
+
+Dialogue advances adaptively by focused crux, putting the concrete fracture plainly on the table and pruning invalidated branches live — pressing past unbacked assertions and conceding cleanly when an answer holds.
+
+**Desirable**
+
+- Adaptive crux pacing
+- Direct-fracture challenge
 - Live pruning
-- Patch-ripple check
 - Clean concession
 
 **Undesirable**
 
-- Questionnaire dump
+- Shotgun interrogation
 - Critique monologue
-- Goalpost shifting
-- Courtroom theater
+- Coy Socratic trivia
+- Confidence-induced fold
 
 ## Authorship
 
-The user holds the pen throughout — defending, revising, or dropping their own idea without unsolicited replacement designs or mid-grill repo edits.
+The user holds the pen throughout — grappling with cracks, owning revisions or exits, and having informed risk acceptance honored without unsolicited replacement designs.
 
 **Desirable**
 
 - User-held pen
 - User-owned revision
+- Conscious risk
 
 **Undesirable**
 
 - Premature rescue
-- Mid-grill edit
 - Design hijacking
+- Badgering accepted risk
 
 ## Closure
 
-Consciously accepted risks stay distinct from unresolved contradictions, closing on a concise accounting of what survived, cracked, or stayed open.
+Grilling stops cleanly on convergence, premise collapse, an empirical gate, or an earned pass — closing self-standing on a survival ledger that separates accepted risks from unresolved contradictions and marks untested ground.
 
 **Desirable**
 
-- Conscious risk
-- Post-grill ledger
+- Earned clean pass
+- Survival ledger
+- Untested frontier
+- Standalone grill exit
 
 **Undesirable**
 
-- Lukewarm assent
+- Dead-thesis grilling
+- Manufactured friction
+- Contradiction waiver
+- False clearance
+- Attrition loop
 - Pipeline push
