@@ -36,17 +36,9 @@ Read required lenses and any matching conditional lenses in full whenever unread
 - **Conditional:**
     - [core/craft.md](core/craft.md) — when designing, writing, modifying, refactoring, testing, or evaluating keepable
       software structure, code, or automated tests
-    - [work/design.md](work/design.md) — when shaping a new feature, architecture, or significant design (exploring
-      options and settling what ought to exist) before planning or building
-    - [work/grill.md](work/grill.md) — when the user asks to grill, challenge, or pressure-test their own idea, design,
-      plan, or proposal before committing
-    - [work/plan.md](work/plan.md) — when planning or sequencing a non-trivial implementation or change whose target
-      shape is settled, before building
-    - [work/build.md](work/build.md) — when implementing or modifying code, tests, or files for an agreed change
-    - [work/review.md](work/review.md) — when reviewing someone else's PR, patch, diff, or proposal, or running a cold
-      review
-    - [work/troubleshoot.md](work/troubleshoot.md) — when investigating a bug, failure, flake, incident, or surprising
-      behavior to find its cause
+    - [work/router.md](work/router.md) — when shaping a design, grilling or pressure-testing an idea, planning an
+      implementation, building or modifying code, reviewing a PR or proposal, investigating a failure or flake, or
+      focusing on automated test suites or harnesses
     - [disciplines/router.md](disciplines/router.md) — when an active change, decision, or risk directly touches
       persistent state, contracts, concurrency, distributed boundaries, security, privacy, interactive UX,
       scale/performance, operability, or probabilistic/LLM systems
