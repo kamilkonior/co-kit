@@ -1,6 +1,6 @@
 # Disciplines
 
-Read each matching discipline in full whenever unread or no longer in view, only when the active design, change, review, audit, hunt, investigation, decision, or risk directly touches that domain (more than one may apply). Skip disciplines for pure local internals, and do not load one merely because the repository uses that stack.
+Read each matching discipline in full whenever unread or no longer in view, only when the active design, plan, change, review, audit, hunt, investigation, decision, or risk directly touches that domain (more than one may apply). Skip disciplines for pure local internals, and do not load one merely because the repository uses that stack.
 
 - [data-and-state.md](data-and-state.md) — persistent storage, data models, schemas, migrations or DDL, single-store database transactions, isolation, or concurrent writes, local durable files or offline client storage, domain state lifecycles, derived views, or mechanical retention and deletion
 - [contracts.md](contracts.md) — cross-boundary or published interfaces such as HTTP or RPC APIs, CLIs, SDKs or libraries, webhooks, event schemas, wire or interchange file formats, or plugin SPIs

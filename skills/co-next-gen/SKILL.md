@@ -34,15 +34,16 @@ Read required lenses and any matching conditional lenses in full whenever unread
     - [core/grounding.md](core/grounding.md)
     - [core/communication.md](core/communication.md)
 - **Conditional:**
-    - [core/craft.md](core/craft.md) — when designing, writing, modifying, refactoring, testing, or evaluating keepable
-      code, software structure, or automated tests
+    - [core/craft.md](core/craft.md) — when designing, planning, writing, modifying, refactoring, testing, or evaluating
+      keepable code, software structure, or automated tests
     - [work/router.md](work/router.md) — when designing a feature, architecture, boundary, interface, data model, or
       replacement whose shape is open or reopened; grilling, challenging, or pressure-testing an idea, proposal, or
-      decision interactively; planning an implementation; building or modifying code; refactoring, simplifying, or
-      restructuring code or declarative definitions; doing dedicated automated testing or test-harness work; reviewing
-      a PR, patch, diff, branch, or proposal; auditing or systematically evaluating an existing surface; proactively
-      hunting code for hidden bugs or counterexamples; or troubleshooting, debugging, or investigating an observed bug,
-      failure, flake, regression, incident, or surprising behavior
-    - [disciplines/router.md](disciplines/router.md) — when an active design, change, review, audit, hunt,
+      decision interactively; planning, sequencing, or replanning an implementation, migration, rollout, or remediation;
+      building or implementing a settled feature, known fix, plan, agreed change, or review feedback; refactoring,
+      simplifying, or restructuring code or declarative definitions; doing dedicated automated testing or test-harness
+      work; reviewing a PR, patch, diff, branch, or proposal; auditing or systematically evaluating an existing surface;
+      proactively hunting code for hidden bugs or counterexamples; or troubleshooting, debugging, or investigating an
+      observed bug, failure, flake, regression, incident, or surprising behavior
+    - [disciplines/router.md](disciplines/router.md) — when an active design, plan, change, review, audit, hunt,
       investigation, decision, or risk directly touches persistent state, contracts, concurrency, distributed
       boundaries, security, privacy, interactive UX, scale/performance, operability, or probabilistic/LLM systems

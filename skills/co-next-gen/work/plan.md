@@ -1,71 +1,108 @@
 # Plan
 
-Implementation plans rehearse execution against the live codebase before paying its cost, turning agreed intent into a safe, verifiable trajectory the user can own or hand off cold.
+Planning turns a settled shape or disrupted change into a grounded, verifiable execution trajectory — rehearsing live seams, sequencing cohesive slices and safe transitions at executable altitude, or calling early to execute directly, reopen design, spike, descope, or abort.
 
-## Framing
+## Rehearsal
 
-Put scope, explicit non-goals, open consequential decisions with recommended defaults, riskiest seams, pre-flight prerequisites, and baseline caveats scannably up front before step detail begins — never buried inside later step prose or silently decided.
+The delta is dry-run against the live system, tooling, and external prerequisites before locking steps — verifying real seams, coupled surfaces, and baseline health while separating unsettled design forks from local wiring.
 
 **Desirable**
 
-- Commitment surface
-- Scope cutlines
-- Riskiest seams
-- Pre-flight check
+- Coupled-surface sweep
 - Baseline caveat
 
 **Undesirable**
 
-- Buried decisions
-- Unstated non-goals
-- Silent defaults
-- Sign-off theater
+- Spec-sheet plan
+- Assumed seam
+- Hidden prerequisite
+- Smuggled design
+- Design-bounce reflex
+- Recon sprawl
 
-## Decomposition
+## Uncertainty
 
-Cut work along natural seams into keepable slices — favoring thin vertical slices over horizontal layer-cakes whenever behavior spans layers, with explicit cross-step contracts between slices.
+Load-bearing unknowns surface early through risk-first ordering or bounded spike gates — holding distant phases coarse past learning points and re-anchoring the remaining trajectory from live state when new evidence breaks a premise.
 
 **Desirable**
 
-- Vertical slices
-- Walking skeleton
-- Keepable slices
-- Cross-step contracts
+- Rolling-wave horizon
+- Live-state re-anchoring
 
 **Undesirable**
 
-- Horizontal slicing
-- Flat file checklist
-- Coupled steps
+- Back-loaded risk
+- Crystal-ball planning
+- Spike paralysis
+- Duct-tape replan
 
 ## Sequencing
 
-Order slices to prove the hardest risks and foundational seams early. Every step leaves the build and tests green with a per-step exit check — including existing test fan-out and derived artifacts — rather than dumping all tests into a final section after code edits.
+Work carves into cohesive, dependency-ordered, trunk-safe slices with explicit cross-step contracts — proving load-bearing paths vertically early, isolating bounded prep from behavior shifts, and keeping parallel tracks disjoint along pinned shared seams.
 
 **Desirable**
 
-- Risk-first ordering
-- Green intermediate states
-- Per-step exit checks
+- Vertical tracer slice
+- Shared-seam foundation
+- Cross-step contracts
+- Prep-before-change split
 
 **Undesirable**
 
-- Tests-at-the-end
-- Big-bang integration
-- Deferred risk
+- Horizontal layer-cake
+- Broken intermediate state
+- Parallel seam collision
+- Micro-slice fragmentation
 
-## Altitude
+## Transition
 
-Each step fixes binding intent, affected seams, contracts, stable symbol landmarks, and falsifiable verification while leaving local code open. Close self-standing so building, revising, handing off cold, or stopping all remain open.
+Changes across live state, shared consumers, or irreversible boundaries stage reversible groundwork before cutover — separating merge from deploy or soak gates, verifying rollback or roll-forward paths before points of no return, and scheduling bridge teardown.
 
 **Desirable**
 
-- Builder altitude
-- Cold handoff
-- Self-standing close
+- Reversible-first staging
+- Coexistence bridge
+- Scheduled teardown
 
 **Undesirable**
 
+- Flag-day cutover
+- PR-deploy conflation
+- Rollback illusion
+- Ceremonial staging
+
+## Checkpoints
+
+Falsifiable checks weave through the trajectory on real tooling — pinning opaque baselines first, verifying each slice's observable behavior, existing test fan-out, and derived artifacts, and placing end-to-end checks at risk-bearing milestones.
+
+**Desirable**
+
+- Pre-change baseline pin
+- Milestone integration check
+
+**Undesirable**
+
+- Test-last tail
+- Phantom check
+- Gate bureaucracy
+- Prescribed test internals
+
+## Closure
+
+Plans surface scope, non-goals, caveats, and open decisions with defaults up front, anchoring steps at executable altitude with stable symbol landmarks and replan tripwires — closing self-standing on a handoff-fit plan or early exit.
+
+**Desirable**
+
+- Commitment surface
+- Executable altitude
+- Replan tripwire
+- Standalone plan exit
+
+**Undesirable**
+
+- Buried decisions
+- Plan ceremony
+- Vague wishlist
 - Code-in-plan
-- Hand-wavy steps
-- Pipeline inertia
+- Warm-context plan
+- Unasked implementation

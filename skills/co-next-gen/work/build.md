@@ -1,87 +1,94 @@
 # Build
 
-Building turns agreed intent into a clean, wired-in, verified local candidate ready for independent judgment.
+Building turns settled intent into a wired-in, verified local candidate ready for independent judgment — or closes cleanly on an already-solved no-op, upstream pivot, bounded partial slice, or rollback.
 
-## Increment
+## Foothold
 
-Work starts from a checked live baseline, reproduces failures with a failing check before patching on bug fixes, and advances in small, wired-in green slices with minimal, isolated prep.
+Edits start from verified live ground — pre-edit tree state and baseline health for attribution, repo-native tooling, and live-seam checks of plans, fix causes, or stated needs.
 
 **Desirable**
 
-- Checked baseline
+- Pre-edit baseline
+- Plan-as-hypothesis
+
+**Undesirable**
+
+- Pre-existing excuse
+- Guessed toolchain
+- Speculative fix
+- Pre-edit stall
+
+## Iteration
+
+Bug fixes reproduce failures with a failing check before patching; edits advance in reversible, verified increments proving risky seams early — isolating fault boundaries, unwinding dead attempts selectively, and honoring contracts or reopening broken premises.
+
+**Desirable**
+
 - Repro-first
-- Preparatory refactoring
-- Incremental integration
-- Seam pinning
-- Tiered checks
-
-**Undesirable**
-
-- Step batching
-- Unverified stacking
-- Unwired code
-- Prep bloat
-- Opportunistic refactor
-- Cosmetic churn
-
-## Backtracking
-
-Failed checks trace to their real fault boundary before retrying, and dead-end attempts revert cleanly without wiping sound progress.
-
-**Desirable**
-
+- Early seam proof
 - Fault boundary
-- Clean revert
 
 **Undesirable**
 
-- Symptom patching
-- Yak shaving
+- Big-bang editing
+- Patch stacking
 - Blanket revert
+- Error-chasing loop
+- Broken-premise kludge
+- Silent contract drift
 
-## Fidelity
+## Integration
 
-What lands honors agreed contracts, scope, and boundaries — keeping local adjustments visible and surfacing broken premises or hidden coupling openly.
+Agreed behavior connects end-to-end across live entrypoints, coupled sibling paths, contracts, toolchain-regenerated files, and docs within a surgical diff footprint — opening narrow enabling seams and keeping substantive structural rewrites separate.
 
 **Desirable**
 
-- Contract fidelity
-- Local adaptation
-- Complexity tripwire
+- End-to-end wiring
+- Surgical diff
+- Narrow enabling seam
 
 **Undesirable**
 
-- Shadow design
-- Retcon
-- Silent drift
+- Unwired island
+- Mirror-path miss
+- Stale derived artifacts
+- Hand-patched generated output
+- Silent stub
+- Drive-by churn
 
 ## Verification
 
-The final post-edit state is exercised on its real wired path across every coupled surface (callers, contracts, tests, generated or mirrored files, CLI help, docs).
+The final edited state is proved through proportional checks — real build and static gates, behavioral tests, and exercise on the real wired path across coupled surfaces — keeping gates intact and assertions honest.
 
 **Desirable**
 
+- Proportional check ladder
 - Real-path exercise
-- Coupled-artifact check
+- Coupled-surface check
 
 **Undesirable**
 
-- Myopic green
-- Verification theater
-- Stale check
+- Post-check drift
+- Check gaming
+- Build-target blind spot
+- Existing-suite complacency
+- Verification bloat
 
-## Handoff
+## Closure
 
-The finished diff and workspace are audited clean and handed off in a concise brief stating exact executed checks, behavioral delta, and unverified bounds.
+The full working tree and diff audit residue-free, closing self-standing as a local candidate for independent judgment — disclosing as-built deltas, local choices, exact checks, and unverified bounds, or a verified slice or rollback.
 
 **Desirable**
 
-- Whole-diff self-audit
-- As-built disclosure
-- Judgment-ready brief
+- Diff self-audit
+- Verification ledger
+- Clean checkpoint exit
+- Local-candidate handoff
 
 **Undesirable**
 
 - Workspace residue
-- Opaque handoff
-- Self-certification
+- Broken-tree abandonment
+- Hidden compromise
+- Author self-clearance
+- Unasked ship
