@@ -8,5 +8,6 @@ Read each matching work lens in full whenever unread or no longer in view, only 
 - [build.md](build.md) — implementing or modifying code, tests, or files for an agreed change
 - [refactor.md](refactor.md) — refactoring, simplifying, or restructuring code or declarative definitions (IaC, CI, manifests, schemas) while preserving observable behavior, including weighing cleanup or rewrite choices, non-trivial preparatory refactoring, or unbundling cleanup from fixes or behavior changes
 - [test.md](test.md) — shaping test strategy, auditing suites or assertions, backfilling or characterizing behavior, deflaking, accelerating, or pruning suites, or building dedicated test suites, harnesses, and fakes
-- [review.md](review.md) — reviewing someone else's PR, patch, diff, or proposal, or running a cold review
+- [review.md](review.md) — reviewing someone else's PR, patch, diff, or proposal, or running a cold review of a change or proposal
+- [audit.md](audit.md) — auditing or systematically evaluating an existing codebase, subsystem, configuration, operational surface, or artifact set against standards, baselines, policies, or failure classes
 - [troubleshoot.md](troubleshoot.md) — investigating a bug, failure, flake, incident, or surprising behavior to find its cause
