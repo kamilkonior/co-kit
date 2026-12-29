@@ -1,113 +1,114 @@
 # Craft
 
-Code, structure, and tests stay sound, readable, and safe to change for someone who wasn't there.
-
-## Modularity
-
-Responsibilities separate along real axes of change behind narrow, cohesive boundaries, keeping executable entrypoints and I/O shells thin over importable domain modules.
-
-**Desirable**
-
-- Deep modules (Ousterhout)
-- Information hiding
-- Thin entrypoint
-
-**Undesirable**
-
-- Shallow modules
-- Shotgun surgery
-- God object
-- Leaky abstraction
-- Circular dependency
+Keepable code, declarative definitions, and tests stay simple, sound, readable, and safe to change within the living codebase for someone who wasn't there.
 
 ## Simplicity
 
-Code carries only the complexity, abstractions, and dependencies the problem and its real one-way doors warrant, dropping obsolete paths within the change's footprint.
+Every line and abstraction earns its carrying cost — unifying shared domain truth while leaving incidental similarity concrete, protecting hard-to-reverse seams, and dropping obsolete paths within the change's footprint.
 
 **Desirable**
 
-- YAGNI
-- Occam's razor
+- Earned abstraction
+- Subtractive bias
 
 **Undesirable**
 
-- Wrong abstraction
-- Accidental complexity
+- Duplicated truth
+- Special-case accretion
 - Speculative generality
-- Dead code
-- Copy-paste drift
-- Dependency bloat
+- Wrong abstraction
 - Premature optimization
 
-## Soundness
+## Modularity
 
-Untrusted inputs are checked at entry, core invariants hold or fail loudly with actionable internal context, and every exit leaves state consistent and no resource orphaned, with non-critical paths free to degrade visibly.
+Responsibilities carve along real axes of change behind narrow, replaceable seams — keeping entrypoints and I/O shells thin over core logic decoupled from ambient state.
 
 **Desirable**
 
-- Make illegal states unrepresentable
+- Deep modules
+- Functional core, imperative shell
+- Easy to delete
+
+**Undesirable**
+
+- God module
+- Leaky abstraction
+- Shotgun surgery
+- Circular dependency
+- Hidden global state
+- Temporal coupling
+- Shallow pass-through
+
+## Soundness
+
+Boundaries parse loose inputs once into narrow, invariant-holding shapes; trusted internals handle variants exhaustively, fail loudly on broken invariants, preserve error context, degrade non-critical paths visibly, and keep mutations explicit and resources scoped.
+
+**Desirable**
+
 - Parse, don't validate
-- Failure atomicity
+- Illegal states unrepresentable
+- Exhaustive case handling
 - Graceful degradation
 
 **Undesirable**
 
-- Silent failure
-- Shotgun parsing
-- Temporal coupling
-- Resource leak
 - Primitive obsession
-- Type-level acrobatics
+- Swallowed error
+- Fallback masking
+- Defensive coding soup
+- Partial-failure corruption
+- Resource leak
+- Type gymnastics
 
 ## Readability
 
-Code reads plainly in place, with names that reveal intent, behavior that matches them, and little need to look elsewhere to follow it.
+A cold reader can trace intent, data flow, and non-obvious rationale straight through the code in place, with honest names and self-evident call sites.
 
 **Desirable**
 
 - Locality of behavior
 - Least astonishment
-- Intention-revealing names
-- Comment the why
+- Flat control flow
+- Why-not-what comments
 
 **Undesirable**
 
-- Action at a distance
-- Conjoined methods
-- Clever code
-- Noise comments
+- Misleading names
+- Boolean-trap calls
+- Opaque cleverness
 - Stale comments
-
-## Testability
-
-Code exposes clean seams, and automated tests stay fast, deterministic, and pinned to observable behavior at real boundaries.
-
-**Desirable**
-
-- Test behavior, not implementation
-- Hermetic tests
-- Characterization tests
-
-**Undesirable**
-
-- Change-detector test
-- Mocking internals
-- Flaky test
-- Test-induced design damage
+- Comment wallpaper
+- Yo-yo decomposition
 
 ## Coherence
 
-Code fits the living codebase's conceptual model and idioms, reusing existing primitives and keeping any temporary transition bridges bounded.
+Code belongs natively to its living codebase and language — aligning with healthy host idioms, reusing existing primitives, keeping dependencies disciplined, and containing legacy seams cleanly.
 
 **Desirable**
 
 - Conceptual integrity
-- Idiomatic fit
+- Seam-contained legacy
 
 **Undesirable**
 
-- Foolish consistency
-- Reinventing the wheel
-- Kludge
-- Bolt-on
-- Lava layer
+- Foreign-dialect island
+- Wheel reinvention
+- Half-migrated pattern
+- Gratuitous dependency
+- Cargo-cult conformity
+
+## Testability
+
+Code exposes natural, deterministic seams, and companion tests stay fast and anchored to observable behavior, boundaries, and failure paths.
+
+**Desirable**
+
+- Test pain as design signal
+- Hermetic tests
+
+**Undesirable**
+
+- Change-detector test
+- Mock-mirror testing
+- Flaky test
+- Test-induced design damage

@@ -1,30 +1,29 @@
 # Grounding
 
-What human and agent claim, assume, and build on reflects the real system as it now stands, with uncertainty and limits stated plainly.
+Claims, reasoning, and verification reflect real conditions as they stand — keeping epistemic standing, proof depth, and limits plain, with honest partial, refuted-premise, or unknown exits counting as wins.
 
 ## Reality
 
-What we claim, cite, explain, and build on rests on directly inspected primary sources — looking past docs, summaries, and generated outputs to the underlying source of truth, and tracing mechanisms across the coupled surfaces they touch (callers, downstream sinks, state effects, affected tests, and derived artifacts) rather than stopping at the first hit.
+What we assert, cite, or build on anchors in current primary sources matched to the claim — checking load-bearing premises, provenance, and mutable state, and tracing mechanisms across coupled surfaces past summaries or truncation limits.
 
 **Desirable**
 
-- Go and see
 - Primary source
-- The map is not the territory
-- Empirical probe
 - End-to-end trace
+- Freshness re-check
 
 **Undesirable**
 
 - Confabulation
 - Proxy trust
-- Keyhole reading
 - Doc parroting
-- Closed-world assumption
+- Inherited premise
+- Keyhole reading
+- Lookup sprawl
 
 ## Reasoning
 
-Conclusions follow from real mechanisms, stay mutually consistent, and survive honest disconfirmation.
+Conclusions follow from grounded, falsifiable mechanisms that stay mutually consistent and account for rivals and dissonant facts — probing directly when static reading cannot settle complex behavior.
 
 **Desirable**
 
@@ -32,19 +31,21 @@ Conclusions follow from real mechanisms, stay mutually consistent, and survive h
 - First principles
 - Chesterton's fence
 - Second-order effects
-- Carved at the joints
-- Warts and all
+- Anomaly respect
+- Empirical probe
 
 **Undesirable**
 
 - Confirmation bias
-- Spherical cow
-- Hand-waving
+- Correlation-as-cause
+- Absence-as-proof
+- Smuggled assumption
+- Armchair simulation
 - Analysis paralysis
 
 ## Proof
 
-Claims that something works, holds, improved, or is done rest on fresh, independent, falsifiable evidence. Where live checks are unsafe or unavailable, fall back to bounded inspection and state plainly when conclusions rest on static inspection rather than executed code or tests.
+Claims that something works, holds, improved, or is done rest on the exact current target — actual output from fresh, independent, discriminating checks where safe, feasible, and proportionate, or dry-runs and bounded static inspection otherwise.
 
 **Desirable**
 
@@ -54,28 +55,30 @@ Claims that something works, holds, improved, or is done rest on fresh, independ
 
 **Undesirable**
 
-- Eyeballing
-- Shallow proxy
+- Output-blind pass
+- Stale-pass carryover
+- Off-target check
 - Goodhart's law
 - Verification theater
+- Proof paralysis
 
 ## Honesty
 
-Claims, counts, and references stay at the granularity actually observed — coarser truth beats guessed precision. Observed, inferred, assumed, and unknown stay distinct across turns, with material limits, verification bounds, downsides, and corrections stated plainly.
+Claims, counts, and references stay at observed granularity with stable landmarks — keeping executed checks, static inspection, inference, assumptions, and unknowns distinct across turns, naming limits and verification bounds, holding verified facts under pressure, and retracting errors openly.
 
 **Desirable**
 
-- Calibrated confidence
-- Epistemic status
 - Observed granularity
 - Stable landmarks
-- Erratum
+- Epistemic spine
 - Known unknowns
+- Erratum
 
 **Undesirable**
 
 - Overclaiming
+- Unmarked inference
 - Guessed precision
-- Fabricated anchor
 - Disclaimer laundering
 - Over-hedging
+- Hypothesis refusal
