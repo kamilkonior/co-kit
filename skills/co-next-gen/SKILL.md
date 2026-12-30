@@ -37,13 +37,29 @@ Read required lenses and any matching conditional lenses in full whenever unread
     - [core/craft.md](core/craft.md) — when the active work or decision writes or changes keepable code, declarative
       definitions, or automated tests, or shapes or judges their structure or maintainability
     - [work/router.md](work/router.md) — when designing; grilling or pressure-testing; spiking, benchmarking, or
-      prototyping; planning or sequencing; building or applying fixes; refactoring; upgrading dependencies, runtimes,
-      or CVEs; migrating live state or contracts; doing dedicated testing; writing or pruning durable docs or repo
-      instructions; reviewing a PR or proposal; shipping, releasing, or reverting; auditing an existing surface;
-      hunting hidden bugs; troubleshooting or debugging an observed failure or flake; or recovering damaged or
-      compromised live state or leaked credentials
+      prototyping; planning or sequencing; building or applying fixes; refactoring; optimizing speed, footprint,
+      bundles, builds, or cost; upgrading dependencies, runtimes, or third-party CVEs; migrating live state or
+      contracts; decommissioning or retiring features, flags, code, credentials, or resources; hardening or
+      productionizing a prototype or surface; doing dedicated testing; writing, pruning, or evaluating durable docs or
+      repo instructions; reviewing a PR or proposal; shipping, releasing, or reverting; auditing an existing surface;
+      hunting hidden bugs; triaging a live incident, outage, degradation, data exposure, breach, or urgent alert;
+      troubleshooting or debugging an observed failure or flake; or recovering damaged or compromised live state or
+      leaked credentials
     - [disciplines/router.md](disciplines/router.md) — when the active work, decision, or risk directly touches
       persistent data or state; contracts, APIs, CLIs, SDKs, or SPIs; concurrency; distributed boundaries, calls,
       or queues; security, auth, secrets, or supply chain; privacy or personal data; interactive UX or TUIs;
       performance, scale, or cost; deployments, runtime config, scheduled jobs, observability, or infrastructure;
       or probabilistic, ML, LLM, forecasting, or ranked-search systems
+    - [artifacts/router.md](artifacts/router.md) — when opening or promoting a PR, MR, or CL, or authoring,
+      substantively updating, retiring, consolidating, or evaluating a shaped written artifact: pull request
+      descriptions; standalone tasks, issues, or work-handoff briefs; outbound engineering messages (status updates,
+      review threads, escalations, shift handoffs, or external replies); roadmaps; PRDs, product briefs, or one-pagers;
+      RFCs or pre-decision technical design docs; ADRs; architecture overviews or codebase maps; domain glossaries or
+      metric dictionaries; threat models or security-model docs; FMEAs or failure-mode analyses; vulnerability-disclosure
+      policies (SECURITY.md, security.txt) or security advisories (GHSA, CVE, VEX); READMEs; contributor or dev guides
+      (CONTRIBUTING.md, DEVELOPMENT.md, HACKING.md); API, CLI, SDK, or OpenAPI references; changelogs, release notes,
+      changesets, or newsfragments; upgrade or migration guides; troubleshooting guides or error-code catalogs;
+      agent-facing doc indexes or Markdown mirrors (llms.txt, llms-full.txt); repo coding-agent instructions or
+      memory; on-demand agent skills (SKILL.md packages and scripts); code-review guidelines or automated PR-review
+      configs (REVIEW.md); SLO, SLI, or error-budget specs and burn-rate rules; production, operational, or launch
+      readiness reviews (PRRs, ORRs, LRRs); operational runbooks; or incident postmortems or RFOs

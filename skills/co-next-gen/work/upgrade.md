@@ -2,7 +2,7 @@
 
 Upgrading advances dependencies, frameworks, runtimes, toolchains, or base images — or resolves third-party advisories — to a verified, coherent state without silent regressions, or closes cleanly on a non-upgrade, deferral, replacement pivot, spike gate, stepping-stone, escalation, or evaluation.
 
-## Triage
+## Appraisal
 
 Remedy and target match verified exposure and lifecycle need — checking shipped reachability and distro backports, escalating active compromises, vetting release maturity and licenses, unbundling urgent patches, and dropping or replacing dependencies when cleaner.
 
