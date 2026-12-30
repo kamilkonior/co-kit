@@ -1,17 +1,16 @@
 # Operability
 
-Long-lived workloads and shared infrastructure deploy and evolve safely, stay observable and controllable in unattended operation, isolate failures, recover reliably, and retire cleanly.
+Long-lived workloads, deployed clients, and shared infrastructure deploy safely, stay observable and controllable unattended, isolate failures, recover reliably, and age and retire cleanly.
 
-## Deployment and coexistence
+## Deployment
 
-Releases promote the same tested build through environments and roll forward or back across mixed-version fleets and deployed clients, decoupling destructive state shifts from code deploys.
+Releases promote immutable builds across environments, roll forward or back across mixed-version fleets and deployed clients, and keep destructive state shifts decoupled.
 
 **Desirable**
 
 - Build-once artifact promotion
 - Mixed-version coexistence
 - Deploy-decoupled migration
-- Progressive rollout
 
 **Undesirable**
 
@@ -21,38 +20,54 @@ Releases promote the same tested build through environments and roll forward or 
 - Cache or session skew
 - Stale-client asset cliff
 - Over-engineered rollout
-- Stale compatibility bridge
 
-## Process and job lifecycle
+## Process lifecycle
 
-Processes, workers, and scheduled jobs report health accurately, drain or checkpoint work within shutdown budgets, bound host footprints over long uptime, and absorb schedule drift.
+Processes report health accurately, drain or checkpoint in-flight work within shutdown budgets, and bound long-uptime host footprints and voluntary disruptions.
 
 **Desirable**
 
 - Separated lifecycle probes
 - Graceful shutdown drain
-- Watermarked batch progress
 - Cgroup-aligned runtime bounds
 
 **Undesirable**
 
 - Dependency-coupled liveness
+- Shallow readiness probe
 - Shutdown drain race
-- Cron overlap pile-up
-- Misfire catch-up storm
-- Wall-clock lookback gap
-- DST schedule trap
+- Swallowed SIGTERM
 - Unbounded disk or log creep
+- Deadlocking disruption budget
 - Hair-trigger liveness probe
-- Scheduler overbuild
 
-## Configuration and runtime controls
+## Scheduled jobs
 
-Code stays free of environment-name branching while runtime configuration validates upfront, and runtime toggles and kill switches roll out safely, fail safe locally, and retire cleanly.
+Scheduled jobs and batch pipelines handle schedule drift, overlaps, reruns, and missing upstream inputs safely while bounding duration and catch-up.
 
 **Desirable**
 
-- Fail-fast typed config
+- Watermarked batch progress
+- Backfill-safe reruns
+
+**Undesirable**
+
+- Cron overlap pile-up
+- Stuck-lock permanent halt
+- Wall-clock lookback gap
+- DST schedule trap
+- Misfire catch-up storm
+- Silent empty-input pass
+- Runaway batch job
+- Scheduler overbuild
+
+## Runtime configuration
+
+Boot config parameterizes environments explicitly and validates fail-fast; live config and kill switches propagate safely, reload coherently, fail safe locally, and retire cleanly.
+
+**Desirable**
+
+- Fail-fast boot config
 - Purpose-separated flags
 - Last-known-good fallback
 
@@ -60,16 +75,15 @@ Code stays free of environment-name branching while runtime configuration valida
 
 - Global config blast
 - Environment-name branching
-- Stale-reload illusion
+- Torn or stale reload
 - Untested kill switch
 - Silent override clobber
 - Feature-flag graveyard
 - Config-knob sprawl
-- Premature control plane
 
-## Observability and alerting
+## Observability
 
-Operational signals surface user-visible degradation, silent stalls, and actionable failure context without blocking the workload, sharing its fate, or collapsing monitoring under cardinality spikes.
+Operational signals surface user-visible degradation, silent stalls, and correlated failure context with bounded volume and cardinality, staying non-blocking and fate-isolated from serving paths.
 
 **Desirable**
 
@@ -87,11 +101,10 @@ Operational signals surface user-visible degradation, silent stalls, and actiona
 - Log-flood amplification
 - Tail-blind sampling
 - Unactionable paging
-- Telemetry sprawl
 
-## Backup, replay, and reconciliation
+## State recovery
 
-Durable systems keep isolated, restore-verified backups alongside bounded, side-effect-safe seams for replaying failed work and reconciling drift.
+Durable state recovers cleanly through isolated, restore-verified backups to real RPO and RTO and bounded, dry-runnable, side-effect-safe replay and reconciliation seams.
 
 **Desirable**
 
@@ -109,11 +122,10 @@ Durable systems keep isolated, restore-verified backups alongside bounded, side-
 - Runaway reconciler
 - Manual database surgery
 - Premature DR automation
-- Premature admin tooling
 
-## Topology and failure domains
+## Failure domains
 
-Runtime topologies isolate failure domains, keep serving paths independent of control-plane outages and cold restarts, and contain soft-dependency failures via exercised degraded modes.
+Topologies isolate failure domains, keep serving paths statically stable across control-plane loss, survive cold boot, surface gray failures, and exercise relied-upon degraded modes and failover.
 
 **Desirable**
 
@@ -127,17 +139,17 @@ Runtime topologies isolate failure domains, keep serving paths independent of co
 - Hidden single point of failure
 - Control-plane fate sharing
 - Circular boot dependency
+- Gray-failure blindness
 - Untested failover
 - Speculative active-active
-- Premature cellular architecture
 
-## Infrastructure stewardship
+## Infrastructure as code
 
-Shared infrastructure stays declaratively reproducible, shields stateful resources from accidental replacement, and stays ahead of renewals, quotas, upgrades, ownership, and teardown.
+Shared infrastructure stays declaratively reproducible within isolated state and environment boundaries, guarding stateful resources against accidental replacement and controller conflicts.
 
 **Desirable**
 
-- Declarative infrastructure
+- Plan-diff review
 - Drift detection
 - Stateful destroy protection
 
@@ -145,11 +157,24 @@ Shared infrastructure stays declaratively reproducible, shields stateful resourc
 
 - Snowflake infrastructure
 - Monolithic IaC state
+- Cross-environment bleed
 - Destroy-and-recreate trap
 - Reconciler fight
+- IaC abstraction bloat
+
+## System lifespan
+
+Deployed systems stay ahead of renewal, quota, and platform EOL horizons and keep resource ownership scoped for verified, clean teardown.
+
+**Desirable**
+
+- Automated renewal
+- Lifecycle-scoped ownership
+
+**Undesirable**
+
 - Expiry or quota cliff
 - EOL upgrade cliff
-- Unowned surface
 - Tangled teardown
 - Zombie infrastructure
-- IaC abstraction bloat
+- Speculative platform churn

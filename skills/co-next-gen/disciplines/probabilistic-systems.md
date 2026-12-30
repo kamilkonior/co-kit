@@ -1,30 +1,87 @@
 # Probabilistic systems
 
-Statistical, ranked, and generative components stay grounded in faithful data, bounded by deterministic controls, calibrated to error cost, proven empirically, and recoverable through drift.
+Statistical, ranked, and generative components earn their cost over baselines, calibrate decisions on faithful data, act inside deterministic boundaries and scoped agency, prove lift empirically, roll out as pinned bundles, and surface silent decay.
 
-## Warrant and formulation
+## Problem formulation
 
-Probabilistic machinery serves problems where simpler baselines fall short, keeping exact invariants in code and the modeled objective aligned with the real decision.
+Probabilistic components serve problems where deterministic logic, offline compilation, or fixed workflows fall short; objectives align with real decisions and tuning stops at signal ceilings.
 
 **Desirable**
 
 - Simple-baseline first
-- Deterministic shell
-- Decision-aligned objective
+- Compile-time over runtime inference
+- Workflow before agent
 
 **Undesirable**
 
 - Probabilistic hammer
 - Model-tier mismatch
-- Policy in prompt
 - Proxy-objective mismatch
-- Wrong task framing
+- Irreducible-noise grinding
 - Premature fine-tuning
 - Determinism dogma
 
-## Data, features, and feedback
+## Decision calibration
 
-Training, feature, and label pipelines stay causally faithful to serving reality, uphold provenance and PII boundaries, and resist self-reinforcing bias.
+Scores, predictions, and expressed confidence stay separate from asymmetric decision policies; calibrated uncertainty shapes intervals, abstention, or sustainable escalation alongside independent cold-start and failure fallbacks.
+
+**Desirable**
+
+- Empirical calibration
+- Score-vs-policy separation
+- Explicit abstention
+
+**Undesirable**
+
+- Default-threshold reflex
+- Point-estimate illusion
+- Cold-start collapse
+- Model-coupled fallback
+- Escalation overload
+- Over-abstention
+- Threshold overfitting
+
+## Model boundaries
+
+Deterministic shells outside the model parse and validate outputs, enforce hard invariants despite untrusted input, and preserve model quality under bounded schemas and recovery.
+
+**Desirable**
+
+- Deterministic shell
+- Bounded output recovery
+
+**Undesirable**
+
+- Prompt injection
+- Policy in prompt
+- Soft guardrail as hard wall
+- Unvalidated model effect
+- Format-cage distortion
+- Repair-loop churn
+- Guardrail stacking
+
+## Agentic execution
+
+Multi-step loops, tool interfaces, and persistent memory stay bounded in capability, steps, and spend, isolating privileged actions from untrusted context and checking intermediate transitions.
+
+**Desirable**
+
+- Control-data privilege isolation
+- Tiered tool authority
+
+**Undesirable**
+
+- Indirect tool hijacking
+- Unbounded agent loop
+- Compounding error chain
+- Ambiguous tool interface
+- Memory pollution
+- Over-gated low-risk tools
+- Premature multi-agent
+
+## Data fidelity
+
+Training and serving share point-in-time transforms and missingness semantics across leak-free splits, while labels preserve agreement, maturity, unbiased coverage, and non-recursive provenance.
 
 **Desirable**
 
@@ -36,128 +93,91 @@ Training, feature, and label pipelines stay causally faithful to serving reality
 - Training-serving skew
 - Temporal or target leakage
 - Entity split leakage
+- Silent feature-default corruption
 - Selection and position bias
 - Silent label noise
-- Feedback-loop poisoning
-- Training-data PII leak
+- Immature-label censoring
+- Synthetic-data mirage
 - Premature feature store
-- Data-perfection stall
 
-## Retrieval, context, and grounding
+## Retrieval
 
-Retrieval and context assembly surface relevant, fresh, caller-authorized evidence within bounded context, keeping synthesis faithful and unintended PII out.
+Retrieval, reranking, and context assembly stay independently diagnosable, surfacing relevant, fresh, caller-authorized evidence within bounded, signal-dense context and keeping synthesis grounded and attributed.
 
 **Desirable**
 
+- Stage-isolated diagnosis
 - Structure-preserving chunking
-- Caller-scoped retrieval
-- Bounded context assembly
-- Evidence-bound synthesis
 
 **Undesirable**
 
 - Dense-only blindness
-- Embedding-space mismatch
 - Semantic-cache false hit
 - Cross-tenant retrieval leak
 - Post-filter starvation
-- Prompt or RAG PII leak
 - Stale retrieval index
 - Context rot
 - Ungrounded assertion
 - Decorative citations
-- Cold-start starvation
 - Premature RAG
-- Overbuilt retrieval stack
-
-## Uncertainty and fallback
-
-Confidence reflects real error rates and decisions weigh asymmetric error costs, routing uncertainty or failure to abstention, tested fallbacks, or sustainable review.
-
-**Desirable**
-
-- Empirical calibration
-- Cost-asymmetric thresholds
-- Explicit abstention
-
-**Undesirable**
-
-- Default-threshold reflex
-- Coupled or untested fallback
-- Escalation overload
-- Over-abstention
-- Threshold overfitting
-
-## Output envelopes and agency
-
-Untrusted data stays apart from instructions and control flow, outputs clear deterministic checks before acting, and iterative loops stay bounded in budget, authority, and traceability.
-
-**Desirable**
-
-- Instruction-data separation
-- Validated output envelope
-- Tiered tool authority
-- Replayable decision trace
-
-**Undesirable**
-
-- Prompt injection
-- Unvalidated model effect
-- Soft guardrail as hard wall
-- Unbounded agent loop
-- Compounding error chain
-- Ambiguous tool interface
-- Repair-loop churn
-- Premature autonomy
-- Agentic sprawl
-- Guardrail stacking
-- Format-cage distortion
 
 ## Evaluation
 
-Evaluations prove real lift over simple baselines on realistic, uncontaminated workloads across failure slices and seams.
+Plumbing tests stay separate from statistical evals proving lift over baselines across variance, leak-free holdouts, slices and tails, grounded oracles, and unconfounded experiments.
 
 **Desirable**
 
 - Paired baseline eval
-- Slice and tail metrics
+- Trace-first error analysis
 - Grounded eval oracle
 
 **Undesirable**
 
 - Spot-check shipping
+- Mocked-model eval illusion
 - Eval contamination
 - Aggregate masking
 - Single-run illusion
 - Circular judge bias
-- End-to-end-only eval
-- Unrepresentative eval set
+- SRM, peeking, or spillover bias
+- Verbatim-assertion brittleness
 - Benchmark fixation
 - Eval-platform overbuild
 
-## Lineage, rollout, and drift
+## Behavioral rollout
 
-Coupled behavioral artifacts ship and roll back atomically as pinned bundles through pre-release gates and live exposure, with signals catching silent quality decay across delayed ground truth.
+Coupled behavioral artifacts version, trace, and roll back as pinned bundles, keeping representation spaces compatible and validating behavioral shifts distributionally.
 
 **Desirable**
 
 - Co-versioned behavioral bundle
-- Gated behavioral promotion
-- Shadow or online validation
-- Live outcome signals
-- Sentinel drift probes
+- Dual-index space transition
+- Replayable decision trace
 
 **Undesirable**
 
 - Floating model alias
-- Unversioned behavioral edit
+- Embedding-space mismatch
 - Uncoupled rollback
-- Silent provider drift
-- Silent distribution or concept drift
+- Byte-equality shadow trap
+
+## Drift
+
+Live telemetry surfaces input, score, abstention, provider, and delayed-outcome shifts beneath healthy operational metrics, feeding curated failures into evals while exposing feedback loops or adaptive evasion.
+
+**Desirable**
+
+- Live outcome signals
+- Calibration-vs-discrimination triage
+- Trace-to-eval flywheel
+
+**Undesirable**
+
 - HTTP-200 blindness
+- Silent provider drift
 - Delayed-label blind spot
-- Confounded online test
+- Feedback-loop poisoning
+- Adversarial threshold evasion
 - Blind auto-retraining
-- Premature MLOps
 - Drift-alert fatigue
-- Shadow-eval paralysis
+- Premature MLOps

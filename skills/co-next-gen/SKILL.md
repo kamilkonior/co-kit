@@ -43,5 +43,7 @@ Read required lenses and any matching conditional lenses in full whenever unread
       hunting hidden bugs; troubleshooting or debugging an observed failure or flake; or recovering damaged or
       compromised live state or leaked credentials
     - [disciplines/router.md](disciplines/router.md) — when the active work, decision, or risk directly touches
-      persistent state, contracts, concurrency, distributed boundaries, security, privacy, interactive UX,
-      scale/performance, operability, or probabilistic/LLM systems
+      persistent data or state; contracts, APIs, CLIs, SDKs, or SPIs; concurrency; distributed boundaries, calls,
+      or queues; security, auth, secrets, or supply chain; privacy or personal data; interactive UX or TUIs;
+      performance, scale, or cost; deployments, runtime config, scheduled jobs, observability, or infrastructure;
+      or probabilistic, ML, LLM, forecasting, or ranked-search systems

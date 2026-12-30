@@ -1,168 +1,193 @@
 # Security
 
-Adversarial trust boundaries hold structurally and fail closed, secrets and blast radii stay contained, and security-relevant actions remain attributable.
+Adversarial trust boundaries hold structurally and fail closed, defenses match real threats, secrets and blast radii stay contained, and security-critical actions remain attributable.
 
-## Authentication and sessions
+## Authentication
 
-Human, workload, and webhook callers authenticate through unforgeable credentials with bounded, revocable authority where sessions persist, keeping enrollment, linking, and recovery free of bypasses.
+Human, workload, and webhook callers authenticate fail-closed via unforgeable, claim-pinned credentials, bounded revocable sessions, and bypass-free enrollment, linking, and recovery.
 
 **Desirable**
 
 - Federated workload identity
-- Memory-hard password hashing
-- Revocable session lifecycle
 - Step-up authentication
 - Cryptographic webhook verification
 
 **Undesirable**
 
-- Shared static credentials
 - Plaintext stored token
 - Long-lived irrevocable token
 - Session fixation
+- OAuth, SSO, or linking bypass
 - Weak recovery bypass
-- Unverified IdP linking
 - Token audience or type confusion
 - Account enumeration
 - Missing replay window
 - Unthrottled credential guessing
-- Script-readable session token
-- DIY auth protocol
-- Lockout-as-DoS
-- Hostile auth friction
+- Account-lockout DoS
 
-## Authorization and isolation
+## Authorization
 
-Every protected action, object, field, delegated hop, and tenant boundary enforces default-deny structural authorization and isolation without ambient authority.
+Protected actions, objects, fields, delegations, and tenant boundaries stay default-deny and isolated at structural choke points across queries, caches, alternate routes, and async work.
 
 **Desirable**
 
-- Default-deny authorization
-- Object- and field-level authorization
+- Choke-point authorization
 - Scoped delegation
 - Structural tenant isolation
-- Privilege-grant ceiling
 
 **Undesirable**
 
-- Opt-in authorization
 - Fail-open authorization
 - IDOR
+- Alternate-route bypass
 - Mass assignment
 - Confused deputy
-- Cross-tenant bleed
 - Pooled-state bleed
 - Stale async privilege
 - Authorization TOCTOU
 - Existence oracle
+- Wildcard IAM role
 - Standing break-glass access
 - Permission labyrinth
-- Physical-tenancy sprawl
-- Zero-trust theater
 
-## Untrusted input and origins
+## Untrusted input
 
-Untrusted inputs, uploads, and cross-origin requests stay structurally separated from interpreters, filesystems, and ambient browser authority, parsed unambiguously under bounded complexity.
+Untrusted bytes stay separated from interpreters and filesystems, canonicalized once as consumed before checks, and parsed unambiguously under bounded complexity.
 
 **Desirable**
 
-- Data-instruction separation
-- Context-aware output encoding
-- Isolated upload origins
+- Parameterized interpreter binding
+- Canonicalize before check
 
 **Undesirable**
 
-- Interpreter injection
 - Parser differential
 - Unsafe deserialization
 - Path traversal and zip-slip
 - Asymmetric parse bomb
-- CSRF
-- Credentialed CORS reflection
-- Open redirect
-- Clickjacking
+- Untrusted MIME or polyglot
 - Blocklist sanitization
 - Sanitization corruption
 
-## Sandboxing and egress
+## Execution isolation
 
-Untrusted execution and high-risk native parsing run behind real isolation boundaries, while caller-steered outbound requests stay stripped of ambient host credentials and internal network reach.
+Untrusted code, plugins, and high-risk native parsers run in resource-bounded sandboxes without host access or ambient authority, favoring declarative formats.
 
 **Desirable**
 
 - Declarative over executable
 - Process, VM, or WASM sandboxing
-- Connect-time egress validation
-- Egress allowlisting
 
 **Undesirable**
 
 - Paper sandbox
 - Ambient credential exposure
+- Unbounded sandbox resources
+- Over-sandboxed trusted path
+
+## Network boundaries
+
+Network edges enforce verified TLS, pin trusted proxy hops, isolate internal surfaces, and validate caller-steered egress and redirects at connect time.
+
+**Desirable**
+
+- Default-deny egress
+- Connect-time egress validation
+
+**Undesirable**
+
 - SSRF and DNS rebinding
 - Redirect credential leak
-- Unbounded sandbox resources
-- Sandbox sprawl
+- Unpinned proxy headers
+- Exposed debug or admin surface
+- Brittle certificate pinning
 
-## Cryptography and secrets
+## Client boundaries
 
-Confidentiality, integrity, and secret custody rely on vetted primitives, pinned algorithms, and purpose-separated rotatable keys that fail closed and stay out of artifacts, clients, and logs.
+Client code, binaries, and storage stay untrusted and attacker-observable; browser boundaries isolate unsafe sinks, session credentials, cross-origin messaging, framing, and hosted user content.
+
+**Desirable**
+
+- Context-aware output encoding
+- Isolated upload origins
+
+**Undesirable**
+
+- Client-trusted enforcement
+- Unsafe-sink XSS
+- CSRF
+- Credentialed CORS reflection
+- Unverified postMessage origin
+- Open redirect
+- Script-readable session token
+
+## Cryptography
+
+Confidentiality, integrity, and password verification rely on vetted, pinned primitives bound to their usage context.
 
 **Desirable**
 
 - Vetted AEAD
-- Purpose-separated keys
-- Envelope encryption
-- Dual-active key rotation
+- Memory-hard password hashing
 
 **Undesirable**
 
-- Roll-your-own crypto
-- Nonce reuse
-- Predictable randomness
+- Nonce reuse or weak PRNG
 - Algorithm or key confusion
+- Context-free ciphertext
 - Timing or padding oracle
-- Disabled TLS verification
-- Single-key blast radius
-- Hardcoded or leaked secret
-- Placeholder secret fallback
-- Checkbox encryption
 - Premature crypto complexity
-- Brittle certificate pinning
+
+## Secrets
+
+Private keys and secrets stay purpose-separated, confined to authoritative runtime stores, fail closed when absent, and remain rotatable and revocable on compromise.
+
+**Desirable**
+
+- Envelope encryption
+- Planned dual-active rotation
+
+**Undesirable**
+
+- Single-key blast radius
+- Hardcoded or committed secret
+- Placeholder secret fallback
+- Secret in logs or telemetry
+- Secret in URL or client
+- Premature secret infrastructure
 
 ## Supply chain
 
-Untrusted pull requests, dependencies, and build steps stay isolated from write tokens and publish secrets, with build inputs pinned and artifact provenance verified.
+Untrusted triggers, dependencies, and shared runners stay isolated from write or publish credentials, using claim-scoped CI identity, pinned inputs, and risk-fit provenance.
 
 **Desirable**
 
 - Digest-pinned build inputs
-- Scoped CI OIDC identity
 - Verified build provenance
 
 **Undesirable**
 
 - Poisoned pipeline execution
 - CI expression injection
+- Runner or cache poisoning
 - Dependency confusion
 - Install-hook RCE
-- Supply-chain theater
+- Build-layer secret leak
 - Pinning paralysis
 
-## Security auditability
+## Auditability
 
-Privileged actions, delegations, and sensitive access leave unsampled, tamper-evident enforcement-seam records attributing acting and target principals, free of raw secrets or raw PII.
+Privileged actions, delegations, and sensitive access leave unsampled, append-only, actor-isolated enforcement-seam records attributing acting and target principals.
 
 **Desirable**
 
 - Enforcement-seam audit logging
-- Tamper-evident audit store
+- Dedicated audit pipeline
 
 **Undesirable**
 
-- Audit blind spot
-- Unattributed action
+- Impersonation attribution gap
+- Sampled-away audit events
 - Actor-mutable audit log
-- Log injection
-- Secret or raw PII in audit log
+- Secret in audit log
 - Audit-log bloat

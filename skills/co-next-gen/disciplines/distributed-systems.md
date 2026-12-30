@@ -1,114 +1,149 @@
 # Distributed systems
 
-Any process or network crossing — from monolith API calls, webhooks, and queues to multi-node systems — stays sound under partial failure, reordering, clock skew, and overload.
+Process and network crossings earn their boundaries, contain partial failure and overload, converge state across unreliable delivery and clocks, and hold under real faults.
 
 ## Remote boundaries
 
-Process and network boundaries keep strong invariants together and treat timed-out remote calls as ambiguous rather than failed.
+Strong invariants stay co-located until distribution is earned; remote calls enforce and propagate bounded deadlines, treat timeouts as ambiguous, and retry only transient faults of safe or idempotent operations.
 
 **Desirable**
 
 - Co-located invariants
+- Deadline propagation
 - Outcome reconciliation
 
 **Undesirable**
 
 - Local-call illusion
-- Timeout-as-failure
 - Deep synchronous chain
-- Premature distribution
+- Missing remote timeout
+- Timeout inversion
+- Timeout-as-failure
+- Non-idempotent retry
+- Fresh-key retry
+- Retrying permanent faults
 - Distributed monolith
 
-## Messaging and streams
+## Overload control
 
-Asynchronous handoffs and event streams keep state and delivery consistent where loss matters and tolerate redelivery, reordering, late arrivals, and toxic items.
+Cross-hop traffic absorbs bursts and degraded peers without amplifying load, pacing jittered non-stacking retries, honoring peer backpressure, shedding excess or expired work early, and isolating dependency blast radius.
 
 **Desirable**
 
-- Transactional outbox
-- Idempotent consumers
-- Keyed ordering
-- Dead-letter quarantine
+- In-flight admission control
+- Retry budgets
+- Peer bulkheads
 
 **Undesirable**
 
-- Dual-write split
+- Retry amplification
+- Thundering herd
+- FIFO death spiral
+- Metastable failure
+- Ignored peer backpressure
+- Shared-fate dependencies
+- Fallback-induced cascade
+- Hair-trigger breaker
+- Premature service mesh
+
+## Async delivery
+
+Queues, streams, workers, and webhooks align acknowledgments and leases with durable progress where loss matters, tolerate duplicate, reordered, late, or version-skewed deliveries, and isolate poison items and slow destinations.
+
+**Desirable**
+
+- Keyed ordering
+- Persist-then-ack webhook
+
+**Undesirable**
+
 - Exactly-once myth
 - Premature acknowledgment
+- Out-of-order offset commit
+- Processing past lease expiry
 - Non-atomic deduplication
-- Short idempotency window
 - Stale-event overwrite
 - Poison-pill loop
-- Processing-time conflation
+- Webhook-only truth
+- Short idempotency window
+- Processing-time-as-event-time
 - Global FIFO bottleneck
 - Broker overkill
 
 ## Durable workflows
 
-Multi-step operations across stores or external peers advance cleanly from durable progress, settling uncertain outcomes around irreversible steps.
+Cross-store handoffs commit local state and outbound intent atomically; multi-step workflows guard in-flight state and advance from durable progress around irreversible steps to recover and converge.
 
 **Desirable**
 
-- Durable checkpointing
+- Transactional outbox
 - Pivot transaction
 - Forward recovery
 - Idempotent compensation
+- Level-triggered reconciliation
 
 **Undesirable**
 
+- Dual-write split
 - Cross-service 2PC
 - Stranded workflow
 - Compensating on ambiguity
+- Saga isolation gap
+- Compensation-vs-forward race
 - Non-deterministic replay
+- In-flight workflow break
 - Choreography sprawl
 - Orchestrator overkill
 
-## Coordination and replication
+## Coordination
 
-Cross-node ownership, replicated state, and lease authority hold across partitions, pauses, and clock drift under explicit freshness and ordering guarantees.
+Cross-node ownership minimizes global coordination, keeping correctness-bearing authority fenced across pauses, partitions, and rebalances, with monotonic-clock durations and logical state versions.
 
 **Desirable**
 
 - Single-writer ownership
 - Fencing tokens
-- Monotonic clocks
-- Causal consistency
-- Bounded staleness
 
 **Undesirable**
 
 - Unfenced lease
+- Unsafe lease release
 - Split-brain
 - Wall-clock coordination
 - Process-local cluster state
-- Replication-lag blindness
 - DIY consensus
 - Distributed-lock reflex
-- Linearizability dogma
 
-## Flow and overload
+## Replicated state
 
-Cross-hop traffic absorbs bursts and degraded peers without amplifying load into sustained collapse, dropping expired or excess work early and isolating dependency fate.
+Replicated state matches consistency to each invariant, preserves required session visibility across lag, and makes failover write-loss and conflict semantics explicit.
 
 **Desirable**
 
-- Deadline propagation
-- Jittered backoff
-- Retry budgets
-- Load shedding
-- Peer bulkheads
-- Circuit breaking
+- Causal consistency
+- Session-consistent reads
+- Bounded staleness
 
 **Undesirable**
 
-- Missing remote timeout
-- Timeout inversion
-- Retry amplification
-- Non-idempotent retry
-- Thundering herd
-- FIFO death spiral
-- Shared-fate dependencies
-- Metastable failure
-- Hair-trigger breaker
-- Over-fragmented bulkheads
-- Resilience theater
+- Replication-lag blindness
+- Async-failover write loss
+- Sync-replication availability stall
+- Clock-skew LWW loss
+- Linearizability dogma
+- Premature multi-leader
+
+## Fault testing
+
+Cross-boundary invariants and recovery paths hold under targeted fault injection for the timeouts, partial or ambiguous commits, redeliveries, reordering, crashes, and clock drift the boundary faces.
+
+**Desirable**
+
+- Crash-and-resume testing
+- History invariant checking
+
+**Undesirable**
+
+- Localhost-network illusion
+- Clean-failure test doubles
+- Chaos theater

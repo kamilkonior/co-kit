@@ -1,107 +1,130 @@
 # Concurrency
 
-Concurrent in-process execution preserves state invariants, forward progress, and bounded resources under arbitrary interleaving and cancellation.
+Concurrent in-process execution earns its cost, preserves state invariants and forward progress across interleavings and cancellation, bounds local resources, and holds under schedule verification.
+
+## Execution model
+
+Concurrency earns its cost over sequential execution, guards only single-process invariants, matches host runtime and thread-affinity rules, and keeps cooperative executors free of blocking work.
+
+**Desirable**
+
+- Runtime-aligned model
+- Dedicated blocking offload
+
+**Undesirable**
+
+- Sync-over-async deadlock
+- Executor starvation
+- Hidden blocking call
+- Oversubscription
+- Thread-affinity violation
+- Multi-threaded fork hazard
+- GIL parallelism illusion
+- Single-process assumption
+- Premature concurrency
+- Async coloring contagion
 
 ## Shared state
 
-Concurrent work isolates mutable state and preserves memory visibility and atomic invariants wherever state is shared across threads or yield points.
+State stays immutable, confined, or exclusively transferred where possible; shared mutations preserve compound invariants and memory visibility across threads, yield points, and unwinding.
 
 **Desirable**
 
 - Confinement
 - Immutability
-- Message passing
+- Exclusive ownership transfer
 - Happens-before
 
 **Undesirable**
 
-- Data race
+- Benign-race myth
 - Unsafe publication
-- Torn state
+- Torn compound invariant
 - TOCTOU
 - Yield-point race
-- ABA problem
+- Stale-completion overwrite
+- Memory-ordering gap
 - Thread-local leakage
 - Excessive copying
 
 ## Synchronization
 
-Synchronization primitives preserve safety and forward progress without stalling callers, starving contenders, or deadlocking.
+Critical sections stay brief, consistently ordered, self-contained, and low-contention, while wait protocols guard explicit predicates and preserve forward progress.
 
 **Desirable**
 
 - Canonical lock ordering
-- Short critical sections
 - Predicate re-checking
+- Sharded aggregation
 
 **Undesirable**
 
 - Lock-order inversion
-- Callback under lock
+- Alien call under lock
 - Lock across I/O
 - Blocking lock across await
 - Lock upgrade deadlock
 - Lost wakeup
-- Lock convoy
-- Livelock
-- Lock starvation
-- Priority inversion
 - Unbounded spinning
 - False sharing
-- Fine-grained lock spaghetti
+- Fine-grained lock labyrinth
+- RWLock reflex
 - Lock-free cleverness
 
-## Task lifecycles
+## Task lifecycle
 
-Concurrent work stays scoped, bounded, and responsive to cancellation and failure without starving executors.
+Spawned tasks stay bound to an owning scope that propagates cancellation and context, surfaces failures, unwinds aborts safely, and joins workers before resource close.
 
 **Desirable**
 
 - Structured concurrency
-- Cooperative cancellation
 - Cancellation safety
-- Bounded concurrency
+- Shielded bounded cleanup
 
 **Undesirable**
 
 - Orphaned tasks
-- Unbounded task spawning
 - Swallowed cancellation
 - Partial-cancel corruption
+- Caller-cancelled shared work
 - Unhandled task failure
-- Event-loop blocking
-- Executor starvation
-- Oversubscription
-- Premature concurrency
+- Worker-panic hang
+- Use-after-close teardown race
+- Premature supervision tree
+- Over-eager sibling abort
 
-## Queues and pools
+## Flow control
 
-In-process queues, channels, and worker or connection pools cap buffering, propagate saturation cleanly, and isolate incompatible workloads from stalling or deadlocking one another.
+In-process queues, channels, semaphores, and pools bound buffering and in-flight concurrency, isolate incompatible workloads, handle saturation explicitly, and keep close ownership clear.
 
 **Desirable**
 
-- Right-sized buffers
+- Bounded concurrency
 - Backpressure
 - Pool isolation
 - Explicit overflow policy
 
 **Undesirable**
 
-- Unbounded queues
-- Oversized buffers
+- Unbounded or oversized buffers
+- Unbounded task spawning
 - Head-of-line blocking
 - Shared-fate pools
 - Pool self-deadlock
-- Channel deadlock
+- Permit leak on abort
+- Cyclic channel deadlock
+- Blocked-sender channel leak
+- Send-on-closed race
 - Over-partitioned pools
 - Pipeline over-staging
 
 ## Concurrency testing
 
-Concurrent invariants and teardown paths hold under real overlap and forced abort points rather than timing luck.
+State logic stays decoupled from scheduling where practical, and concurrent invariants and teardown hold under race detectors, forced interleavings, and abort probes.
 
 **Desirable**
 
+- Deterministic state core
 - Race detection
 - Controlled interleaving
 - Cancellation testing
@@ -112,6 +135,6 @@ Concurrent invariants and teardown paths hold under real overlap and forced abor
 - Sleep-based synchronization
 - Single-schedule illusion
 - Synchronous test double
-- Race masking
+- Sanitizer false safety
 - Blind stress loop
 - Custom-scheduler overkill

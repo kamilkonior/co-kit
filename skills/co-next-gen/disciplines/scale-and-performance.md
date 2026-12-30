@@ -2,13 +2,14 @@
 
 Workloads hold their latency, throughput, resource, and unit-cost envelopes across real growth, bursts, tails, and skew without sacrificing invariants.
 
-## Measurement and profiling
+## Measurement
 
-Optimization targets dominant end-to-end bottlenecks grounded in realistic, tail-aware evidence across coupled resources without endangering live systems.
+Optimization and sizing target dominant bottlenecks and cost drivers against explicit envelopes using realistic, tail-aware evidence or bounds across coupled resources without endangering live systems.
 
 **Desirable**
 
-- Profile, don't guess
+- End-to-end profiling
+- Back-of-the-envelope bounds
 - Off-CPU profiling
 - Amdahl's law
 - Counter-metrics
@@ -19,18 +20,17 @@ Optimization targets dominant end-to-end bottlenecks grounded in realistic, tail
 - Coordinated omission
 - Toy benchmark
 - Micro-benchmark trap
-- Noise chasing
-- Whack-a-mole optimization
 - Invariant shortcutting
 - Live-probe hazard
 - Tuning past payback
 
-## Compute, memory, and I/O
+## In-process efficiency
 
-In-process compute, memory footprint, allocation pressure, and local I/O scale predictably with realistic inputs while startup stays lean and bulk processing stays memory-bounded.
+Compute, memory, and local I/O eliminate needless work and scale predictably with realistic inputs while startup stays lean and bulk work stays memory-bounded.
 
 **Desirable**
 
+- Work elimination first
 - Bounded streaming
 - Data locality
 - Buffered sequential I/O
@@ -45,7 +45,7 @@ In-process compute, memory footprint, allocation pressure, and local I/O scale p
 - Premature zero-copy
 - Premature custom pooling
 
-## Storage and access paths
+## Storage access
 
 Storage reads and writes stay proportional to needed data at production cardinality, aligned with physical access paths, active working sets, and write overhead.
 
@@ -53,33 +53,28 @@ Storage reads and writes stay proportional to needed data at production cardinal
 
 - Predicate pushdown
 - Covering index
-- Keyset pagination
 - Hot-cold separation
 
 **Undesirable**
 
 - N+1 queries
-- Full table scan
 - Non-sargable predicate
 - Deep-offset pagination
 - Inline blob bloat
 - Exact-count tax
 - Small-data plan cliff
+- Bloat and compaction lag
 - Write amplification
-- Unbounded bulk writes
 - Over-indexing
-- Speculative denormalization
-- Query-hint lock-in
 
-## Caching and precomputation
+## Caching
 
-Caches and precomputed views sit atop lean origin paths with bounded capacity, explicit freshness rules, and cold-start survivability.
+Caches earn their cost atop lean origin paths with bounded capacity, active working-set fit, explicit freshness, and cold-start survivability.
 
 **Desirable**
 
 - Working-set sizing
 - Request coalescing
-- Jittered TTL
 - Stale-while-revalidate
 
 **Undesirable**
@@ -87,17 +82,16 @@ Caches and precomputed views sit atop lean origin paths with bounded capacity, e
 - Unbounded cache
 - Cache stampede
 - Cache penetration
-- Cache thrashing
 - Cache-key fragmentation
 - Incoherent invalidation
+- Transient-error caching
 - Cold-cache cliff
 - Cache-as-band-aid
 - Multi-tier cache sprawl
-- Premature precomputation
 
-## Network and fan-out
+## Critical-path calls
 
-Backend critical paths stay lean in round trips, payload weight, and connection overhead while budgeting parallel fan-out against tail latency without stalling on heavy side-work or multiplying downstream load.
+Backend and data-path calls stay lean in round trips, payloads, and connection overhead, budgeting fan-out against tail latency and load amplification while keeping heavy side-work off-path.
 
 **Desirable**
 
@@ -116,11 +110,10 @@ Backend critical paths stay lean in round trips, payload weight, and connection 
 - Bloated wire payloads
 - Over-batching
 - Premature async split
-- Premature binary protocol
 
-## Partitioning and skew
+## Partitioning
 
-Data placement aligns with dominant access patterns to absorb power-law skew and growth cleanly across vertical and horizontal scaling.
+Data placement and earned partitioning align with dominant access patterns across vertical and horizontal scaling, absorbing power-law skew and contention while rebalancing cleanly.
 
 **Desirable**
 
@@ -130,31 +123,44 @@ Data placement aligns with dominant access patterns to absorb power-law skew and
 
 **Undesirable**
 
+- Single-writer bottleneck
 - Hot partition
 - Scatter-gather query
 - Cross-shard join
-- Single-writer bottleneck
 - Resharding cliff
+- Noisy-neighbor starvation
 - Straggler skew
 - Premature sharding
 - Over-salting
 
-## Capacity and unit economics
+## Capacity
 
-Latency-sensitive capacity holds peaks, bursts, and failover below saturation knees, while infrastructure, telemetry, and metered-API spend scales with delivered value.
+Capacity keeps latency-sensitive paths below saturation knees across expected peaks, bursts, and failover, matching scaling mechanics and bounds to real demand.
 
 **Desirable**
 
 - Peak and failover headroom
-- Storage and compute tiering
-- Unit-cost accounting
+- Leading-signal scaling
 
 **Undesirable**
 
 - Queueing-knee saturation
-- Average-load provisioning
 - Scale-out lag
-- Cross-AZ and egress tax
-- Metered-usage amplification
+- Autoscaling a leak
 - Idle over-provisioning
+
+## Unit economics
+
+Infrastructure, egress, telemetry, and metered-API spend scales predictably with useful work, matching storage and compute tiers to demand while preserving engineering leverage.
+
+**Desirable**
+
+- Unit-cost accounting
+- Storage and compute tiering
+
+**Undesirable**
+
+- Cross-AZ and egress tax
+- Pay-per-scan or small-file trap
+- Metered-usage amplification
 - False economy

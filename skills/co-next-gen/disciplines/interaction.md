@@ -1,15 +1,16 @@
 # Interaction
 
-Human-operated surfaces stay legible, truthful about state, forgiving, accessible, and responsive while respecting user agency.
+Human-operated surfaces stay legible, truthful under async change and disruption, forgiving of slips, accessible, resilient across layouts and target locales, responsive, respectful of agency, and accountable in automation.
 
-## Mental model and navigation
+## Information architecture
 
-Views organize around human tasks with legible affordances, addressable state where sharing or reload matters, and clean exits across history and overlays.
+Views organize around human tasks with legible affordances, addressable state where sharing or reload matters, and native navigation across history and overlays.
 
 **Desirable**
 
 - Task-shaped navigation
 - Addressable view state
+- Links vs. actions
 - Actionable empty states
 
 **Undesirable**
@@ -21,75 +22,79 @@ Views organize around human tasks with legible affordances, addressable state wh
 - URL-state overload
 - Forced wizard flow
 
-## State and async feedback
+## Async feedback
 
-Displayed views derive from clear state owners and stay truthful across loading, empty, partial, stale, and error states, preventing stale overwrites, false success, and disruptive live refreshes.
+Views stay truthful across loading, refreshing, partial, stale, and failed states with ordered updates, scoped recovery, and cancelable long runs.
 
 **Desirable**
 
 - Discriminated view states
-- Request superseding
-- Bounded optimistic UI
-
-**Undesirable**
-
-- Boolean state soup
-- Desynchronized state mirror
-- Stale-response clobber
-- Optimistic lie
-- Failure masked as empty
-- Background-refetch clobber
-- Multi-tab drift
-- Spinner flash
-- Client-store sprawl
-
-## Failure and session continuity
-
-Faults isolate to the smallest affected surface with recoverable exits, in-progress work survives disconnects, session expiry, or deploys, and long or terminal runs cancel and exit cleanly.
-
-**Desirable**
-
 - Scoped error isolation
 - Cancelable long operations
 
 **Undesirable**
 
-- Full-app crash blast
+- Boolean state soup
+- Stale-response clobber
+- Optimistic lie
+- Failure masked as empty
 - Opaque dead-end error
 - Auto-dismissing error toast
+- Loading flicker
+
+## Continuity
+
+In-progress work and session context survive navigation, disconnects, re-auth, deploys, and concurrent tabs, leaving host terminals restored on normal or abrupt exit.
+
+**Desirable**
+
+- Dirty-state protection
+- Draft preservation
+
+**Undesirable**
+
 - Disconnect work loss
 - Re-auth ambush
 - Stale-bundle crash
-- Uncancelable long wait
+- Multi-tab drift
 - Corrupted terminal exit
 - Offline-first overbuild
 
-## Input and reversibility
+## Data entry
 
-Controls accept realistic input across paste, autofill, and composition, bind validation to offending fields without losing entries or firing duplicates, and keep actions reversible or guarded when destructive.
+Controls accept realistic paste, autofill, and IME input with timely field-bound validation and duplicate-submit guards.
 
 **Desirable**
 
 - Forgiving input parsing
-- Dirty-state protection
-- Undo over confirmation
-- Consequence-named confirmation
 
 **Undesirable**
 
 - Double-submit hazard
 - Premature error scolding
 - Mystery disabled button
-- Input wipe on error
 - IME composition break
+- Input-mask straitjacket
+
+## Reversibility
+
+Routine slips favor cheap reversal or undo, while destructive or wide-blast actions expose clear scope and deliberate friction.
+
+**Desirable**
+
+- Undo over confirmation
+- Consequence-named confirmation
+
+**Undesirable**
+
 - Hair-trigger destruction
 - Bulk-scope ambiguity
 - Confirmation fatigue
-- Input-mask straitjacket
+- Undo-engine overbuild
 
-## Accessibility and modality
+## Accessibility
 
-Surfaces build on native semantics across platform-appropriate keyboard, pointer, touch, and assistive modalities, preserving logical focus, reading order, non-color cues, and user preferences.
+Core workflows operate across platform-appropriate keyboard, pointer, touch, assistive, and terminal modalities with native semantics, deterministic focus, contrast and non-color cues, honored preferences, and real-modality checks.
 
 **Desirable**
 
@@ -104,21 +109,20 @@ Surfaces build on native semantics across platform-appropriate keyboard, pointer
 - Focus loss or trap
 - Hover- or drag-only gate
 - Color-only signaling
-- Placeholder-as-label
+- Insufficient contrast
 - Cramped touch targets
 - Virtualization accessibility break
-- Bespoke widget syndrome
 - ARIA soup
 - Live-region flood
+- Automated-scan complacency
 
-## Layout, content, and locale
+## Layout
 
-Layouts absorb real content extremes, fluid viewports, mobile keyboards, and terminal resizes while preserving accurate formatting, timezones, and reading direction.
+Layouts absorb real data extremes, fluid viewports, zoom, mobile keyboards, and terminal limits without clipping meaning.
 
 **Desirable**
 
 - Intrinsic fluid layout
-- Locale-native formatting
 
 **Undesirable**
 
@@ -126,53 +130,75 @@ Layouts absorb real content extremes, fluid viewports, mobile keyboards, and ter
 - Blind ellipsis truncation
 - Viewport or keyboard occlusion
 - TUI geometry or palette breakage
-- String-concatenation i18n
-- Civil-date timezone shift
-- Ambiguous bare timestamp
 - Breakpoint sprawl
-- Premature i18n scaffolding
 
-## Client delivery and rendering
+## Localization
 
-Surfaces reach usable readiness quickly and hold steady frame responsiveness and visual stability on realistic devices and networks, bounding initial payloads, main-thread work, and rendered view complexity.
+Text, scripts, directions, numbers, and civil dates render faithfully across graphemes, timezones, and target locales.
 
 **Desirable**
 
-- Resource prioritization
+- Locale-native formatting
+- Grapheme-safe text handling
+
+**Undesirable**
+
+- String-concatenation i18n
+- RTL and bidi breakage
+- Civil-date timezone shift
+- Premature i18n scaffolding
+
+## Client performance
+
+Surfaces load lean, paint with stable geometry, and keep input responsive and client resources bounded under realistic data, devices, and networks.
+
+**Desirable**
+
 - Deferred non-critical loading
-- Responsive main thread
 - Bounded rendered views
 
 **Undesirable**
 
 - Render-blocking waterfall
-- Unresponsive hydration
+- Hydration mismatch or gap
 - Bundle and asset bloat
 - Main-thread jank
 - Layout shift
 - Layout thrashing
-- Unbounded view tree
 - Re-render cascade
+- Long-session client leak
+- Fast-device illusion
 - Premature memoization
-- Speculative prefetch waste
+- Premature virtualization
 
-## Agency, consent, and control
+## User agency
 
-Surfaces expose capability limits upfront without treating UI controls as enforcement, keep choices and exits symmetric, and leave automated or inferred outputs attributable and reviewable.
+Surfaces expose limits and commitments upfront, request permissions in context, keep choices and exits symmetric, and respect platform controls and user focus.
 
 **Desirable**
 
-- Symmetric choice and exit
-- Review-before-commit
-- Clear provenance cues
+- Just-in-time permissions
 
 **Undesirable**
 
 - Roach-motel flow
-- Late permission ambush
-- UI-only guard illusion
+- Hidden commitment or drip pricing
+- Context-free permission prompt
+- Hostile control hijacking
+- Unsolicited interruption
+
+## Automation UX
+
+Automated actions and inferred outputs stay attributable, distinct from verified facts, inspectable before commit, and open to direct human takeover.
+
+**Desirable**
+
+- Review-before-commit
+- Clear provenance cues
+- Manual override
+
+**Undesirable**
+
 - Opaque automation
 - Inferred-as-fact
-- Unsolicited interruption
-- Consent-wall bloat
-- Disclaimer clutter
+- Approval-prompt fatigue
