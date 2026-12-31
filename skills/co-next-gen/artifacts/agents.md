@@ -1,99 +1,145 @@
 # Agent instructions
 
-Standing repository agent instructions and project memory earn every auto-loaded token — steering cold coding agents with non-inferable repo truths, concrete directives, verified multi-harness scoping, and clean shared-vs-local custody.
+Standing repository agent instructions and project memory steer coding agents — earning always-loaded context, staying anchored, scoped, portable, split cleanly between shared and local memory, trust-bounded, and empirically pruned, or skipped when unearned.
 
-## Budget
+## Placement
 
-Every auto-loaded line taxes unrelated turns and dilutes compliance — preferring deterministic checks or permissions, admitting recurring or high-consequence non-inferable repo deltas, starting empty where tooling suffices, and retiring temporary workarounds once fixed.
-
-**Desirable**
-
-- Non-inferable repo delta
-- Deterministic check over prose
-- Empty-or-lean baseline
-- Removal-triggered workaround
-
-**Undesirable**
-
-- Discoverable-repo tour
-- Generic-craft truism
-- Prose-for-linter rule
-- Retro-ratchet accretion
-- Immortal workaround
-- Amnesia over-pruning
-- Tooling-purism paralysis
-
-## Directives
-
-Directives steer probabilistic, amnesic coding agents through concrete activation triggers, positive replacement paths, exact non-obvious commands, brief causal rationale, and calibrated salience — staying human-reviewable and bounded to soft behavioral guidance.
+Standing prose earns always-loaded context for recurring or high-consequence undiscoverable steering — deferring to deterministic checks, on-demand skills, review configs, or human docs, and honoring empty, minimal, or deleted exits.
 
 **Desirable**
 
-- Trigger-conditioned rule
-- Positive replacement path
-- Concise operational why
+- Tooling-before-prose bar
+- Empty-or-minimal exit
 
 **Undesirable**
 
-- Negative-only prohibition
-- Triggerless maxim
-- Emphasis inflation
-- Persona theater
-- Prose as security wall
-- Compliance-by-declaration illusion
-- Brittle micro-script
-- Rigid refusal trap
-- Token-golfing opacity
+- Auto-init repo dump
+- Generic-craft platitude
+- Prose-for-linter mirror
+- Standing-workflow bloat
+- Sibling-doc clone
+- Unloaded universal invariant
 
-## Scope
+## Steering
 
-Rules sit at the narrowest effective scope — lean always-on root, subtree or path-scoped files, and triggered pointers — keeping precedence coherent across layers.
+Instructions stay crisp, scannable, and beneath truncation caps — front-loading critical invariants, backing bans with alternatives and brief rationale, and matching declarative judgment outcomes with exact contracts for fragile steps.
 
 **Desirable**
 
-- Narrowest effective scope
-- Triggered on-demand pointer
+- Front-loaded invariant budget
+- Judgment-vs-contract split
 
 **Undesirable**
 
-- Root context dump
-- Hidden always-on expansion
-- Blind pointer indirection
-- Cross-layer contradiction
-- Micro-scope fragmentation
+- Prose-wall bloat
+- Truncation-ceiling drop
+- Emphasis shouting fatigue
+- Micro-rule railroading
+- Fragile-step vagueness
+- Bare negative ban
+
+## Anchoring
+
+Instructions anchor to executable repo reality — verifying fast, targeted, non-interactive commands against live tooling, deferring volatile structure to primary sources, marking destructive or codegen hazards, and signposting canonical over legacy patterns.
+
+**Desirable**
+
+- Agent-safe inner loop
+- Canonical-vs-legacy signpost
+
+**Undesirable**
+
+- Watch-or-TTY command hang
+- Ceremonial full-suite mandate
+- Brittle codebase narration
+- Unflagged repo hazard
+- Legacy-precedent ambush
+
+## Scoping
+
+Rules bind to their narrowest effective scope — reserving root for repo-wide truths, layering verified subtree or path-glob deltas with explicit precedence, and gating deeper docs behind conditional read-when pointers.
+
+**Desirable**
+
+- Root-vs-delta layering
+- Conditional read-when pointer
+
+**Undesirable**
+
+- Flat monorepo dump
+- Eager-import context bomb
+- Cascading-ancestor echo
+- Silent layer contradiction
+- Broken glob or frontmatter
+- Micro-rule fragmentation
 
 ## Portability
 
-Shared rules stay single-sourced across active tools through thin shims, isolated harness-specific syntax, and verified discovery for every supported harness.
+One canonical source serves active repo harnesses through thin, harness-verified, OS-safe shims or native discovery — keeping shared truth dialect-free, preventing duplicate loading, and skipping unused tools.
 
 **Desirable**
 
-- Single-source thin shims
-- Verified harness discovery
+- Single canonical source
+- Target-verified active shim
 
 **Undesirable**
 
-- Divergent harness copies
-- Harness-syntax bleed
-- Silent-fail shim or glob
+- Split-brain harness copies
+- Double-loaded rule shim
+- Unverified shim or symlink
+- Tool-dialect lock-in
 - Speculative shim sprawl
-- Instruction-codegen overbuild
 
-## Custody
+## Project memory
 
-Tracked instructions carry shared, machine-independent repo truth; personal preferences stay in gitignored or user-local memory; transient session state, untrusted input, and safeguard-bypass defaults stay out of both.
+Tracked repo truth stays separate from VCS-ignored or user-local overrides and curated auto-memory — graduating shared traps outward, verifying perishable entries live, and keeping transient diaries or code-derivable facts out.
 
 **Desirable**
 
-- Shared-vs-local tiering
-- Verified gitignore exclusion
-- Untrusted-text quarantine
+- Shared-vs-local boundary
+- Team-trap graduation
 
 **Undesirable**
 
-- Personal quirk in shared file
-- Local-only repo invariant
-- Untracked-memory commit leak
-- Ephemeral session dump
-- Persistent instruction poisoning
+- Personal-quirk repo bleed
+- Local-override commit leak
+- Private-hoarded team trap
+- Session-diary memory pollution
+- Code-derivable memory bloat
+- Stale-memory oracle
+
+## Protection
+
+Hard permission and destructive walls stay in deterministic controls outside prose — barring safeguard-erosion defaults, keeping secrets and private context within repo visibility, vetting rule packs whole without live remote pulls, and blocking untrusted-input persistence.
+
+**Desirable**
+
+- Deterministic safety wall
+- Whole-pack rule vetting
+
+**Undesirable**
+
+- Prose-only safety theater
 - Safeguard-erosion directive
+- Secret or private-context leak
+- Unvetted rule pack
+- Live remote rule pull
+- Untrusted-input persistence
+
+## Rule lifecycle
+
+Standing rules prove proportional task lift — diagnosing traces to root cause before appending prose, graduating mechanizable rules to tooling, pruning expired workarounds and verified model-obsolete scaffolds, and retiring cleanly across shims.
+
+**Desirable**
+
+- Task-lift validation
+- Trace-to-root-cause fix
+
+**Undesirable**
+
+- Speculative rule wishlist
+- Scar-tissue rule append
+- Stale-rule rot
+- Model-babysitting fossil
+- Ghost shim remnant
+- Rule-eval overbuild

@@ -60,6 +60,6 @@ Read required lenses and any matching conditional lenses in full whenever unread
       (CONTRIBUTING.md, DEVELOPMENT.md, HACKING.md); API, CLI, SDK, or OpenAPI references; changelogs, release notes,
       changesets, or newsfragments; upgrade or migration guides; troubleshooting guides or error-code catalogs;
       agent-facing doc indexes or Markdown mirrors (llms.txt, llms-full.txt); repo coding-agent instructions or
-      memory; on-demand agent skills (SKILL.md packages and scripts); code-review guidelines or automated PR-review
-      configs (REVIEW.md); SLO, SLI, or error-budget specs and burn-rate rules; production, operational, or launch
+      memory (AGENTS.md, CLAUDE.md, GEMINI.md, Cursor or Copilot rules); on-demand agent skills (SKILL.md packages and
+      scripts); code-review guidelines or automated PR-review configs (REVIEW.md); SLO, SLI, or error-budget specs and burn-rate rules; production, operational, or launch
       readiness reviews (PRRs, ORRs, LRRs); operational runbooks; or incident postmortems or RFOs
